@@ -1,0 +1,92 @@
+body:has(.explore-page) {
+  background-color: #101820;
+}
+
+.explore-page {
+  min-height: 100vh;
+  display: flow-root;
+  background: #101820;
+  color: white;
+  overflow-x: clip;
+}
+
+.explore-content {
+  position: relative;
+  margin-top: 80px;
+  min-height: calc(100vh - 80px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 45px 20px 0;
+}
+
+.explore-heading {
+  text-align: center;
+  z-index: 2;
+  transition: transform 280ms ease;
+}
+
+.explore-heading h1 {
+  font-size: 42px;
+  margin: 12px 0;
+}
+
+.explore-heading p:not(.eyebrow) {
+  color: #aab4bd;
+  font-size: 15px;
+}
+
+.continent-back-button {
+  border: 1px solid rgba(196, 243, 106, 0.55);
+  border-radius: 999px;
+  padding: 9px 16px;
+  background: rgba(24, 38, 48, 0.9);
+  color: #f5f1e8;
+  cursor: pointer;
+  font: inherit;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.continent-back-button:hover {
+  background: #C4F36A;
+  color: #101820;
+}
+
+.continent-back-button:focus-visible {
+  outline: 2px solid #f5f1e8;
+  outline-offset: 3px;
+}
+
+.continent-back-button {
+  margin-top: 12px;
+}
+
+.explore-globe {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-top: 5px;
+  transition: transform 280ms ease;
+}
+
+.explore-globe canvas {
+  cursor: grab;
+}
+
+.explore-globe canvas:active {
+  cursor: grabbing;
+}
+
+@media (min-width: 769px) {
+  .explore-content.has-country-sidebar .explore-heading,
+  .explore-content.has-country-sidebar .explore-globe {
+    transform: translateX(160px);
+  }
+}
+
+@media (max-width: 768px) {
+  .explore-heading h1 {
+    font-size: 30px;
+  }
+}

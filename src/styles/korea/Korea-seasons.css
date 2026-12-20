@@ -1,0 +1,146 @@
+.korea-seasons {
+  padding: 72px 0 24px;
+  color: #101820;
+}
+
+.korea-seasons-heading {
+  max-width: 720px;
+  margin: 0 auto 36px;
+  text-align: center;
+}
+
+.korea-seasons-heading > .korea-eyebrow {
+  color: var(--korea-accent);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.korea-seasons-heading h2 {
+  margin: 14px 0;
+  font-size: clamp(32px, 4vw, 52px);
+  line-height: 1.1;
+  letter-spacing: -1px;
+}
+
+.korea-seasons-heading > p:last-child {
+  color: #737c82;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.korea-season-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.korea-season-card {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  padding: 24px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 12px;
+  isolation: isolate;
+  color: #f5f1e8;
+}
+
+.korea-season-card::before,
+.korea-season-card::after {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  content: "";
+}
+
+.korea-season-card::before {
+  background: var(--season-background) center / cover no-repeat;
+  filter: blur(4px);
+  transform: scale(1.06);
+}
+
+.korea-season-card[data-id="hangeul"]::before {
+  background-color: #060608;
+  background-position: center 38%;
+  background-size: 100% auto;
+  filter: blur(2.5px);
+  transform: none;
+}
+
+.korea-season-card::after {
+  background: linear-gradient(
+    135deg,
+    rgba(16, 24, 34, 0.56),
+    rgba(24, 30, 42, 0.44)
+  );
+}
+
+.korea-season-icon {
+  width: 26px;
+  height: 26px;
+  color: #f5f1e8;
+}
+
+.korea-season-period {
+  margin: 22px 0 8px;
+  color: var(--korea-sky);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.korea-season-card h3 {
+  margin: 0 0 12px;
+  font-size: 24px;
+  color: #f5f1e8;
+}
+
+.korea-season-description {
+  margin: 0;
+  color: #e1e3e4;
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+@media (max-width: 900px) {
+  .korea-season-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .korea-seasons {
+    padding-top: 56px;
+  }
+
+  .korea-seasons-heading {
+    margin-bottom: 24px;
+  }
+
+  .korea-seasons-heading > p:last-child {
+    font-size: 16px;
+  }
+
+  .korea-season-grid {
+    gap: 12px;
+  }
+
+  .korea-season-card {
+    padding: 18px 14px;
+  }
+
+  .korea-season-period {
+    margin-top: 16px;
+    font-size: 12px;
+  }
+
+  .korea-season-card h3 {
+    font-size: 20px;
+  }
+
+  .korea-season-description {
+    font-size: 16px;
+  }
+}

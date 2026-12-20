@@ -1,0 +1,163 @@
+.country-popup {
+  position: absolute;
+  z-index: 5;
+  top: 0;
+  min-height: 100%;
+  left: 0;
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  border: none;
+  border-radius: 0;
+  background: #182630;
+  animation: country-preview-in 280ms ease-out both;
+}
+
+.country-preview-body {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  flex-direction: column;
+  animation: country-preview-change 200ms ease-out both;
+}
+
+.country-preview-image {
+  display: block;
+  width: 100%;
+  height: 220px;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+.country-preview-placeholder {
+  background: linear-gradient(135deg, #263c49, #182630);
+}
+
+.country-popup-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 28px;
+}
+
+@keyframes country-preview-in {
+  from {
+    opacity: 0;
+    transform: translateX(-100%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes country-preview-change {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.country-popup h2 {
+  margin: 8px 0 12px;
+}
+
+.country-description {
+  color: #aab4bd;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.country-facts {
+  display: grid;
+  gap: 0;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  margin-bottom: 16px;
+}
+
+.country-facts div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 8px 0;
+}
+
+.country-facts dt {
+  color: #aab4bd;
+  font-size: 14px;
+}
+
+.country-facts dd {
+  color: #f5f1e8;
+  font-size: 16px;
+  line-height: 1.4;
+  max-width: 65%;
+  text-align: right;
+}
+
+.close-popup {
+  position: absolute;
+  top: 12px;
+  right: 15px;
+  border: none;
+  background: transparent;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.country-explore-button {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 16px;
+  padding: 16px;
+  border: none;
+  border-radius: 8px;
+  background: #C4F36A;
+  color: #101820;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: left;
+}
+
+.country-explore-title {
+  line-height: 1.2;
+}
+
+.country-explore-icon {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  color: #101820;
+}
+
+.country-explore-button:focus-visible {
+  outline: 2px solid #f5f1e8;
+  outline-offset: 3px;
+}
+
+@media (max-width: 768px) {
+  .country-popup {
+    width: min(320px, 85vw);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .country-popup,
+  .country-preview-body {
+    animation: none;
+  }
+}

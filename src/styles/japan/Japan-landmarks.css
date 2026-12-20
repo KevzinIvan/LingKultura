@@ -1,0 +1,69 @@
+.japan-landmarks {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  max-width: 1200px;
+  margin-inline: auto;
+  align-items: start;
+  gap: clamp(40px, 6vw, 88px);
+  padding: 72px 0 24px;
+}
+
+.japan-landmark-copy {
+  min-width: 0;
+}
+
+.japan-landmark-copy > .angka {
+  font-size: clamp(20px, 2.4vw, 32px);
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.japan-landmark-count {
+  margin: 32px 0 12px;
+  color: #ba2636;
+  font-size: 13px;
+  letter-spacing: 3px;
+}
+
+.japan-landmark-copy h2 {
+  margin: 0 0 10px;
+  font-size: clamp(38px, 5vw, 72px);
+  line-height: 1;
+  color: black;
+  letter-spacing: -2px;
+}
+
+.japan-landmark-place {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  color: #ba2636;
+  font-size: 17px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.japan-landmark-place svg {
+  flex: 0 0 auto;
+  font-size: 20px;
+}
+
+.japan-landmark-description {
+  max-width: 560px;
+  margin-top: 22px;
+  text-align: justify;
+  color: #737c82;
+  font-size: 22px;
+  line-height: 1.75;
+}
+
+.japan-landmark-gallery {
+  position: relative;
+  justify-self: start;
+  width: 100%;
+  height: clamp(520px, 44vw, 680px);
+  overflow: hidden;
+  background: #101820;
+}

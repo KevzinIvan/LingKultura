@@ -1,0 +1,156 @@
+{
+  "nav": {
+    "home": "Home",
+    "explore": "Explore",
+    "missions": "Missions",
+    "passport": "Culture Passport",
+    "about": "About",
+    "menu": "Toggle navigation menu",
+    "points": "pts",
+    "switchLang": "Switch language",
+    "editProfile": "Edit profile"
+  },
+  "footer": {
+    "tagline": "Explore the languages, traditions, and stories that make our world unique.",
+    "navLabel": "Explore CultureMap",
+    "rights": "© {{year}} CultureMap. All rights reserved.",
+    "motto": "Discover the world, beyond words."
+  },
+  "profile": {
+    "title": "Explorer Profile",
+    "subtitle": "Personalize your profile to track your cultural exploration and badges.",
+    "nameLabel": "Name",
+    "namePlaceholder": "e.g. Alya Pratama",
+    "schoolLabel": "School (optional)",
+    "schoolPlaceholder": "e.g. SMA Negeri 1 Bogor",
+    "locationLabel": "City / Country",
+    "locationPlaceholder": "e.g. Bogor, Indonesia",
+    "avatarLabel": "Icon",
+    "roleLabel": "Favorite Topic",
+    "save": "Save Profile",
+    "cancel": "Cancel",
+    "setupCta": "Edit profile",
+    "savedNote": "Saved locally in your browser."
+  },
+  "home": {
+    "greeting": "Discover the World Beyond Words",
+    "greetingSub": "Explore cultures, languages, traditions, and regional dialects around the world — then test your knowledge with interactive missions and earn badges in your Culture Passport.",
+    "startMissions": "Explore Missions",
+    "openPassport": "Culture Passport",
+    "exploreGlobe": "Open Globe",
+    "stats": {
+      "points": "Points",
+      "completed": "Completed",
+      "stamps": "Badges"
+    },
+    "progressLabel": "Exploration progress",
+    "progressCount": "{{done}} of {{total}} missions completed",
+    "featuredTitle": "Featured Missions",
+    "viewAll": "All missions",
+    "dailyPhraseTitle": "Daily Phrase Cards",
+    "dailyPhraseSub": "Practice everyday expressions from languages featured on CultureMap.",
+    "globeTitle": "Cultural Atlas & Regional Languages",
+    "globeDesc": "Explore countries, traditional customs, food, landmarks, and regional dialects on the interactive CultureMap globe page."
+  },
+  "categories": {
+    "all": "All Categories",
+    "language": "Language",
+    "culture": "Culture"
+  },
+  "difficulty": {
+    "all": "All Levels",
+    "easy": "Easy",
+    "medium": "Medium",
+    "hard": "Hard"
+  },
+  "status": {
+    "all": "All Status",
+    "notStarted": "Not Started",
+    "inProgress": "In Progress",
+    "completed": "Completed"
+  },
+  "missions": {
+    "title": "Missions",
+    "subtitle": "Learn about languages, dialects, landmarks, cuisine, and traditions across CultureMap. Complete the quiz in each mission to earn its badge.",
+    "searchPlaceholder": "Search missions or countries...",
+    "resetFilters": "Reset filters",
+    "resultsCount": "{{count}} missions found",
+    "emptyTitle": "No matching missions",
+    "emptyDesc": "Try adjusting your search query or clearing the category filter.",
+    "minutes": "{{min}} min",
+    "points": "+{{pts}} pts",
+    "openDetail": "Open Mission",
+    "continueMission": "Continue",
+    "viewStamp": "Completed",
+    "backToMissions": "Back to Missions",
+    "objectivesTitle": "Learning Objectives",
+    "instructionsTitle": "How to Prepare",
+    "resourceTitle": "CultureMap Learning Resource",
+    "resourceDesc": "Read this CultureMap guide first to explore the country, language, or dialect before taking the quiz.",
+    "completedBannerTitle": "Badge Unlocked! Mission Completed",
+    "completedBannerDesc": "You earned +{{pts}} points and added the \"{{stamp}}\" badge to your Culture Passport.",
+    "goToPassport": "View Culture Passport",
+    "nextMission": "Browse Missions",
+    "stampPreview": "Mission Badge"
+  },
+  "quiz": {
+    "title": "Mission Quiz",
+    "subtitle": "Answer every question below. Score at least {{score}}% to complete this mission and earn your badge.",
+    "answered": "{{done}} of {{total}} answered",
+    "submitButton": "Submit Answers",
+    "answerAllHint": "Select an answer for every question before submitting.",
+    "passTitle": "Passed — {{score}}% ({{correct}}/{{total}} correct)",
+    "passNote": "Great job! This mission is complete and its points and badge have been added to your Culture Passport.",
+    "passNoteAlreadyDone": "You already completed this mission. Retrying does not award duplicate points or badges.",
+    "failTitle": "Not passed yet — {{score}}% ({{correct}}/{{total}} correct)",
+    "failNote": "You need at least {{min}}% to complete this mission. Review the explanations below and try again.",
+    "retryButton": "Retry Quiz",
+    "practiceAgain": "Practice Again",
+    "correctLabel": "Correct.",
+    "incorrectLabel": "Correct answer: {{letter}}."
+  },
+  "passport": {
+    "title": "Culture Passport",
+    "subtitle": "Track your completed missions, exploration progress, and earned badges.",
+    "totalPoints": "Total Points",
+    "missionsCompleted": "Completed",
+    "overallProgress": "Overall Progress",
+    "editProfile": "Edit Profile",
+    "stampsTitle": "Badges & Stamps",
+    "stampsSubtitle": "Click any badge to open its corresponding mission.",
+    "unlockedOn": "Earned {{date}}",
+    "lockedLabel": "Complete the mission quiz to unlock this badge."
+  },
+  "about": {
+    "badge": "An interactive cultural experience",
+    "title": "What is CultureMap?",
+    "subtitle": "CultureMap is a place to explore the languages, traditions, and stories that make every culture unique. We bring discoveries from around the world together in one interactive experience.",
+    "featuresTitle": "What you can discover",
+    "features": {
+      "globe": {
+        "title": "Interactive 3D Globe",
+        "desc": "Explore the globe to discover countries, regions, and the cultures that make them unique."
+      },
+      "culture": {
+        "title": "Culture & Traditions",
+        "desc": "Learn about local traditions, landmarks, seasonal festivals, and everyday cuisine around the world."
+      },
+      "language": {
+        "title": "Language & Dialects",
+        "desc": "Explore languages and regional dialects, and test what you learned through missions and your Culture Passport."
+      }
+    },
+    "teamTitle": "Meet the Team"
+  },
+  "phrases": {
+    "label": "Phrase Card {{current}} of {{total}}",
+    "pronunciation": "Pronunciation",
+    "meaning": "Meaning",
+    "usage": "When to use",
+    "flipToDetails": "Tap to reveal meaning & usage",
+    "flipToPhrase": "Tap to show phrase",
+    "prev": "Previous phrase",
+    "next": "Next phrase",
+    "speak": "Listen"
+  }
+}

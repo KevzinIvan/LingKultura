@@ -1,0 +1,99 @@
+.china-navbar {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  pointer-events: none;
+}
+
+.china-navbar .china-back-link,
+.china-navbar .china-language-switch,
+.china-navbar .china-tool-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #f5f1e8;
+  font-size: 14px;
+  text-decoration: none;
+  pointer-events: auto;
+}
+
+.china-navbar .china-back-link {
+  position: absolute;
+  top: 32px;
+  left: max(24px, 5%);
+}
+
+.china-navbar .china-quick-nav {
+  position: absolute;
+  top: 32px;
+  right: max(24px, 5%);
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  pointer-events: auto;
+}
+
+.china-navbar .china-language-switch {
+  gap: 8px;
+}
+
+.china-navbar svg {
+  flex-shrink: 0;
+  font-size: 16px;
+}
+
+.china-navbar .china-language-switch button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.china-navbar .china-language-switch button[aria-pressed="true"] {
+  font-weight: 700;
+}
+
+.china-navbar .china-quick-nav,
+.china-navbar .china-language-switch,
+.china-navbar .china-language-switch button,
+.china-navbar .china-tool-link {
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+.china-navbar .china-back-link:hover,
+.china-navbar .china-language-switch button:hover,
+.china-navbar .china-tool-link:hover {
+  color: #c8cdd1;
+}
+
+.china-navbar .china-tool-link[aria-current="page"] {
+  color: var(--china-gold);
+  font-weight: 700;
+}
+
+.china-navbar :focus-visible {
+  outline: 2px solid var(--china-gold);
+  outline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+  .china-navbar .china-back-link {
+    top: 20px;
+  }
+
+  .china-navbar .china-quick-nav {
+    top: 52px;
+    right: 16px;
+  }
+
+  .china-navbar .china-back-link,
+  .china-navbar .china-language-switch,
+  .china-navbar .china-tool-link,
+  .china-navbar .china-language-switch button {
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,134 @@
+.japan-dialects { color: #101820; }
+.japan-dialects-heading { max-width: 760px; margin: 0 auto 44px; text-align: center; }
+.japan-dialects-heading > .angka { font-size: 14px; font-weight: 700; letter-spacing: 3px; }
+.japan-dialects-heading h2 { margin: 14px 0; font-size: clamp(36px, 5vw, 64px); letter-spacing: -2px; }
+.japan-dialects-heading > p:last-child { font-size: 20px; line-height: 1.65; }
+.japan-dialects-layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.85fr) minmax(0, 1.15fr);
+  align-items: start;
+  gap: clamp(24px, 4vw, 56px);
+}
+.japan-dialect-list,
+.japan-dialect-detail {
+  min-width: 0;
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid rgba(16, 24, 32, 0.12);
+  border-radius: 12px;
+}
+.japan-dialect-list > h3 { margin: 0 0 24px; font-size: 24px; }
+.japan-dialect-group + .japan-dialect-group { margin-top: 20px; }
+.japan-dialect-group h4 {
+  margin: 0 0 8px;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.japan-dialect-option {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 10px;
+  border: 0;
+  border-bottom: 1px solid rgba(16, 24, 32, 0.1);
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+.japan-dialect-option > span:first-child { font-size: 17px; font-weight: 600; }
+.japan-dialect-option > span:last-child { font-size: 13px; }
+.japan-dialect-option[aria-pressed="true"] { border-radius: 6px; background: #f3f3f1; }
+.japan-dialect-option:focus-visible,
+.japan-dialect-audio:focus-visible { outline: 2px solid #ba2636; }
+.japan-dialect-option:focus-visible { outline-offset: 2px; }
+.japan-dialect-audio:focus-visible { outline-offset: 3px; }
+.japan-dialect-area {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 12px;
+  font-size: 15px;
+  font-weight: 600;
+}
+.japan-dialect-detail > h3 { margin: 0; font-size: clamp(32px, 4vw, 48px); letter-spacing: -1px; }
+.japan-dialect-description { margin: 14px 0 24px; font-size: 18px; line-height: 1.7; }
+.japan-dialect-example { padding: 20px; border-radius: 10px; background: #f3f3f1; }
+.japan-dialect-example h4 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 18px;
+  font-size: 15px;
+}
+.japan-dialect-phrase { margin: 0; font-size: clamp(28px, 3vw, 40px); font-weight: 700; line-height: 1.35; }
+.japan-dialect-reading { margin: 6px 0 0; font-size: 15px; font-style: italic; }
+.japan-dialect-pronunciation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 6px 0 20px;
+}
+.japan-dialect-pronunciation-guide,
+.japan-dialect-usage { margin-top: 16px; }
+.japan-dialect-pronunciation-guide > span,
+.japan-dialect-usage > span { font-size: 13px; font-weight: 700; }
+.japan-dialect-pronunciation-guide > p,
+.japan-dialect-usage > p {
+  margin: 5px 0 0;
+  font-size: 14px;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+.japan-dialect-audio {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid rgba(16, 24, 32, 0.16);
+  border-radius: 50%;
+  background: #e6e6e3;
+  cursor: pointer;
+}
+.japan-dialect-audio svg { width: 17px; height: 17px; }
+.japan-dialect-audio[aria-disabled="true"] { border-color: rgba(16, 24, 32, 0.14); color: #92999d; }
+.japan-dialect-audio:hover { border-color: #ba2636; background: #ba2636; color: #fff; }
+.japan-dialect-standard { margin-top: 16px; padding-top: 16px; border-top: 1px solid rgba(16, 24, 32, 0.12); }
+.japan-dialect-standard > span,
+.japan-dialect-meaning,
+.japan-dialect-note,
+.japan-dialect-description,
+.japan-dialect-reading,
+.japan-dialect-option > span:last-child,
+.japan-dialect-group h4,
+.japan-dialect-pronunciation-guide > span,
+.japan-dialect-usage > span { color: #737c82; }
+.japan-dialect-standard p { margin: 6px 0 0; font-size: 20px; font-weight: 600; }
+.japan-dialect-meaning { margin: 14px 0 0; font-size: 14px; line-height: 1.5; }
+.japan-dialect-note { margin: 18px 0 0; font-size: 13px; line-height: 1.55; }
+.japan-dialects-heading > .angka,
+.japan-dialect-option[aria-pressed="true"],
+.japan-dialect-area,
+.japan-dialect-example h4,
+.japan-dialect-audio { color: #ba2636; }
+
+@media (max-width: 800px) {
+  .japan-dialects-layout { grid-template-columns: 1fr; }
+  .japan-dialect-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .japan-dialect-list > h3 { grid-column: 1 / -1; margin-bottom: 0; }
+  .japan-dialect-group + .japan-dialect-group { margin-top: 0; }
+}
+@media (max-width: 700px) {
+  .japan-dialects-heading { margin-bottom: 28px; }
+  .japan-dialects-heading > p:last-child { font-size: 17px; }
+  .japan-dialect-list { grid-template-columns: 1fr; gap: 18px; }
+  .japan-dialect-list > h3 { grid-column: auto; }
+  .japan-dialect-option { align-items: flex-start; }
+  .japan-dialect-option > span:last-child { text-align: right; }
+  .japan-dialect-detail { padding: 20px; }
+  .japan-dialect-example { padding: 16px; }
+}

@@ -1,0 +1,89 @@
+.japan-description {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  align-items: center;
+  gap: 64px;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 56px;
+  border: 1px solid #eee7df;
+  border-radius: 24px;
+  background: linear-gradient(115deg, #f8f5ef, #fff 72%);
+  color: #737c82;
+  font-size: 22px;
+  line-height: 1.7;
+}
+
+.japan-description-copy {
+  min-width: 0;
+}
+
+.japan-description-heading {
+  margin-bottom: 20px;
+}
+
+.japan-description-heading > .angka {
+  color: #ba2636;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.japan-description-heading h2 {
+  margin: 14px 0 0;
+  color: #101820;
+  font-size: 48px;
+  line-height: 1.1;
+  letter-spacing: -1px;
+}
+
+.japan-description p {
+  margin: 0;
+}
+
+.japan-description-copy > p {
+  text-align: justify;
+}
+
+.japan-description-flag {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  justify-self: center;
+  transform: translateX(-16px);
+}
+
+.japan-description-flag img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  border: 2px solid rgba(16, 24, 32, 0.3);
+  border-radius: 3px;
+  box-shadow: 0 8px 18px rgba(16, 24, 32, 0.1);
+  object-fit: cover;
+  mix-blend-mode: multiply;
+}
+
+@media (max-width: 900px) {
+  .japan-description {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding: 28px;
+    border-radius: 20px;
+    font-size: 18px;
+  }
+
+  .japan-description-flag {
+    width: 100%;
+    max-width: 360px;
+    transform: none;
+  }
+
+  .japan-description-heading h2 {
+    font-size: 32px;
+  }
+}

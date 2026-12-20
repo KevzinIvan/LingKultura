@@ -1,0 +1,128 @@
+# Sumber Gambar - Halaman Korea (CultureMap)
+# Semua foto berasal dari Unsplash (https://unsplash.com) kecuali bendera SVG.
+
+================================================================================
+1. HERO / UMUM
+================================================================================
+- seoul-autumn.webp
+  Penggunaan : Hero section (KoreaSummary) — Gyeongbokgung Palace in autumn
+  Sumber     : Unsplash
+  URL CDN    : https://images.unsplash.com/photo-1768006378015-2cb810dbeb90
+
+- korea-flag.svg
+  Penggunaan : Bendera Korea Selatan (KoreaDescription)
+  Sumber     : Vektor SVG standar Taegeukgi (900x600, Public Domain)
+
+================================================================================
+2. HIGHLIGHTS / PILAR BUDAYA (src/assets/korea/highlights/)
+================================================================================
+- hanbok.webp
+  Penggunaan : Kartu "Hanbok"
+  Fotografer : jet dela cruz
+  Sumber     : Unsplash
+  URL CDN    : https://images.unsplash.com/photo-1602479185195-32f5cd203559
+
+- hanok-living.webp
+  Penggunaan : Kartu "Hanok Architecture"
+  Fotografer : jeancarloemer
+  Sumber     : Unsplash
+  URL CDN    : https://images.unsplash.com/photo-1770236597507-cd06a6b64091
+
+- hangeul.webp
+  Penggunaan : Kartu "Hangeul & Heritage"
+  Sumber     : Unsplash
+  URL CDN    : https://images.unsplash.com/photo-1675313343049-1428ee74e3f7
+
+- cafe-culture.webp
+  Penggunaan : Kartu "Cafe Culture"
+  Fotografer : Nate Holland
+  Sumber     : Unsplash
+  URL CDN    : https://images.unsplash.com/photo-1604326531570-2689ea7ae287
+
+================================================================================
+3. LANDMARKS (src/assets/korea/landmarks/)
+================================================================================
+- gyeongbokgung.webp
+  Penggunaan : Gyeongbokgung Palace (Seoul)
+  Fotografer : Evgeny Matveev
+  Sumber     : Unsplash
+  URL CDN    : https://images.unsplash.com/photo-1745687237545-c9975e7035f4
+
+- n-seoul-tower.webp
+  Penggunaan : N Seoul Tower (Namsan, Seoul)
+  Sumber     : Unsplash
+  URL CDN    : https://images.unsplash.com/photo-1570191913384-7b4ff11716e7
+
+- bukchon-hanok.webp
+  Penggunaan : Bukchon Hanok Village (Seoul)
+  Fotografer : hktram0311
+  Sumber     : Unsplash
+  URL CDN    : https://images.unsplash.com/photo-1670823927806-5cc785754a4b
+
+- gwangan-bridge.webp
+  Penggunaan : Gwangan Bridge (Busan)
+  Sumber     : Unsplash
+  URL CDN    : https://images.unsplash.com/photo-1793980821922-d81abc62e449
+
+- jeju-island.webp
+  Penggunaan : Jeju Island (Jeju)
+  Sumber     : Unsplash
+  URL CDN    : https://images.unsplash.com/photo-1649137536155-c37e64a5ca7b
+
+================================================================================
+4. CUISINE (src/assets/korea/cuisine/)
+================================================================================
+- bibimbap.webp
+  Penggunaan : Bibimbap
+  Sumber     : Unsplash
+  URL CDN    : https://images.unsplash.com/photo-1775883376447-655984a514bd
+
+- kbbq.webp
+  Penggunaan : Samgyeopsal
+  Sumber     : Unsplash
+  URL CDN    : https://images.unsplash.com/photo-1708388064550-114198577f27
+
+- banchan-kimchi.webp
+  Penggunaan : Kimchi & Banchan
+  Fotografer : note thanun
+  Sumber     : Unsplash
+  URL CDN    : https://images.unsplash.com/photo-1761303506087-9788d0a98e87
+
+- ramyeon.webp
+  Penggunaan : Ramyeon
+  Sumber     : Unsplash
+  URL CDN    : https://images.unsplash.com/photo-1618351708186-5ba8a9da1933
+
+- street-food.webp
+  Penggunaan : Twigim (Korean crispy deep-fried snacks)
+  Sumber     : Unsplash
+  URL CDN    : https://images.unsplash.com/photo-1624176193860-dd7866e5a8aa
+
+================================================================================
+5. FESTIVALS (src/assets/korea/festivals/)
+================================================================================
+- lotus-lantern.webp
+  Penggunaan : Lotus Lantern Festival (Yeondeunghoe)
+  Sumber     : Unsplash
+  URL CDN    : https://images.unsplash.com/photo-1774875811421-e5f138ec1374
+
+- gyeongju-lantern.webp
+  Penggunaan : Gyeongju Lantern Nights
+  Sumber     : Unsplash
+  URL CDN    : https://images.unsplash.com/photo-1700061036086-414b47f08913
+
+- cherry-blossom.webp
+  Penggunaan : Yeouido Spring Flower Festival
+  Sumber     : Unsplash
+  URL CDN    : https://images.unsplash.com/photo-1744980982203-cc0cd4358ae8
+
+- fireworks.webp
+  Penggunaan : Seoul International Fireworks Festival
+  Sumber     : Unsplash
+  URL CDN    : https://images.unsplash.com/photo-1762415482170-e7bac84135e8
+
+- palace-hanbok.webp
+  Penggunaan : Royal Guard & Palace Festival
+  Fotografer : Chulho Choi
+  Sumber     : Unsplash
+  URL CDN    : https://images.unsplash.com/photo-1777589554643-2f5c9bf646b3

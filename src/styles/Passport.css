@@ -1,0 +1,259 @@
+.passport-page {
+  max-width: 980px;
+}
+
+.passport-header {
+  max-width: 640px;
+  margin-bottom: 28px;
+}
+
+.passport-header h1 {
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 700;
+  line-height: 1.12;
+  color: #f5f1e8;
+  margin-bottom: 8px;
+}
+
+/* 1. Clean Profile Summary */
+.passport-profile {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 24px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.passport-profile-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.passport-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  background: #141f29;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  flex-shrink: 0;
+}
+
+.passport-profile-left h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #f5f1e8;
+  line-height: 1.2;
+}
+
+.passport-school {
+  margin-top: 3px;
+  font-size: 14px;
+  color: #9eb0b8;
+}
+
+.passport-profile-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 28px;
+}
+
+.passport-inline-stats {
+  display: flex;
+  gap: 28px;
+  margin: 0;
+}
+
+.passport-inline-stats dt {
+  font-size: 12px;
+  color: #8fa3ab;
+  margin-bottom: 2px;
+}
+
+.passport-inline-stats dd {
+  font-size: 22px;
+  font-weight: 700;
+  color: #f5f1e8;
+  line-height: 1.15;
+}
+
+.passport-inline-stats dd span {
+  font-size: 14px;
+  font-weight: 500;
+  color: #7c9098;
+}
+
+/* 2. Progress Overview */
+.passport-progress-section {
+  padding: 36px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.passport-overall-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.passport-overall-head h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #f5f1e8;
+}
+
+.passport-overall-head strong {
+  font-size: 16px;
+  font-weight: 700;
+  color: #C4F36A;
+}
+
+.passport-track {
+  width: 100%;
+  height: 7px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.09);
+  overflow: hidden;
+  margin-bottom: 26px;
+}
+
+.passport-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: #C4F36A;
+  transition: width 300ms ease;
+}
+
+.passport-cat-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 36px;
+}
+
+.passport-cat-row {
+  display: grid;
+  grid-template-columns: 100px 1fr 38px;
+  align-items: center;
+  gap: 12px;
+}
+
+.passport-cat-name {
+  font-size: 13px;
+  color: #c2cfd4;
+}
+
+.passport-cat-track {
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.passport-cat-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: rgba(196, 243, 106, 0.8);
+  transition: width 300ms ease;
+}
+
+.passport-cat-count {
+  font-size: 12px;
+  color: #8fa3ab;
+  text-align: right;
+}
+
+/* 3. Achievement Stamps Collection */
+.passport-stamps-section {
+  padding-top: 36px;
+}
+
+.passport-stamps-head {
+  margin-bottom: 24px;
+}
+
+.passport-stamps-head h2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #f5f1e8;
+}
+
+.passport-stamps-head p {
+  margin-top: 4px;
+  font-size: 14px;
+  color: #9eb0b8;
+}
+
+.stamps-collection {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 24px 16px;
+}
+
+.stamp-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  padding: 12px 8px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #f5f1e8;
+  transition: background-color 150ms ease, opacity 150ms ease;
+}
+
+.stamp-item:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.stamp-item.is-locked {
+  opacity: 0.52;
+}
+
+.stamp-item.is-locked:hover {
+  opacity: 0.88;
+}
+
+.stamp-item-name {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #dce4e2;
+}
+
+.stamp-item.is-locked .stamp-item-name {
+  font-weight: 500;
+  color: #9eb0b8;
+}
+
+.stamp-item-date {
+  font-size: 11px;
+  color: #C4F36A;
+}
+
+@media (max-width: 680px) {
+  .passport-cat-list {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .passport-profile-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 480px) {
+  .stamps-collection {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

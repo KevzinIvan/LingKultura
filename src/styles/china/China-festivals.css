@@ -1,0 +1,192 @@
+.china-festivals {
+  padding: 72px 0 24px;
+}
+
+.china-festival-heading {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.china-festival-heading > .china-section-label {
+  font-size: clamp(20px, 2.4vw, 32px);
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.china-festival-media {
+  position: relative;
+  width: min(100%, 900px);
+  margin: 0 auto;
+}
+
+.china-festival-track {
+  position: relative;
+  height: clamp(320px, 46vw, 560px);
+  perspective: 1200px;
+  transform-style: preserve-3d;
+}
+
+.china-festival-slide {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 70%;
+  height: 78%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  transform-style: preserve-3d;
+  transition:
+    transform 600ms ease,
+    opacity 600ms ease,
+    filter 600ms ease;
+}
+
+.china-festival-slide[data-position="0"] {
+  z-index: 3;
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.china-festival-slide[data-position="-1"] {
+  z-index: 2;
+  opacity: 0.75;
+  transform: translate(calc(-50% - 78%), -50%) scale(0.82) rotateY(16deg)
+    translateZ(-120px);
+}
+
+.china-festival-slide[data-position="1"] {
+  z-index: 2;
+  opacity: 0.75;
+  transform: translate(calc(-50% + 78%), -50%) scale(0.82) rotateY(-16deg)
+    translateZ(-120px);
+}
+
+.china-festival-slide[data-position="-2"],
+.china-festival-slide[data-position="2"] {
+  z-index: 1;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, -50%) scale(0.65) translateZ(-240px);
+}
+
+.china-festival-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+}
+
+.china-festival-pagination {
+  position: absolute;
+  right: 0;
+  bottom: 8px;
+  left: 0;
+  z-index: 5;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.china-festival-pagination button {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #c8cdd1;
+  cursor: pointer;
+}
+
+.china-festival-pagination button[aria-pressed="true"] {
+  background: var(--china-red);
+}
+
+.china-festival-controls {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px;
+  pointer-events: none;
+}
+
+.china-festival-controls button {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.92);
+  color: #101820;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.china-festival-controls button:hover,
+.china-festival-controls button:focus-visible {
+  background: var(--china-red);
+  color: #fff;
+  outline: none;
+}
+
+.china-festival-copy {
+  width: min(100%, 900px);
+  margin: 32px auto 0;
+  text-align: center;
+}
+
+.china-festival-count {
+  color: var(--china-red);
+  font-size: 13px;
+  letter-spacing: 3px;
+}
+
+.china-festival-copy h2 {
+  margin: 12px 0;
+  color: #000;
+  font-size: clamp(32px, 4vw, 56px);
+  line-height: 1.05;
+  letter-spacing: -1px;
+}
+
+.china-festival-place {
+  color: var(--china-red);
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.china-festival-description {
+  margin-top: 20px;
+  color: #737c82;
+  font-size: 22px;
+  line-height: 1.75;
+}
+
+@media (max-width: 700px) {
+  .china-festivals {
+    padding-top: 56px;
+  }
+
+  .china-festival-heading {
+    margin-bottom: 24px;
+  }
+
+  .china-festival-track {
+    height: clamp(300px, 80vw, 420px);
+  }
+
+  .china-festival-copy {
+    margin-top: 24px;
+  }
+
+  .china-festival-copy h2 {
+    font-size: clamp(36px, 12vw, 52px);
+  }
+}

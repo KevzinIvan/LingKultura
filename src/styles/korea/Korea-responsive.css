@@ -1,0 +1,86 @@
+@media (max-width: 700px) {
+  .korea-summary {
+    min-height: 100svh;
+  }
+
+  .korea-summary-inner {
+    width: min(100% - 32px, 1120px);
+    padding: 72px 0 24px;
+  }
+
+  .korea-summary .korea-intro {
+    padding-bottom: 32px;
+  }
+
+  .korea-summary .korea-intro h1 {
+    font-size: clamp(64px, 20vw, 92px);
+  }
+
+  .korea-summary .korea-lead {
+    font-size: 17px;
+  }
+
+  .korea-summary .korea-facts div {
+    min-height: 92px;
+    padding: 16px 10px;
+  }
+
+  .korea-content {
+    width: min(100% - 32px, 90%);
+    padding-top: 56px;
+  }
+
+  .korea-content > hr {
+    margin: 80px 0 48px;
+  }
+
+  .korea-summary .korea-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .korea-story-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding-top: 56px;
+  }
+
+  .korea-story-gallery-first .korea-story-gallery {
+    order: -1;
+  }
+
+  .korea-story-copy h2 {
+    font-size: clamp(36px, 12vw, 52px);
+  }
+
+  .korea-story-gallery {
+    width: 100%;
+    height: 520px;
+  }
+
+  .korea-story-section,
+  .korea-seasons,
+  .korea-festivals {
+    padding-top: 56px;
+  }
+
+  .korea-festival-heading {
+    margin-bottom: 24px;
+  }
+
+  .korea-festival-track {
+    height: clamp(300px, 80vw, 420px);
+  }
+
+  .korea-festival-copy {
+    margin-top: 24px;
+  }
+
+  .korea-festival-copy h2 {
+    font-size: clamp(36px, 12vw, 52px);
+  }
+
+  .korea-story-description,
+  .korea-festival-description {
+    font-size: 18px;
+  }
+}

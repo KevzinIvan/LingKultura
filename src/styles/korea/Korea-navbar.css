@@ -1,0 +1,99 @@
+.korea-navbar {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  pointer-events: none;
+}
+
+.korea-navbar .korea-back-link,
+.korea-navbar .korea-language-switch,
+.korea-navbar .korea-tool-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #f5f1e8;
+  font-size: 14px;
+  text-decoration: none;
+  pointer-events: auto;
+}
+
+.korea-navbar .korea-back-link {
+  position: absolute;
+  top: 32px;
+  left: max(24px, 5%);
+}
+
+.korea-navbar .korea-quick-nav {
+  position: absolute;
+  top: 32px;
+  right: max(24px, 5%);
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  pointer-events: auto;
+}
+
+.korea-navbar .korea-language-switch {
+  gap: 8px;
+}
+
+.korea-navbar svg {
+  flex-shrink: 0;
+  font-size: 16px;
+}
+
+.korea-navbar .korea-language-switch button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.korea-navbar .korea-language-switch button[aria-pressed="true"] {
+  font-weight: 700;
+}
+
+.korea-navbar .korea-quick-nav,
+.korea-navbar .korea-language-switch,
+.korea-navbar .korea-language-switch button,
+.korea-navbar .korea-tool-link {
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+.korea-navbar .korea-back-link:hover,
+.korea-navbar .korea-language-switch button:hover,
+.korea-navbar .korea-tool-link:hover {
+  color: #c8cdd1;
+}
+
+.korea-navbar .korea-tool-link[aria-current="page"] {
+  color: var(--korea-sky);
+  font-weight: 700;
+}
+
+.korea-navbar :focus-visible {
+  outline: 2px solid var(--korea-sky);
+  outline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+  .korea-navbar .korea-back-link {
+    top: 20px;
+  }
+
+  .korea-navbar .korea-quick-nav {
+    top: 52px;
+    right: 16px;
+  }
+
+  .korea-navbar .korea-back-link,
+  .korea-navbar .korea-language-switch,
+  .korea-navbar .korea-tool-link,
+  .korea-navbar .korea-language-switch button {
+    font-size: 12px;
+  }
+}

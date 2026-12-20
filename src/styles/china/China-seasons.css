@@ -1,0 +1,138 @@
+.china-seasons {
+  padding: 72px 0 24px;
+  color: #101820;
+}
+
+.china-seasons-heading {
+  max-width: 720px;
+  margin: 0 auto 36px;
+  text-align: center;
+}
+
+.china-seasons-heading > .china-eyebrow {
+  color: var(--china-red);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.china-seasons-heading h2 {
+  margin: 14px 0;
+  font-size: clamp(32px, 4vw, 52px);
+  line-height: 1.1;
+  letter-spacing: -1px;
+}
+
+.china-seasons-heading > p:last-child {
+  color: #737c82;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.china-season-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.china-season-card {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  padding: 24px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 12px;
+  isolation: isolate;
+  color: #f5f1e8;
+}
+
+.china-season-card::before,
+.china-season-card::after {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  content: "";
+}
+
+.china-season-card::before {
+  background: var(--season-background) center / cover no-repeat;
+  filter: blur(4px);
+  transform: scale(1.06);
+}
+
+.china-season-card::after {
+  background: linear-gradient(
+    135deg,
+    rgba(17, 24, 32, 0.52),
+    rgba(24, 18, 24, 0.42)
+  );
+}
+
+.china-season-icon {
+  width: 26px;
+  height: 26px;
+  color: #f5f1e8;
+}
+
+.china-season-period {
+  margin: 22px 0 8px;
+  color: var(--china-gold);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.china-season-card h3 {
+  margin: 0 0 12px;
+  font-size: 24px;
+  color: #f5f1e8;
+}
+
+.china-season-description {
+  margin: 0;
+  color: #e1e3e4;
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+@media (max-width: 900px) {
+  .china-season-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .china-seasons {
+    padding-top: 56px;
+  }
+
+  .china-seasons-heading {
+    margin-bottom: 24px;
+  }
+
+  .china-seasons-heading > p:last-child {
+    font-size: 16px;
+  }
+
+  .china-season-grid {
+    gap: 12px;
+  }
+
+  .china-season-card {
+    padding: 18px 14px;
+  }
+
+  .china-season-period {
+    margin-top: 16px;
+    font-size: 12px;
+  }
+
+  .china-season-card h3 {
+    font-size: 20px;
+  }
+
+  .china-season-description {
+    font-size: 16px;
+  }
+}

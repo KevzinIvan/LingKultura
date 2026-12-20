@@ -1,0 +1,169 @@
+.teams-page {
+  max-width: 960px;
+}
+
+.teams-header {
+  max-width: 640px;
+  margin-bottom: 32px;
+}
+
+.teams-header h1 {
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 700;
+  line-height: 1.12;
+  color: #f5f1e8;
+  margin-bottom: 8px;
+}
+
+/* 1. Leaderboard */
+.leaderboard-section {
+  margin-bottom: 44px;
+}
+
+.leaderboard-section h2,
+.teams-directory h2 {
+  font-size: 19px;
+  font-weight: 700;
+  color: #f5f1e8;
+  margin-bottom: 14px;
+}
+
+.leaderboard-table-wrap {
+  overflow-x: auto;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.leaderboard-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 420px;
+}
+
+.leaderboard-table th,
+.leaderboard-table td {
+  padding: 14px 12px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  font-size: 14px;
+  color: #d6dcd9;
+}
+
+.leaderboard-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.leaderboard-table th {
+  font-size: 12px;
+  font-weight: 600;
+  color: #8fa3ab;
+}
+
+.leaderboard-table tr.is-user-team {
+  background: rgba(196, 243, 106, 0.06);
+}
+
+.leaderboard-table tr.is-user-team td {
+  color: #f5f1e8;
+}
+
+.col-rank {
+  width: 72px;
+  color: #9eb0b8;
+  font-variant-numeric: tabular-nums;
+}
+
+.col-team {
+  font-weight: 600;
+  color: #f5f1e8;
+}
+
+.user-team-tag {
+  margin-left: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #C4F36A;
+}
+
+.col-num {
+  width: 110px;
+  text-align: right !important;
+  font-variant-numeric: tabular-nums;
+}
+
+.col-points {
+  font-weight: 700;
+  color: #f5f1e8;
+}
+
+/* 2. Available Teams */
+.teams-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.team-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 20px 22px;
+  border-radius: 10px;
+  background: #141f29;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.team-card.is-joined {
+  border-color: rgba(196, 243, 106, 0.45);
+}
+
+.team-card-info h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #f5f1e8;
+  line-height: 1.25;
+}
+
+.team-card-info p {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #9eb0b8;
+}
+
+.team-card-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.joined-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #C4F36A;
+}
+
+.leave-link-btn {
+  padding: 4px 2px;
+  border: none;
+  background: transparent;
+  color: #9eb0b8;
+  font-size: 13px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.leave-link-btn:hover {
+  color: #f5f1e8;
+}
+
+@media (max-width: 680px) {
+  .teams-grid {
+    grid-template-columns: 1fr;
+  }
+}

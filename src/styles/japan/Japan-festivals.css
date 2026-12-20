@@ -1,0 +1,170 @@
+.japan-festivals {
+  padding: 72px 0 24px;
+}
+
+.japan-festival-heading {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.japan-festival-heading > .angka {
+  font-size: clamp(20px, 2.4vw, 32px);
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.japan-festival-media {
+  position: relative;
+  width: min(100%, 900px);
+  margin: 0 auto;
+}
+
+.japan-festival-track {
+  position: relative;
+  height: clamp(320px, 46vw, 560px);
+  perspective: 1200px;
+  transform-style: preserve-3d;
+}
+
+.japan-festival-slide {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 70%;
+  height: 78%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  transform-style: preserve-3d;
+  transition:
+    transform 600ms ease,
+    opacity 600ms ease,
+    filter 600ms ease;
+}
+
+.japan-festival-slide[data-position="0"] {
+  z-index: 3;
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.japan-festival-slide[data-position="-1"] {
+  z-index: 2;
+  opacity: 0.75;
+  transform: translate(calc(-50% - 78%), -50%) scale(0.82) rotateY(16deg)
+    translateZ(-120px);
+}
+
+.japan-festival-slide[data-position="1"] {
+  z-index: 2;
+  opacity: 0.75;
+  transform: translate(calc(-50% + 78%), -50%) scale(0.82) rotateY(-16deg)
+    translateZ(-120px);
+}
+
+.japan-festival-slide[data-position="-2"],
+.japan-festival-slide[data-position="2"] {
+  z-index: 1;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, -50%) scale(0.65) translateZ(-240px);
+}
+
+.japan-festival-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+}
+
+.japan-festival-pagination {
+  position: absolute;
+  right: 0;
+  bottom: 8px;
+  left: 0;
+  z-index: 5;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.japan-festival-pagination button {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #c8cdd1;
+  cursor: pointer;
+}
+
+.japan-festival-pagination button[aria-pressed="true"] {
+  background: #ba2636;
+}
+
+.japan-festival-controls {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px;
+  pointer-events: none;
+}
+
+.japan-festival-controls button {
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 255, 255, 0.92);
+  color: #101820;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.japan-festival-controls button:hover,
+.japan-festival-controls button:focus-visible {
+  background: #e8a0ad;
+  color: #4a1720;
+  outline: none;
+}
+
+.japan-festival-copy {
+  width: min(100%, 900px);
+  margin: 32px auto 0;
+  text-align: center;
+}
+
+.japan-festival-count {
+  color: #ba2636;
+  font-size: 13px;
+  letter-spacing: 3px;
+}
+
+.japan-festival-copy h2 {
+  margin: 12px 0;
+  font-size: clamp(32px, 4vw, 56px);
+  line-height: 1.05;
+  color: black;
+  letter-spacing: -1px;
+}
+
+.japan-festival-place {
+  color: #ba2636;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.japan-festival-description {
+  margin-top: 20px;
+  color: #737c82;
+  font-size: 22px;
+  line-height: 1.75;
+}

@@ -1,0 +1,815 @@
+export const PASSING_SCORE = 70
+
+export const missionQuizzes = {
+  // ================= TECHNOLOGY =================
+  'tech-globe-scout': [
+    {
+      id: 'q1',
+      prompt: {
+        en: 'What web technology allows an interactive 3D globe to render inside a browser without extra plugins?',
+        id: 'Teknologi web apa yang memungkinkan globe 3D interaktif tampil langsung di browser tanpa plugin tambahan?',
+      },
+      options: {
+        en: ['WebGL', 'FTP', 'SMTP', 'Markdown'],
+        id: ['WebGL', 'FTP', 'SMTP', 'Markdown'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'WebGL renders hardware-accelerated 2D and 3D graphics directly in modern web browsers.',
+        id: 'WebGL menampilkan grafis 2D dan 3D dengan akselerasi perangkat keras langsung di browser modern.',
+      },
+    },
+    {
+      id: 'q2',
+      prompt: {
+        en: 'What are coordinates made of when placing a country marker on a globe?',
+        id: 'Komponen apa yang digunakan untuk menentukan posisi penanda negara pada globe?',
+      },
+      options: {
+        en: ['Pixels and font size', 'Latitude and longitude', 'Title and subtitle', 'Width and height'],
+        id: ['Piksel dan ukuran font', 'Lintang (latitude) dan bujur (longitude)', 'Judul dan subjudul', 'Lebar dan tinggi'],
+      },
+      answer: 1,
+      explanation: {
+        en: 'Latitude measures north-south position, while longitude measures east-west position on Earth.',
+        id: 'Latitude mengukur posisi utara-selatan, sedangkan longitude mengukur posisi timur-barat di Bumi.',
+      },
+    },
+    {
+      id: 'q3',
+      prompt: {
+        en: 'Why does CultureMap group countries by continent on the Globe page?',
+        id: 'Mengapa CultureMap mengelompokkan negara berdasarkan benua di halaman Globe?',
+      },
+      options: {
+        en: ['To hide all country information', 'To make navigation simpler and reduce visual clutter', 'To prevent zooming in', 'To increase file size'],
+        id: ['Untuk menyembunyikan informasi negara', 'Agar navigasi lebih sederhana dan tidak terlalu ramai', 'Untuk mencegah zoom', 'Untuk memperbesar ukuran file'],
+      },
+      answer: 1,
+      explanation: {
+        en: 'Grouping markers by continent keeps the globe readable and guides users step by step.',
+        id: 'Pengelompokan per benua membuat globe tetap rapi dan memandu pengguna secara bertahap.',
+      },
+    },
+    {
+      id: 'q4',
+      prompt: {
+        en: 'Which interaction lets you inspect the opposite side of a 3D globe?',
+        id: 'Interaksi apa yang memungkinkan kamu melihat sisi berlawanan dari globe 3D?',
+      },
+      options: {
+        en: ['Refreshing the page', 'Rotating or dragging the globe', 'Closing the browser tab', 'Clearing cookies'],
+        id: ['Memuat ulang halaman', 'Memutar atau menggeser globe', 'Menutup tab browser', 'Menghapus cookie'],
+      },
+      answer: 1,
+      explanation: {
+        en: 'Dragging rotates the 3D camera around the globe so you can explore every region.',
+        id: 'Menggeser (drag) memutar kamera 3D mengelilingi globe sehingga semua wilayah bisa dijelajahi.',
+      },
+    },
+  ],
+
+  'tech-a11y-audit': [
+    {
+      id: 'q1',
+      prompt: {
+        en: 'Which keyboard key is commonly used to move focus between links and buttons?',
+        id: 'Tombol keyboard mana yang umum digunakan untuk berpindah fokus antar tautan dan tombol?',
+      },
+      options: {
+        en: ['Tab', 'Caps Lock', 'Delete', 'Insert'],
+        id: ['Tab', 'Caps Lock', 'Delete', 'Insert'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Pressing Tab moves forward through interactive elements; Shift+Tab moves backward.',
+        id: ['Tombol Tab memindahkan fokus ke elemen interaktif berikutnya; Shift+Tab ke sebelumnya.'][0],
+      },
+    },
+    {
+      id: 'q2',
+      prompt: {
+        en: 'Why is strong color contrast between text and background important?',
+        id: 'Mengapa kontras warna yang kuat antara teks dan latar belakang itu penting?',
+      },
+      options: {
+        en: ['It makes the page load slower', 'It improves readability for all users, including on dim screens', 'It removes the need for headings', 'It hides buttons from mobile users'],
+        id: ['Membuat halaman lebih lambat', 'Meningkatkan keterbacaan bagi semua pengguna, termasuk di layar redup', 'Menghilangkan kebutuhan judul', 'Menyembunyikan tombol dari pengguna ponsel'],
+      },
+      answer: 1,
+      explanation: {
+        en: 'Good contrast ensures text stays legible for users with low vision or bright outdoor glare.',
+        id: 'Kontras yang baik menjaga teks tetap terbaca baik bagi pengguna dengan keterbatasan penglihatan maupun di luar ruangan.',
+      },
+    },
+    {
+      id: 'q3',
+      prompt: {
+        en: 'What is the purpose of an alt attribute on an image?',
+        id: 'Apa fungsi atribut alt pada elemen gambar?',
+      },
+      options: {
+        en: ['To add a background color', 'To provide a text description for screen readers or failed loads', 'To animate the image', 'To change font weight'],
+        id: ['Menambahkan warna latar', 'Memberikan deskripsi teks untuk pembaca layar atau saat gambar gagal dimuat', 'Menganimasikan gambar', 'Mengubah ketebalan huruf'],
+      },
+      answer: 1,
+      explanation: {
+        en: 'Alt text describes images for assistive technology and appears if an image cannot load.',
+        id: 'Teks alt menjelaskan isi gambar bagi teknologi bantu dan muncul saat gambar gagal dimuat.',
+      },
+    },
+    {
+      id: 'q4',
+      prompt: {
+        en: 'What does responsive design ensure for a website?',
+        id: 'Apa yang dipastikan oleh desain responsif pada sebuah website?',
+      },
+      options: {
+        en: ['It only works on wide monitors', 'It adapts smoothly across mobile, tablet, and desktop screens', 'It disables scrolling', 'It turns off all links'],
+        id: ['Hanya berjalan di monitor lebar', 'Tampil rapi menyesuaikan layar ponsel, tablet, dan desktop', 'Mematikan fitur scroll', 'Menonaktifkan semua tautan'],
+      },
+      answer: 1,
+      explanation: {
+        en: 'Responsive layouts adjust columns, spacing, and text sizing for every screen width.',
+        id: 'Layout responsif menyesuaikan kolom, jarak, dan ukuran teks untuk berbagai lebar layar.',
+      },
+    },
+  ],
+
+  'tech-low-data-story': [
+    {
+      id: 'q1',
+      prompt: {
+        en: 'Which image format usually gives smaller file sizes for web photos while keeping good quality?',
+        id: 'Format gambar mana yang umumnya menghasilkan ukuran file lebih kecil untuk foto web dengan kualitas tetap baik?',
+      },
+      options: {
+        en: ['WebP', 'BMP', 'RAW', 'TIFF'],
+        id: ['WebP', 'BMP', 'RAW', 'TIFF'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Modern formats like WebP compress photos much more efficiently than BMP or uncompressed TIFF.',
+        id: 'Format modern seperti WebP mengompresi foto jauh lebih efisien dibanding BMP atau TIFF.',
+      },
+    },
+    {
+      id: 'q2',
+      prompt: {
+        en: 'Why does CultureMap save mission progress in localStorage?',
+        id: 'Mengapa CultureMap menyimpan progres misi di localStorage?',
+      },
+      options: {
+        en: ['To send data to strangers', 'To keep user progress saved in the browser even without a backend or strong connection', 'To slow down page navigation', 'To delete completed stamps'],
+        id: ['Mengirim data ke orang asing', 'Menyimpan progres di browser meskipun tanpa backend atau koneksi stabil', 'Memperlambat navigasi', 'Menghapus stempel yang sudah didapat'],
+      },
+      answer: 1,
+      explanation: {
+        en: 'localStorage stores lightweight state directly on the device so students keep their progress across reloads.',
+        id: 'localStorage menyimpan data ringan langsung di perangkat agar progres tetap tersimpan saat halaman dimuat ulang.',
+      },
+    },
+    {
+      id: 'q3',
+      prompt: {
+        en: 'Which submission format uses the least mobile internet data?',
+        id: 'Format pengumpulan misi mana yang paling hemat kuota internet?',
+      },
+      options: {
+        en: ['A 10-minute 4K video', 'Short text reflection or quiz answers', 'A 200 MB uncompressed archive', 'A live HD broadcast'],
+        id: ['Video 4K 10 menit', 'Teks refleksi singkat atau jawaban kuis', 'Arsip 200 MB tanpa kompresi', 'Siaran langsung HD'],
+      },
+      answer: 1,
+      explanation: {
+        en: 'Text and structured answers require only a few bytes, making them ideal on weak connections.',
+        id: 'Teks dan jawaban terstruktur hanya membutuhkan sedikit data sehingga cocok untuk koneksi lambat.',
+      },
+    },
+    {
+      id: 'q4',
+      prompt: {
+        en: 'What is lazy loading in a React web application?',
+        id: 'Apa yang dimaksud dengan lazy loading pada aplikasi web React?',
+      },
+      options: {
+        en: ['Refusing to load any pages', 'Loading heavy components only when the user opens them', 'Removing CSS files', 'Increasing initial download size'],
+        id: ['Menolak memuat halaman', 'Memuat komponen berat hanya saat dibutuhkan oleh pengguna', 'Menghapus file CSS', 'Memperbesar unduhan awal'],
+      },
+      answer: 1,
+      explanation: {
+        en: 'Lazy loading reduces the initial bundle size so the home screen opens faster on slow devices.',
+        id: 'Lazy loading mengecilkan ukuran bundel awal sehingga halaman pertama terbuka lebih cepat.',
+      },
+    },
+  ],
+
+  // ================= LANGUAGE =================
+  'lang-japan-dialects': [
+    {
+      id: 'q1',
+      prompt: {
+        en: 'In Hokkaido dialect, what does "Namara samui" (なまら寒い) mean?',
+        id: 'Dalam dialek Hokkaido, apa arti ungkapan "Namara samui" (なまら寒い)?',
+      },
+      options: {
+        en: ['It is very cold', 'Good morning', 'Thank you very much', 'See you tomorrow'],
+        id: ['Cuacanya sangat dingin', 'Selamat pagi', 'Terima kasih banyak', 'Sampai jumpa besok'],
+      },
+      answer: 0,
+      explanation: {
+        en: '"Namara" is a casual Hokkaido word meaning "very" (totemo in standard Japanese).',
+        id: '"Namara" adalah kata santai khas Hokkaido yang berarti "sangat" (totemo dalam bahasa Jepang standar).',
+      },
+    },
+    {
+      id: 'q2',
+      prompt: {
+        en: 'How is "namara samui" pronounced according to Japanese mora rhythm?',
+        id: 'Bagaimana cara melafalkan "namara samui" dengan ritme ketukan bahasa Jepang?',
+      },
+      options: {
+        en: ['Stress only the first syllable', 'na-ma-ra sa-mu-i with even beats', 'Skip all vowels', 'Say it backwards'],
+        id: ['Tekan suku kata pertama saja', 'na-ma-ra sa-mu-i dengan ketukan rata', 'Lewati semua vokal', 'Ucapkan secara terbalik'],
+      },
+      answer: 1,
+      explanation: {
+        en: 'Japanese gives each mora (na-ma-ra sa-mu-i) roughly equal timing and clear vowels.',
+        id: 'Bahasa Jepang memberi ketukan rata pada tiap suku bunyi dengan vokal yang jelas.',
+      },
+    },
+    {
+      id: 'q3',
+      prompt: {
+        en: 'What is a regional dialect?',
+        id: 'Apa yang dimaksud dengan dialek daerah?',
+      },
+      options: {
+        en: ['A secret computer password', 'A local variation of a language with unique words or pronunciation', 'A formal legal document', 'An error in grammar books'],
+        id: ['Kata sandi komputer rahasia', 'Variasi lokal suatu bahasa dengan kosakata atau pelafalan khas', 'Dokumen hukum resmi', 'Kesalahan dalam buku tata bahasa'],
+      },
+      answer: 1,
+      explanation: {
+        en: 'Dialects reflect local history and identity while staying connected to the wider language.',
+        id: 'Dialek mencerminkan sejarah dan identitas setempat serta tetap terhubung dengan bahasa utamanya.',
+      },
+    },
+    {
+      id: 'q4',
+      prompt: {
+        en: 'Which standard Japanese word replaces "namara" in formal situations?',
+        id: 'Kata bahasa Jepang standar mana yang menggantikan "namara" dalam situasi formal?',
+      },
+      options: {
+        en: ['Totemo (とても)', 'Arigato (ありがとう)', 'Sumimasen (すみません)', 'Sayonara (さようなら)'],
+        id: ['Totemo (とても)', 'Arigato (ありがとう)', 'Sumimasen (すみません)', 'Sayonara (さようなら)'],
+      },
+      answer: 0,
+      explanation: {
+        en: '"Totemo" means "very" in standard Japanese and is safe to use in polite conversation.',
+        id: '"Totemo" berarti "sangat" dalam bahasa Jepang standar dan umum dipakai di situasi sopan.',
+      },
+    },
+  ],
+
+  'lang-china-tones': [
+    {
+      id: 'q1',
+      prompt: {
+        en: 'What writing system connects speakers across many different regions of China?',
+        id: 'Sistem tulisan apa yang menghubungkan penutur dari berbagai wilayah di Tiongkok?',
+      },
+      options: {
+        en: ['Hangul', 'Hanzi (Chinese characters)', 'Katakana', 'Cyrillic'],
+        id: ['Hangul', 'Hanzi (aksara Tiongkok)', 'Katakana', 'Sirilik'],
+      },
+      answer: 1,
+      explanation: {
+        en: 'Even when spoken dialects differ, shared Hanzi characters allow written communication.',
+        id: 'Meski dialek lisan berbeda-beda, aksara Hanzi memungkinkan komunikasi tertulis yang dipahami bersama.',
+      },
+    },
+    {
+      id: 'q2',
+      prompt: {
+        en: 'What does the encouraging Mandarin phrase "Jiā yóu!" (加油!) mean?',
+        id: 'Apa arti ungkapan penyemangat bahasa Mandarin "Jiā yóu!" (加油!)?',
+      },
+      options: {
+        en: ['Please sit down', 'Keep it up! / You got this!', 'Where is the station?', 'I am sleepy'],
+        id: ['Silakan duduk', 'Semangat! / Kamu pasti bisa!', 'Di mana stasiunnya?', 'Saya mengantuk'],
+      },
+      answer: 1,
+      explanation: {
+        en: '"Jiā yóu" literally means "add oil" and is commonly used to cheer friends on.',
+        id: '"Jiā yóu" secara harfiah berarti "tambah bahan bakar" dan dipakai untuk menyemangati teman.',
+      },
+    },
+    {
+      id: 'q3',
+      prompt: {
+        en: 'Why do tones matter in Mandarin Chinese?',
+        id: 'Mengapa nada (tones) penting dalam bahasa Mandarin?',
+      },
+      options: {
+        en: ['They only affect font color', 'Changing the tone can change a word’s meaning', 'They are only used in songs', 'They make sentences longer'],
+        id: ['Hanya memengaruhi warna teks', 'Perubahan nada dapat mengubah arti kata', 'Hanya digunakan saat bernyanyi', 'Membuat kalimat lebih panjang'],
+      },
+      answer: 1,
+      explanation: {
+        en: 'Mandarin is a tonal language, so the pitch contour helps distinguish different words.',
+        id: 'Mandarin adalah bahasa bernada, sehingga naik-turun nada membedakan makna kata.',
+      },
+    },
+    {
+      id: 'q4',
+      prompt: {
+        en: 'What is the main benefit of Pinyin for language learners?',
+        id: 'Apa manfaat utama Pinyin bagi pelajar bahasa Mandarin?',
+      },
+      options: {
+        en: ['It shows pronunciation and tone marks using the Latin alphabet', 'It replaces all maps', 'It translates videos automatically', 'It deletes characters'],
+        id: ['Menunjukkan pelafalan dan tanda nada memakai alfabet Latin', 'Menggantikan semua peta', 'Menerjemahkan video otomatis', 'Menghapus aksara'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Pinyin helps beginners read sounds and tones while learning Chinese characters.',
+        id: 'Pinyin membantu pemula membaca bunyi dan nada sambil mempelajari aksara Hanzi.',
+      },
+    },
+  ],
+
+  'lang-korea-hangul': [
+    {
+      id: 'q1',
+      prompt: {
+        en: 'What is the name of the Korean writing system?',
+        id: 'Apa nama sistem tulisan bahasa Korea?',
+      },
+      options: {
+        en: ['Hangul', 'Hiragana', 'Kanji', 'Tifinagh'],
+        id: ['Hangul', 'Hiragana', 'Kanji', 'Tifinagh'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Hangul is the Korean alphabet known for its logical, easy-to-learn phonetic design.',
+        id: 'Hangul adalah alfabet Korea yang dikenal logis dan mudah dipelajari berdasarkan bunyi.',
+      },
+    },
+    {
+      id: 'q2',
+      prompt: {
+        en: 'What does the friendly Korean phrase "Ga-chi hae-bwa-yo!" (같이 해봐요!) mean?',
+        id: 'Apa arti ungkapan Korea "Ga-chi hae-bwa-yo!" (같이 해봐요!)?',
+      },
+      options: {
+        en: ['Let’s try it together!', 'Goodbye for now', 'The food is spicy', 'See you next year'],
+        id: ['Ayo kita coba bersama!', 'Sampai jumpa dulu', 'Makanannya pedas', 'Sampai tahun depan'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'It is a warm, polite way to invite someone to collaborate on a task or activity.',
+        id: 'Ungkapan ini adalah cara hangat dan sopan untuk mengajak teman bekerja sama.',
+      },
+    },
+    {
+      id: 'q3',
+      prompt: {
+        en: 'What do Koreans call regional dialects like Busan or Jeju speech?',
+        id: 'Apa sebutan untuk dialek daerah di Korea seperti dialek Busan atau Jeju?',
+      },
+      options: {
+        en: ['Satoori', 'Hanbok', 'Bibimbap', 'Kimchi'],
+        id: ['Satoori', 'Hanbok', 'Bibimbap', 'Kimchi'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Satoori refers to regional Korean dialects with distinctive intonation and vocabulary.',
+        id: 'Satoori adalah sebutan dialek daerah Korea yang memiliki intonasi dan kosakata khas.',
+      },
+    },
+    {
+      id: 'q4',
+      prompt: {
+        en: 'When meeting a student from another school for the first time, which tone is best?',
+        id: 'Saat pertama kali menyapa pelajar dari sekolah lain, gaya bahasa mana yang paling tepat?',
+      },
+      options: {
+        en: ['Polite and friendly', 'Rude and abrupt', 'Completely silent', 'Using only slang they cannot understand'],
+        id: ['Sopan dan ramah', 'Kasar dan ketus', 'Diam sepenuhnya', 'Hanya memakai istilah gaul yang sulit dipahami'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Polite, welcoming language helps new peers feel comfortable joining conversations.',
+        id: 'Bahasa yang sopan dan ramah membuat teman baru merasa nyaman ikut berinteraksi.',
+      },
+    },
+  ],
+
+  // ================= CULTURE =================
+  'cult-japan-seasons': [
+    {
+      id: 'q1',
+      prompt: {
+        en: 'Which Japanese festival features illuminated float parades held in Kyoto throughout July?',
+        id: 'Festival Jepang mana di Kyoto yang terkenal dengan parade wahana hias pada bulan Juli?',
+      },
+      options: {
+        en: ['Gion Matsuri', 'Lantern Festival', 'Royal Culture Festival', 'Carnival'],
+        id: ['Gion Matsuri', 'Festival Lampion', 'Royal Culture Festival', 'Karnaval'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Gion Matsuri is Kyoto’s famous month-long summer festival centered around Yasaka Shrine.',
+        id: 'Gion Matsuri adalah festival musim panas terkenal selama sebulan di Kyoto.',
+      },
+    },
+    {
+      id: 'q2',
+      prompt: {
+        en: 'Which traditional Japanese dish pairs vinegared rice with ingredients like seafood or vegetables?',
+        id: 'Hidangan tradisional Jepang mana yang memadukan nasi ber-cuka dengan makanan laut atau sayuran?',
+      },
+      options: {
+        en: ['Sushi', 'Bibimbap', 'Croissant', 'Rendang'],
+        id: ['Sushi', 'Bibimbap', 'Croissant', 'Rendang'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Sushi is built around seasoned vinegared rice paired with varied fresh toppings.',
+        id: 'Sushi berbahan dasar nasi berbumbu cuka yang dipadukan dengan aneka isian segar.',
+      },
+    },
+    {
+      id: 'q3',
+      prompt: {
+        en: 'What natural event draws crowds to Japanese parks every spring?',
+        id: 'Fenomena alam apa yang ramai dinikmati warga di taman-taman Jepang setiap musim semi?',
+      },
+      options: {
+        en: ['Cherry blossoms (Sakura)', 'Snowstorms', 'Desert dust', 'Autumn leaf fall'],
+        id: ['Bunga sakura mekar', 'Badai salju', 'Debu gurun', 'Gugurnya daun musim gugur'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Hanami, or flower viewing under blooming sakura trees, is a cherished spring tradition.',
+        id: 'Hanami atau menikmati mekarnya bunga sakura adalah tradisi musim semi yang populer di Jepang.',
+      },
+    },
+    {
+      id: 'q4',
+      prompt: {
+        en: 'Which major city is the capital of Japan?',
+        id: 'Kota besar mana yang merupakan ibu kota Jepang?',
+      },
+      options: {
+        en: ['Tokyo', 'Seoul', 'Beijing', 'Bangkok'],
+        id: ['Tokyo', 'Seoul', 'Beijing', 'Bangkok'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Tokyo is Japan’s capital city and one of its main centers for culture and modern life.',
+        id: 'Tokyo adalah ibu kota Jepang sekaligus salah satu pusat budaya dan kehidupan modernnya.',
+      },
+    },
+  ],
+
+  'cult-china-heritage': [
+    {
+      id: 'q1',
+      prompt: {
+        en: 'Which historic stone fortification stretches across northern China?',
+        id: 'Bangunan bersejarah mana yang membentang di wilayah utara Tiongkok?',
+      },
+      options: {
+        en: ['The Great Wall of China', 'N Seoul Tower', 'Mount Fuji', 'Eiffel Tower'],
+        id: ['Tembok Besar Tiongkok', 'N Seoul Tower', 'Gunung Fuji', 'Menara Eiffel'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'The Great Wall was built and expanded across multiple dynasties to protect northern borders.',
+        id: 'Tembok Besar dibangun dan diperluas oleh beberapa dinasti untuk melindungi wilayah utara.',
+      },
+    },
+    {
+      id: 'q2',
+      prompt: {
+        en: 'Which Chinese festival is celebrated with glowing lanterns and marks the end of Lunar New Year?',
+        id: 'Festival Tiongkok mana yang dirayakan dengan lampion menyala sebagai penutup Tahun Baru Imlek?',
+      },
+      options: {
+        en: ['Lantern Festival', 'Tenjin Matsuri', 'Sanja Matsuri', 'Oktoberfest'],
+        id: ['Festival Lampion', 'Tenjin Matsuri', 'Sanja Matsuri', 'Oktoberfest'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'The Lantern Festival concludes the Lunar New Year season with light displays and community gatherings.',
+        id: 'Festival Lampion menutup rangkaian perayaan Imlek dengan lampion dan kebersamaan warga.',
+      },
+    },
+    {
+      id: 'q3',
+      prompt: {
+        en: 'Why are shared meals important during Lunar New Year?',
+        id: 'Mengapa makan bersama penting saat perayaan Tahun Baru Imlek?',
+      },
+      options: {
+        en: ['To celebrate family reunion and good wishes for the new year', 'To avoid talking to relatives', 'To throw away traditions', 'To work late at night'],
+        id: ['Merayakan kebersamaan keluarga dan harapan baik di tahun baru', 'Menghindari obrolan keluarga', 'Meninggalkan tradisi', 'Lembur malam'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Reunion dinners symbolize unity, gratitude, and hope for the year ahead.',
+        id: 'Makan malam bersama melambangkan persatuan, rasa syukur, dan harapan untuk tahun mendatang.',
+      },
+    },
+    {
+      id: 'q4',
+      prompt: {
+        en: 'What makes regional Chinese culture so diverse?',
+        id: 'Apa yang membuat budaya daerah di Tiongkok sangat beragam?',
+      },
+      options: {
+        en: ['Many ethnic groups, provinces, languages, and local cuisines', 'Every city has the exact same food', 'There is only one province', 'No festivals are celebrated'],
+        id: ['Banyak kelompok etnis, provinsi, bahasa, dan kuliner lokal', 'Semua kota punya makanan yang sama persis', 'Hanya ada satu provinsi', 'Tidak ada festival'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Geography and history shaped distinct dishes, arts, and customs across China’s regions.',
+        id: 'Geografi dan sejarah membentuk kuliner, seni, dan adat yang berbeda di setiap wilayah.',
+      },
+    },
+  ],
+
+  'cult-korea-living': [
+    {
+      id: 'q1',
+      prompt: {
+        en: 'What is the name of South Korea’s traditional colorful attire worn at palaces and holidays?',
+        id: 'Apa nama pakaian tradisional Korea yang sering dikenakan saat festival atau berkunjung ke istana?',
+      },
+      options: {
+        en: ['Hanbok', 'Kimono', 'Batik', 'Sari'],
+        id: ['Hanbok', 'Kimono', 'Batik', 'Sari'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Hanbok features graceful lines and vibrant colors worn during celebrations like the Royal Culture Festival.',
+        id: 'Hanbok memiliki potongan anggun dan warna cerah yang sering dipakai pada acara budaya.',
+      },
+    },
+    {
+      id: 'q2',
+      prompt: {
+        en: 'Which popular Korean dish mixes warm rice with seasoned vegetables, sauce, and often an egg?',
+        id: 'Hidangan Korea populer mana yang mencampur nasi hangat dengan sayuran berbumbu, saus, dan sering ditambah telur?',
+      },
+      options: {
+        en: ['Bibimbap', 'Soba', 'Tempura', 'Dim Sum'],
+        id: ['Bibimbap', 'Soba', 'Tempura', 'Dim Sum'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Bibimbap literally translates to "mixed rice" and balances colors, flavors, and textures.',
+        id: 'Bibimbap secara harfiah berarti "nasi campur" dengan paduan warna, rasa, dan tekstur.',
+      },
+    },
+    {
+      id: 'q3',
+      prompt: {
+        en: 'Which Seoul neighborhood is famous for preserving traditional Korean wooden houses (hanok)?',
+        id: 'Kawasan mana di Seoul yang terkenal melestarikan rumah tradisional kayu Korea (hanok)?',
+      },
+      options: {
+        en: ['Bukchon Hanok Village', 'Shibuya Crossing', 'Asakusa', 'Bondi Beach'],
+        id: ['Desa Bukchon Hanok', 'Shibuya Crossing', 'Asakusa', 'Bondi Beach'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Bukchon Hanok Village preserves historic courtyard houses right inside modern Seoul.',
+        id: 'Desa Bukchon Hanok menjaga rumah tradisional bersejarah di tengah kota Seoul modern.',
+      },
+    },
+    {
+      id: 'q4',
+      prompt: {
+        en: 'How does South Korea reflect both tradition and modern life?',
+        id: 'Bagaimana Korea Selatan memadukan tradisi dan kehidupan modern?',
+      },
+      options: {
+        en: ['Historic palaces and festivals coexist with modern cities and global pop culture', 'All old palaces were demolished', 'Modern technology is banned', 'No one celebrates holidays'],
+        id: ['Istana bersejarah dan festival berdampingan dengan kota modern dan budaya pop global', 'Semua istana lama dihancurkan', 'Teknologi modern dilarang', 'Tidak ada hari libur'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Seoul showcases ancient royal heritage right next to vibrant contemporary life.',
+        id: 'Seoul menampilkan warisan istana kuno berdampingan dengan dinamika kehidupan modern.',
+      },
+    },
+  ],
+
+  // ================= LEADERSHIP =================
+  'lead-join-team': [
+    {
+      id: 'q1',
+      prompt: {
+        en: 'A new student joins your cross-school team and seems shy. What is the best first step?',
+        id: 'Seorang teman baru bergabung ke tim lintas sekolahmu dan tampak pemalu. Langkah pertama apa yang terbaik?',
+      },
+      options: {
+        en: ['Ignore them until they speak', 'Greet them warmly and invite them to introduce themselves', 'Assign them the hardest task alone', 'Remove them from the team'],
+        id: ['Abaikan sampai ia bicara sendiri', 'Sapa dengan hangat dan ajak ia memperkenalkan diri', 'Berikan tugas tersulit sendirian', 'Keluarkan dari tim'],
+      },
+      answer: 1,
+      explanation: {
+        en: 'A warm welcome lowers hesitation and helps new members feel safe contributing.',
+        id: 'Sapaan hangat mengurangi rasa sungkan dan membuat anggota baru nyaman berkontribusi.',
+      },
+    },
+    {
+      id: 'q2',
+      prompt: {
+        en: 'Why do cross-school teams strengthen a student community?',
+        id: 'Mengapa tim lintas sekolah memperkuat komunitas pelajar?',
+      },
+      options: {
+        en: ['They keep students isolated', 'They combine diverse perspectives, skills, and local experiences', 'They make communication impossible', 'They only benefit one person'],
+        id: ['Membuat pelajar terisolasi', 'Menggabungkan beragam sudut pandang, keterampilan, dan pengalaman', 'Menghambat komunikasi', 'Hanya menguntungkan satu orang'],
+      },
+      answer: 1,
+      explanation: {
+        en: 'Collaborating across schools exposes students to fresh ideas and builds empathy.',
+        id: 'Kolaborasi lintas sekolah membuka wawasan baru dan menumbuhkan rasa empati.',
+      },
+    },
+    {
+      id: 'q3',
+      prompt: {
+        en: 'When two teammates disagree on which mission to do next, how should a leader respond?',
+        id: 'Jika dua anggota tim berbeda pendapat soal misi berikutnya, bagaimana sikap pemimpin yang baik?',
+      },
+      options: {
+        en: ['Interrupt both and pick without listening', 'Listen to both ideas and help the team vote or compromise', 'Cancel the team project', 'Blame one teammate publicly'],
+        id: ['Memotong pembicaraan dan memilih sendiri', 'Mendengarkan keduanya lalu mengajak tim berdiskusi atau voting', 'Membatalkan proyek tim', 'Menyalahkan salah satu anggota di depan umum'],
+      },
+      answer: 1,
+      explanation: {
+        en: 'Fair decision-making keeps trust high and helps everyone stay committed to the goal.',
+        id: 'Keputusan yang adil menjaga kepercayaan dan komitmen seluruh anggota tim.',
+      },
+    },
+    {
+      id: 'q4',
+      prompt: {
+        en: 'What makes a team goal clear and motivating?',
+        id: 'Apa yang membuat target tim terasa jelas dan memotivasi?',
+      },
+      options: {
+        en: ['Keeping it secret', 'Making it specific, realistic, and shared with everyone', 'Never checking progress', 'Changing it every hour'],
+        id: ['Merahasiakannya', 'Jelas, realistis, dan disepakati bersama', 'Tidak pernah memantau progres', 'Mengubahnya setiap jam'],
+      },
+      answer: 1,
+      explanation: {
+        en: 'Clear, realistic goals help every member understand how their small actions matter.',
+        id: 'Target yang jelas dan realistis membuat setiap anggota melihat dampak kontribusinya.',
+      },
+    },
+  ],
+
+  'lead-eco-action': [
+    {
+      id: 'q1',
+      prompt: {
+        en: 'You want to start a zero-plastic lunch habit in class. How can you encourage friends without being pushy?',
+        id: 'Kamu ingin memulai kebiasaan bekal tanpa plastik di kelas. Bagaimana cara mengajak teman tanpa memaksa?',
+      },
+      options: {
+        en: ['Criticize anyone who uses plastic', 'Lead by example and share simple tips that are easy to try', 'Hide their lunchboxes', 'Complain online'],
+        id: ['Mengkritik siapa pun yang memakai plastik', 'Memberi contoh nyata dan membagikan tips sederhana', 'Menyembunyikan kotak bekal mereka', 'Mengeluh di media sosial'],
+      },
+      answer: 1,
+      explanation: {
+        en: 'Positive role modeling inspires participation much better than blame or pressure.',
+        id: 'Memberi contoh positif jauh lebih efektif mengajak orang dibanding menyalahkan atau memaksa.',
+      },
+    },
+    {
+      id: 'q2',
+      prompt: {
+        en: 'Why should small community actions be tracked or shared?',
+        id: 'Mengapa aksi kecil di komunitas sebaiknya dicatat atau dibagikan?',
+      },
+      options: {
+        en: ['To brag constantly', 'To make progress visible and motivate others to join', 'To make simple tasks harder', 'To create paperwork'],
+        id: ['Untuk menyombongkan diri', 'Agar dampak terlihat dan memotivasi teman lain ikut bergerak', 'Membuat tugas sederhana jadi rumit', 'Sekadar menambah dokumen'],
+      },
+      answer: 1,
+      explanation: {
+        en: 'Seeing real results turns quiet individual habits into inspiring team momentum.',
+        id: 'Melihat hasil nyata mengubah kebiasaan kecil menjadi dorongan positif bagi tim.',
+      },
+    },
+    {
+      id: 'q3',
+      prompt: {
+        en: 'After completing a small school initiative, what is a smart leadership habit?',
+        id: 'Setelah menjalankan aksi kecil di sekolah, kebiasaan kepemimpinan apa yang baik dilakukan?',
+      },
+      options: {
+        en: ['Forget about everyone who helped', 'Thank participants and reflect on one thing to improve next time', 'Never do another project', 'Take all the credit alone'],
+        id: ['Melupakan semua yang membantu', 'Berterima kasih kepada peserta dan mengevaluasi satu hal untuk perbaikan', 'Tidak pernah membuat kegiatan lagi', 'Mengklaim semua hasil sendirian'],
+      },
+      answer: 1,
+      explanation: {
+        en: 'Appreciation and quick reflection help teams grow stronger with every activity.',
+        id: 'Apresiasi dan refleksi singkat membuat tim terus berkembang di setiap kegiatan.',
+      },
+    },
+    {
+      id: 'q4',
+      prompt: {
+        en: 'Which outcome shows measurable impact from a 1-day school eco action?',
+        id: 'Hasil mana yang menunjukkan dampak terukur dari aksi lingkungan sehari di sekolah?',
+      },
+      options: {
+        en: ['"We had a vague idea"', '"Six students brought reusable bottles instead of single-use plastic"', '"Maybe we will try next year"', '"Nothing happened"'],
+        id: ['"Kami punya ide samar"', '"Enam pelajar membawa botol minum guna ulang sebagai ganti plastik sekali pakai"', '"Mungkin tahun depan"', '"Tidak terjadi apa-apa"'],
+      },
+      answer: 1,
+      explanation: {
+        en: 'Specific counts make impact clear, honest, and easy for mentors to understand.',
+        id: 'Angka yang spesifik membuat dampak terlihat jelas, jujur, dan mudah dipahami.',
+      },
+    },
+  ],
+
+  'lead-peer-circle': [
+    {
+      id: 'q1',
+      prompt: {
+        en: 'You are hosting a 20-minute online cultural exchange with two schools. What helps start the session smoothly?',
+        id: 'Kamu memandu sesi tukar budaya daring 20 menit antar dua sekolah. Apa yang membantu sesi dimulai dengan hangat?',
+      },
+      options: {
+        en: ['Skip introductions completely', 'Start with a short bilingual icebreaker so everyone feels included', 'Talk nonstop for 20 minutes', 'Keep the agenda hidden'],
+        id: ['Langsung melewati perkenalan', 'Buka dengan icebreaker singkat dua bahasa agar semua merasa dilibatkan', 'Bicara sendiri selama 20 menit', 'Menyembunyikan susunan acara'],
+      },
+      answer: 1,
+      explanation: {
+        en: 'A brief bilingual icebreaker bridges language gaps and eases nervousness.',
+        id: 'Icebreaker singkat dua bahasa membantu mencairkan suasana dan menjembatani perbedaan bahasa.',
+      },
+    },
+    {
+      id: 'q2',
+      prompt: {
+        en: 'Why is assigning a Timekeeper helpful in a short group session?',
+        id: 'Mengapa peran Pengatur Waktu (Timekeeper) membantu dalam sesi singkat?',
+      },
+      options: {
+        en: ['To interrupt speakers rudely', 'To ensure every school gets fair time to share and answer questions', 'To end the meeting before anyone speaks', 'To mute everyone permanently'],
+        id: ['Untuk memotong pembicaraan dengan kasar', 'Agar setiap sekolah mendapat waktu berbagi dan tanya jawab secara adil', 'Mengakhiri rapat sebelum dimulai', 'Membisukan semua peserta selamanya'],
+      },
+      answer: 1,
+      explanation: {
+        en: 'Timekeeping protects balanced participation and keeps the session focused.',
+        id: 'Pengaturan waktu menjaga partisipasi tetap seimbang dan acara berjalan fokus.',
+      },
+    },
+    {
+      id: 'q3',
+      prompt: {
+        en: 'What should a Note-taker record during a cultural sharing call?',
+        id: 'Apa yang sebaiknya dicatat oleh Notulen selama sesi berbagi budaya?',
+      },
+      options: {
+        en: ['Every participant’s private password', 'Key takeaways, shared phrases, and follow-up ideas', 'Random emojis only', 'Nothing at all'],
+        id: ['Kata sandi pribadi peserta', 'Poin penting, ungkapan yang dibagikan, dan ide tindak lanjut', 'Hanya emoji acak', 'Tidak mencatat apa pun'],
+      },
+      answer: 1,
+      explanation: {
+        en: 'Concise notes let absent teammates learn from the exchange too.',
+        id: 'Catatan ringkas membantu anggota yang berhalangan hadir ikut belajar dari sesi tersebut.',
+      },
+    },
+    {
+      id: 'q4',
+      prompt: {
+        en: 'A participant hesitates because English is not their first language. How should the host react?',
+        id: 'Seorang peserta ragu berbicara karena bahasa Inggris bukan bahasa utamanya. Bagaimana sikap pembawa acara yang tepat?',
+      },
+      options: {
+        en: ['Rush them to speak faster', 'Offer patience, simple phrasing, or invite them to type in chat', 'Skip their turn', 'Laugh at their pronunciation'],
+        id: ['Menyuruhnya berbicara lebih cepat', 'Memberi waktu dengan sabar, kalimat sederhana, atau opsi menulis di chat', 'Melewati gilirannya', 'Menertawakan pelafalannya'],
+      },
+      answer: 1,
+      explanation: {
+        en: 'Flexible, patient hosting empowers cross-language learners to participate with confidence.',
+        id: 'Sikap sabar dan fleksibel memberi rasa aman bagi peserta lintas bahasa untuk percaya diri.',
+      },
+    },
+  ],
+}
+
+export function getQuizByMissionId(missionId) {
+  return missionQuizzes[missionId] || []
+}

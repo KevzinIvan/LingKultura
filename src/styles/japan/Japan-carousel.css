@@ -1,0 +1,55 @@
+.japan-gallery-track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.japan-gallery-track::-webkit-scrollbar {
+  display: none;
+}
+
+.japan-gallery-slide {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+}
+
+.japan-gallery-slide img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.japan-gallery-button {
+  position: absolute;
+  bottom: 18px;
+  z-index: 3;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: rgba(255, 255, 255, 0.92);
+  color: #101820;
+  cursor: pointer;
+}
+
+.japan-gallery-button:hover,
+.japan-gallery-button:focus-visible {
+  background: #e8a0ad;
+  color: #4a1720;
+  outline: none;
+}
+
+.japan-gallery-button-prev {
+  left: 18px;
+}
+
+.japan-gallery-button-next {
+  left: 70px;
+}

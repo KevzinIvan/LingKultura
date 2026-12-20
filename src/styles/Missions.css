@@ -1,0 +1,251 @@
+.missions-header {
+  max-width: 680px;
+  margin-bottom: 24px;
+}
+
+.missions-header h1 {
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 700;
+  line-height: 1.12;
+  color: #f5f1e8;
+  margin-bottom: 10px;
+}
+
+.missions-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.category-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cat-tab {
+  padding: 7px 14px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: transparent;
+  color: #b4c2c7;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cat-tab:hover {
+  border-color: rgba(255, 255, 255, 0.3);
+  color: #f5f1e8;
+}
+
+.cat-tab.is-active {
+  background: #C4F36A;
+  border-color: #C4F36A;
+  color: #101820;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.search-field {
+  flex: 1 1 240px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 12px;
+  height: 40px;
+  border-radius: 8px;
+  background: #141f29;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #8fa3ab;
+}
+
+.search-field input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: #f5f1e8;
+  font-size: 13px;
+  outline: none;
+}
+
+.filter-bar select {
+  height: 40px;
+  padding: 0 12px;
+  border-radius: 8px;
+  background: #141f29;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #d6dcd9;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.results-count {
+  color: #8fa3ab;
+  font-size: 13px;
+}
+
+.mission-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  align-items: stretch;
+  gap: 18px;
+}
+
+.mission-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: 100%;
+  padding: 22px;
+  border-radius: 10px;
+  background: #141f29;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: border-color 150ms ease;
+}
+
+.mission-card:hover {
+  border-color: rgba(196, 243, 106, 0.45);
+}
+
+.mission-card.is-done {
+  border-color: rgba(196, 243, 106, 0.38);
+}
+
+.mission-card-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.mission-cat-label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #92a5ad;
+}
+
+.mission-points-text {
+  font-size: 12px;
+  font-weight: 600;
+  color: #aebcc2;
+}
+
+.mission-card h2 {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #f5f1e8;
+}
+
+.mission-card p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #aebcc2;
+  flex: 1;
+}
+
+.mission-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 14px;
+  margin-top: 4px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.mission-meta-inline {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #8fa3ab;
+}
+
+.mission-meta-dot {
+  color: rgba(255, 255, 255, 0.25);
+}
+
+.progress-inline,
+.mission-open-link {
+  color: #C4F36A;
+  font-weight: 600;
+}
+
+.mission-open-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.mission-open-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.empty-state {
+  padding: 40px 24px;
+  text-align: center;
+  border-radius: 10px;
+  background: #141f29;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Compact Daily Language Practice */
+.missions-phrase-section {
+  margin-top: 48px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 28px;
+}
+
+.missions-phrase-copy h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #f5f1e8;
+}
+
+.missions-phrase-copy p {
+  margin-top: 6px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #9eb0b8;
+  max-width: 420px;
+}
+
+.missions-phrase-card .phrase-widget {
+  max-width: 520px;
+}
+
+@media (max-width: 900px) {
+  .missions-phrase-section {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .missions-phrase-card .phrase-widget {
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,200 @@
+/* Featured Missions on Home */
+.home-section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.home-section-head h2 {
+  font-size: clamp(21px, 2.6vw, 26px);
+  font-weight: 700;
+  color: #f5f1e8;
+}
+
+.home-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #C4F36A;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.home-text-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.home-missions-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 18px;
+}
+
+.home-mission-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: 100%;
+  padding: 22px;
+  border-radius: 10px;
+  background: #141f29;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: border-color 150ms ease;
+}
+
+.home-mission-card:hover {
+  border-color: rgba(196, 243, 106, 0.45);
+}
+
+.home-mission-card.is-done {
+  border-color: rgba(196, 243, 106, 0.38);
+}
+
+.hmc-meta-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #92a5ad;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.hmc-dot {
+  color: rgba(255, 255, 255, 0.25);
+}
+
+.home-mission-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #f5f1e8;
+}
+
+.hmc-desc {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #aebcc2;
+  flex: 1;
+}
+
+.hmc-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 14px;
+  margin-top: 4px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.hmc-info {
+  font-size: 12px;
+  color: #8fa3ab;
+}
+
+.hmc-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #C4F36A;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.hmc-action:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Editorial CultureMap Strip */
+.atlas-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 24px 0 4px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.atlas-copy {
+  max-width: 660px;
+}
+
+.atlas-copy h2 {
+  font-size: 19px;
+  font-weight: 700;
+  color: #f5f1e8;
+}
+
+.atlas-copy p {
+  margin-top: 6px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #9eb0b8;
+}
+
+.atlas-countries {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.atlas-countries a {
+  font-size: 13px;
+  color: #d6dcd9;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  padding-bottom: 2px;
+}
+
+.atlas-countries a:hover {
+  color: #C4F36A;
+  border-color: #C4F36A;
+}
+
+.atlas-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 1px solid rgba(196, 243, 106, 0.4);
+  color: #C4F36A;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.atlas-link:hover {
+  background: #C4F36A;
+  color: #101820;
+}
+
+@media (max-width: 960px) {
+  .home-missions-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .atlas-strip {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 640px) {
+  .home-missions-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,55 @@
+.korea-gallery-track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.korea-gallery-track::-webkit-scrollbar {
+  display: none;
+}
+
+.korea-gallery-slide {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+}
+
+.korea-gallery-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.korea-gallery-button {
+  position: absolute;
+  bottom: 18px;
+  z-index: 3;
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.92);
+  color: #101820;
+  cursor: pointer;
+}
+
+.korea-gallery-button:hover,
+.korea-gallery-button:focus-visible {
+  background: var(--korea-accent);
+  color: #fff;
+  outline: none;
+}
+
+.korea-gallery-button:first-child {
+  left: 18px;
+}
+
+.korea-gallery-button:last-child {
+  left: 70px;
+}

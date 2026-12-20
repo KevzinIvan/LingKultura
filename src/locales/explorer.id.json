@@ -1,0 +1,156 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "explore": "Jelajah",
+    "missions": "Misi",
+    "passport": "Culture Passport",
+    "about": "Tentang",
+    "menu": "Buka menu navigasi",
+    "points": "poin",
+    "switchLang": "Ganti bahasa",
+    "editProfile": "Ubah profil"
+  },
+  "footer": {
+    "tagline": "Jelajahi bahasa, tradisi, dan kisah yang membuat setiap budaya di dunia unik.",
+    "navLabel": "Jelajahi CultureMap",
+    "rights": "© {{year}} CultureMap. Seluruh hak cipta dilindungi.",
+    "motto": "Discover the world, beyond words."
+  },
+  "profile": {
+    "title": "Profil Penjelajah",
+    "subtitle": "Atur profil kamu untuk mencatat progres eksplorasi budaya dan koleksi lencana.",
+    "nameLabel": "Nama",
+    "namePlaceholder": "contoh: Alya Pratama",
+    "schoolLabel": "Sekolah (opsional)",
+    "schoolPlaceholder": "contoh: SMA Negeri 1 Bogor",
+    "locationLabel": "Kota / Negara",
+    "locationPlaceholder": "contoh: Bogor, Indonesia",
+    "avatarLabel": "Ikon",
+    "roleLabel": "Topik Favorit",
+    "save": "Simpan Profil",
+    "cancel": "Batal",
+    "setupCta": "Ubah profil",
+    "savedNote": "Tersimpan lokal di browser kamu."
+  },
+  "home": {
+    "greeting": "Jelajahi Dunia Melampaui Kata",
+    "greetingSub": "Temukan budaya, bahasa, tradisi, dan dialek daerah dari berbagai negara — lalu uji pemahamanmu lewat misi interaktif dan kumpulkan lencana di Culture Passport.",
+    "startMissions": "Lihat Daftar Misi",
+    "openPassport": "Culture Passport",
+    "exploreGlobe": "Buka Globe",
+    "stats": {
+      "points": "Poin",
+      "completed": "Selesai",
+      "stamps": "Lencana"
+    },
+    "progressLabel": "Progres eksplorasi",
+    "progressCount": "{{done}} dari {{total}} misi selesai",
+    "featuredTitle": "Misi Pilihan",
+    "viewAll": "Semua misi",
+    "dailyPhraseTitle": "Kartu Ungkapan Harian",
+    "dailyPhraseSub": "Latih ungkapan sehari-hari dari bahasa yang tersedia di CultureMap.",
+    "globeTitle": "Atlas Budaya & Bahasa Daerah",
+    "globeDesc": "Jelajahi negara, tradisi budaya, kuliner, landmark, dan dialek daerah melalui halaman globe interaktif CultureMap."
+  },
+  "categories": {
+    "all": "Semua Kategori",
+    "language": "Bahasa",
+    "culture": "Budaya"
+  },
+  "difficulty": {
+    "all": "Semua Level",
+    "easy": "Mudah",
+    "medium": "Menengah",
+    "hard": "Tantangan"
+  },
+  "status": {
+    "all": "Semua Status",
+    "notStarted": "Belum Dimulai",
+    "inProgress": "Sedang Dikerjakan",
+    "completed": "Selesai"
+  },
+  "missions": {
+    "title": "Daftar Misi",
+    "subtitle": "Pelajari bahasa, dialek, landmark, kuliner, dan tradisi di CultureMap. Selesaikan kuis di tiap misi untuk mendapatkan lencananya.",
+    "searchPlaceholder": "Cari misi atau negara...",
+    "resetFilters": "Reset filter",
+    "resultsCount": "{{count}} misi ditemukan",
+    "emptyTitle": "Tidak ada misi yang cocok",
+    "emptyDesc": "Coba ubah kata kunci pencarian atau hapus filter kategori.",
+    "minutes": "{{min}} mnt",
+    "points": "+{{pts}} poin",
+    "openDetail": "Buka Misi",
+    "continueMission": "Lanjutkan",
+    "viewStamp": "Selesai",
+    "backToMissions": "Kembali ke Daftar Misi",
+    "objectivesTitle": "Tujuan Pembelajaran",
+    "instructionsTitle": "Cara Mempersiapkan Diri",
+    "resourceTitle": "Materi Belajar CultureMap",
+    "resourceDesc": "Baca panduan CultureMap ini terlebih dahulu untuk mengenal negara, bahasa, atau dialek sebelum mengerjakan kuis.",
+    "completedBannerTitle": "Lencana Terbuka! Misi Selesai",
+    "completedBannerDesc": "Kamu mendapatkan +{{pts}} poin dan menambahkan lencana \"{{stamp}}\" ke Culture Passport.",
+    "goToPassport": "Lihat Culture Passport",
+    "nextMission": "Lihat Daftar Misi",
+    "stampPreview": "Lencana Misi"
+  },
+  "quiz": {
+    "title": "Kuis Misi",
+    "subtitle": "Jawab semua pertanyaan di bawah. Raih skor minimal {{score}}% untuk menyelesaikan misi dan mendapatkan lencana.",
+    "answered": "{{done}} dari {{total}} terjawab",
+    "submitButton": "Kirim Jawaban",
+    "answerAllHint": "Pilih jawaban untuk semua pertanyaan sebelum mengirim.",
+    "passTitle": "Lulus — {{score}}% ({{correct}}/{{total}} benar)",
+    "passNote": "Bagus! Misi selesai serta poin dan lencana telah ditambahkan ke Culture Passport kamu.",
+    "passNoteAlreadyDone": "Misi ini sudah pernah diselesaikan. Mengulang kuis tidak menambah poin atau lencana ganda.",
+    "failTitle": "Belum lulus — {{score}}% ({{correct}}/{{total}} benar)",
+    "failNote": "Skor minimal untuk lulus adalah {{min}}%. Pelajari penjelasan di bawah lalu coba lagi.",
+    "retryButton": "Coba Lagi",
+    "practiceAgain": "Latihan Lagi",
+    "correctLabel": "Benar.",
+    "incorrectLabel": "Jawaban benar: {{letter}}."
+  },
+  "passport": {
+    "title": "Culture Passport",
+    "subtitle": "Pantau misi yang telah selesai, progres eksplorasi, dan lencana yang terkumpul.",
+    "totalPoints": "Total Poin",
+    "missionsCompleted": "Selesai",
+    "overallProgress": "Progres Keseluruhan",
+    "editProfile": "Ubah Profil",
+    "stampsTitle": "Koleksi Lencana & Stempel",
+    "stampsSubtitle": "Klik lencana untuk membuka misi terkait.",
+    "unlockedOn": "Diperoleh {{date}}",
+    "lockedLabel": "Selesaikan kuis misi untuk membuka lencana ini."
+  },
+  "about": {
+    "badge": "Pengalaman budaya interaktif",
+    "title": "Apa itu CultureMap?",
+    "subtitle": "CultureMap adalah tempat untuk menjelajahi bahasa, tradisi, dan kisah yang membuat setiap budaya unik. Kami menyatukan temuan dari berbagai penjuru dunia dalam satu pengalaman interaktif.",
+    "featuresTitle": "Yang dapat kamu temukan",
+    "features": {
+      "globe": {
+        "title": "Globe 3D Interaktif",
+        "desc": "Jelajahi globe untuk menemukan negara, wilayah, dan budaya unik di dalamnya."
+      },
+      "culture": {
+        "title": "Budaya & Tradisi",
+        "desc": "Pelajari tradisi lokal, landmark bersejarah, festival musiman, dan kuliner sehari-hari."
+      },
+      "language": {
+        "title": "Bahasa & Dialek",
+        "desc": "Jelajahi bahasa dan dialek daerah, lalu uji pemahamanmu melalui misi dan Culture Passport."
+      }
+    },
+    "teamTitle": "Tim CultureMap"
+  },
+  "phrases": {
+    "label": "Kartu {{current}} dari {{total}}",
+    "pronunciation": "Pelafalan",
+    "meaning": "Arti",
+    "usage": "Penggunaan",
+    "flipToDetails": "Ketuk untuk melihat arti & penggunaan",
+    "flipToPhrase": "Ketuk untuk melihat ungkapan",
+    "prev": "Ungkapan sebelumnya",
+    "next": "Ungkapan berikutnya",
+    "speak": "Dengarkan"
+  }
+}

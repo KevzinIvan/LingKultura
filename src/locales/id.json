@@ -1,0 +1,251 @@
+{
+  "common": {
+    "backToExplore": "Kembali ke Eksplorasi",
+    "languageLabel": "Pilih bahasa",
+    "pageTools": "Menu halaman Jepang",
+    "switchToEnglish": "Ubah ke bahasa Inggris",
+    "switchToIndonesian": "Ubah ke bahasa Indonesia",
+    "japanHome": "Beranda Jepang",
+    "dialects": "Dialek",
+    "quiz": "Kuis",
+    "shortRecipe": "Resep singkat",
+    "landmarkGallery": "Galeri landmark Jepang",
+    "previousLandmark": "Landmark sebelumnya",
+    "nextLandmark": "Landmark berikutnya",
+    "cuisineGallery": "Galeri kuliner Jepang",
+    "previousCuisine": "Kuliner sebelumnya",
+    "nextCuisine": "Kuliner berikutnya",
+    "festivalGallery": "Geser untuk melihat festival Jepang",
+    "showFestival": "Tampilkan {{name}}",
+    "previousFestival": "Festival sebelumnya",
+    "nextFestival": "Festival berikutnya"
+  },
+  "japan": {
+    "eyebrow": "JELAJAHI ASIA TIMUR",
+    "title": "Jepang",
+    "intro": "Negeri kepulauan tempat tradisi berusia berabad-abad berjalan berdampingan dengan kehidupan modern.",
+    "pageDescription": "Jepang adalah negara kepulauan di Asia Timur dengan kota-kota yang ramai, pedesaan yang tenang, dan bentang alam pesisir yang membentuk budaya khas di setiap wilayah. Sejarah dan kehidupan sehari-harinya tercermin dalam kuliner, festival, arsitektur, dan tradisi setempat.",
+    "facts": {
+      "capitalCity": {
+        "label": "Ibu Kota",
+        "value": "Tokyo"
+      },
+      "language": {
+        "label": "Bahasa",
+        "value": "Bahasa Jepang"
+      },
+      "region": {
+        "label": "Wilayah",
+        "value": "Asia Timur"
+      },
+      "majorIslands": {
+        "label": "Pulau-Pulau Utama",
+        "value": "Honshu, Hokkaido, Kyushu, Shikoku"
+      }
+    },
+    "dialects": {
+      "eyebrow": "BAHASA DI SELURUH JEPANG",
+      "title": "Dialek Bahasa Jepang",
+      "intro": "Jelajahi ragam ungkapan dari berbagai wilayah Jepang. Ini hanya beberapa contoh. Pelafalan dan pilihan katanya bisa berbeda di tiap daerah.",
+      "listLabel": "Dialek bahasa Jepang berdasarkan wilayah",
+      "listTitle": "Pilih wilayah",
+      "groups": {
+        "north": "Jepang Utara",
+        "central": "Jepang Tengah",
+        "west": "Jepang Barat",
+        "south": "Jepang Selatan"
+      },
+      "exampleTitle": "Contoh ungkapan",
+      "listen": "Dengarkan pelafalan",
+      "pronunciationLabel": "Panduan pelafalan",
+      "standardLabel": "Bahasa Jepang standar",
+      "meaningLabel": "Artinya",
+      "usageLabel": "Penggunaan",
+      "note": "Contoh ungkapan dialek ini bersifat informal. Penggunaannya dapat berbeda menurut usia, situasi, dan daerah setempat.",
+      "items": {
+        "hokkaido": {
+          "name": "Dialek Hokkaido",
+          "area": "Hokkaido",
+          "description": "Cara bicara di Hokkaido dipengaruhi oleh perpindahan penduduk dari berbagai wilayah Jepang. Karena itu, ragam ini memiliki banyak kesamaan dengan bahasa Jepang standar sekaligus kosakata dan ungkapan lokal.",
+          "phrase": "なまら寒い",
+          "reading": "Namara samui",
+          "pronunciationGuide": "Ucapkan tiap ketukan dengan rata: na-ma-ra sa-mu-i. Lafalkan setiap vokal dengan jelas.",
+          "standard": "とても寒い",
+          "meaning": "Cuacanya sangat dingin.",
+          "usage": "なまら adalah kata penegas santai yang digunakan sebelum kata sifat."
+        },
+        "tohoku": {
+          "name": "Dialek Tohoku",
+          "area": "Tohoku, Honshu bagian utara",
+          "description": "Wilayah Tohoku memiliki beragam ragam bahasa lokal. Ungkapan singkat “んだ” umum digunakan di beberapa bagian wilayah ini untuk menyetujui atau menegaskan sesuatu.",
+          "phrase": "んだ",
+          "reading": "Nda",
+          "pronunciationGuide": "Awali dengan bunyi n sengau singkat, lalu ucapkan da. Jangan sisipkan vokal.",
+          "standard": "そうです",
+          "meaning": "Betul.",
+          "usage": "Ungkapan santai untuk menyetujui sesuatu. Penggunaannya berbeda di Tohoku."
+        },
+        "nagoya": {
+          "name": "Dialek Nagoya",
+          "area": "Nagoya, Aichi",
+          "description": "Nagoya-ben termasuk dalam wilayah dialek Chubu yang lebih luas. “でら” adalah kata penegas lokal yang akrab dan sering berarti “sangat” dalam percakapan santai.",
+          "phrase": "でらうまい",
+          "reading": "Dera umai",
+          "pronunciationGuide": "Ucapkan de-ra u-ma-i dengan membedakan bunyi a dan u.",
+          "standard": "とてもおいしい",
+          "meaning": "Rasanya enak sekali.",
+          "usage": "でら memberi penekanan pada deskripsi berikutnya dalam percakapan santai."
+        },
+        "kansai": {
+          "name": "Dialek Kansai",
+          "area": "Osaka, Kyoto, dan wilayah Kansai",
+          "description": "Kansai-ben mencakup beberapa ragam yang berkerabat, termasuk cara bicara Osaka dan Kyoto. Irama dan kosakatanya khas, meski ungkapannya berbeda-beda di tiap daerah.",
+          "phrase": "めっちゃ好きやねん",
+          "reading": "Meccha suki yanen",
+          "pronunciationGuide": "Ucapkan mec-cha su-ki ya-nen dengan jeda singkat sebelum bunyi ch ganda.",
+          "standard": "とても好きです",
+          "meaning": "Aku sangat menyukainya.",
+          "usage": "Ungkapan santai untuk menyatakan sangat suka. やねん adalah akhiran khas Kansai."
+        },
+        "hakata": {
+          "name": "Dialek Hakata",
+          "area": "Fukuoka, Kyushu",
+          "description": "Hakata-ben adalah ragam bahasa yang dikenal luas dan digunakan di sekitar Fukuoka. Akhiran kalimat serta ungkapan lokalnya membuat bunyinya mudah dikenali.",
+          "phrase": "好いとーよ",
+          "reading": "Suito-yo",
+          "pronunciationGuide": "Ucapkan su-i-tō-yo dan panjangkan sedikit bunyi o pada tō.",
+          "standard": "好きだよ",
+          "meaning": "Aku suka kamu.",
+          "usage": "Ungkapan akrab untuk menyatakan suka kepada seseorang. とー diucapkan panjang."
+        }
+      }
+    },
+    "sections": {
+      "landmarks": "名所 — Landmark",
+      "cuisine": "料理 — Kuliner",
+      "festivals": "祭り — Festival"
+    },
+    "seasons": {
+      "eyebrow": "JEPANG SEPANJANG TAHUN",
+      "title": "Negeri dengan empat musim",
+      "note": "Setiap musim menghadirkan pemandangan dan tradisi lokal yang berbeda. Waktu dan cuaca dapat berbeda di tiap wilayah Jepang.",
+      "items": {
+        "spring": {
+          "name": "Musim Semi",
+          "period": "Maret – Mei",
+          "description": "Bunga sakura menarik pengunjung ke taman dan tepi sungai, sementara tradisi hanami merayakan mekarnya bunga."
+        },
+        "summer": {
+          "name": "Musim Panas",
+          "period": "Juni – Agustus",
+          "description": "Cuaca hangat membawa matsuri yang meriah, jajanan kaki lima, kembang api, dan perayaan musiman di berbagai daerah."
+        },
+        "autumn": {
+          "name": "Musim Gugur",
+          "period": "September – November",
+          "description": "Daun maple dan ginkgo berubah warna, menjadikan taman, area kuil, dan jalur pegunungan tujuan populer."
+        },
+        "winter": {
+          "name": "Musim Dingin",
+          "period": "Desember – Februari",
+          "description": "Salju menyelimuti wilayah utara dan pegunungan, tempat pengunjung menikmati pemandangan musim dingin, area ski, dan pemandian air panas."
+        }
+      }
+    },
+    "landmarks": {
+      "mountFuji": {
+        "name": "Gunung Fuji",
+        "place": "Yamanashi & Shizuoka",
+        "alt": "Gunung Fuji dengan bunga sakura di latar depan",
+        "description": "Gunung Fuji adalah gunung tertinggi di Jepang sekaligus salah satu landmark paling dikenal di negara ini. Puncaknya yang tertutup salju telah menginspirasi seniman dan wisatawan selama berabad-abad. Kawasan Lima Danau Fuji di sekitarnya menawarkan pemandangan indah, jalur pendakian, dan akses ke kuil-kuil terdekat. Gunung ini ramai didaki terutama selama musim panas."
+      },
+      "sensoji": {
+        "name": "Kuil Senso-ji",
+        "place": "Tokyo, Asakusa",
+        "alt": "Pagoda lima tingkat yang diterangi di Kuil Senso-ji, Asakusa",
+        "description": "Senso-ji adalah kuil Buddha tertua di Tokyo dan landmark penting di kawasan bersejarah Asakusa. Kompleksnya mencakup pagoda lima tingkat yang mencolok, aula kuil, serta Nakamise-dori, jalan pertokoan yang mengarah ke pintu masuk utama. Kawasan ini memperlihatkan sisi tradisional Tokyo yang hidup berdampingan dengan suasana kota modern."
+      },
+      "yasakaPagoda": {
+        "name": "Pagoda Yasaka",
+        "place": "Kyoto, Higashiyama",
+        "alt": "Pagoda Yasaka dan jalan-jalan bersejarah di Kyoto",
+        "description": "Pagoda Yasaka menjulang di atas jalan-jalan yang terpelihara di kawasan Higashiyama, Kyoto. Pagoda lima tingkat ini merupakan bagian dari Kuil Hokan-ji dan siluetnya menjadi salah satu pemandangan kota yang paling dikenal. Gang-gang di sekitarnya dipenuhi bangunan kayu tradisional, toko kecil, dan kedai teh yang mencerminkan suasana bersejarah Kyoto."
+      },
+      "shibuyaCrossing": {
+        "name": "Persimpangan Shibuya",
+        "place": "Tokyo, Shibuya",
+        "alt": "Persimpangan Shibuya dengan papan-papan kota yang terang di Tokyo",
+        "description": "Persimpangan Shibuya adalah salah satu persimpangan paling terkenal di Tokyo. Saat lampu lalu lintas berubah, pejalan kaki melintasi persimpangan dari berbagai arah sekaligus. Jalan-jalan di sekitarnya diterangi layar video besar dan papan reklame yang menggambarkan energi kota yang serba cepat. Di dekatnya, pengunjung dapat menjelajahi berbagai toko, kafe, dan patung Hachiko di luar Stasiun Shibuya."
+      },
+      "glicoRunningMan": {
+        "name": "Papan Glico Running Man",
+        "place": "Osaka, Dotonbori",
+        "alt": "Papan ikonis Glico Running Man di Osaka",
+        "description": "Papan Glico Running Man yang ikonis berdiri di atas kanal Dotonbori, pusat kota Osaka. Dipasang pertama kali pada 1935, sosok pelari bercahaya ini menjadi tempat janjian dan lokasi foto populer di kawasan hiburan yang ramai. Dotonbori juga dikenal dengan papan reklame warna-warni, jalur di tepi kanal, serta makanan khas seperti takoyaki dan okonomiyaki."
+      }
+    },
+    "cuisine": {
+      "sushi": {
+        "name": "Sushi",
+        "type": "Nasi berbumbu cuka dan topping musiman",
+        "alt": "Sajian sushi Jepang dengan topping segar",
+        "description": "Sushi memadukan nasi berbumbu cuka dengan bahan seperti makanan laut, sayuran, dan telur. Mulai dari nigiri hingga gulungan maki, rasa dan penyajiannya berbeda-beda menurut wilayah dan musim.",
+        "recipe": "Bumbui nasi matang dengan cuka beras, gula, dan garam. Bentuk dengan tangan atau ratakan di atas nori, lalu tambahkan ikan atau sayuran sesuai selera."
+      },
+      "ramen": {
+        "name": "Ramen",
+        "type": "Mi dalam kuah gurih",
+        "alt": "Semangkuk ramen Jepang dengan aneka topping",
+        "description": "Ramen menyatukan mi gandum dengan kuah kaya rasa dan topping seperti irisan daging babi, telur, serta daun bawang. Jenis kuah dan racikannya berbeda di berbagai daerah Jepang, sehingga setiap wilayah punya variasi khas.",
+        "recipe": "Rebus mi ramen secara terpisah. Tuang kuah panas, lalu tambahkan irisan daging babi, telur setengah matang, dan daun bawang."
+      },
+      "soba": {
+        "name": "Soba",
+        "type": "Mi soba dari gandum kuda",
+        "alt": "Mi soba Jepang siap disajikan",
+        "description": "Terbuat dari tepung gandum kuda, soba memiliki cita rasa khas dengan aroma kacang. Mi ini dapat disajikan dingin dengan saus cocol atau hangat dalam kuah ringan, sehingga dinikmati sepanjang tahun.",
+        "recipe": "Rebus soba hingga empuk, lalu bilas dengan air dingin jika ingin disajikan dingin. Sajikan dengan saus cocol berbahan dasar kecap asin atau kuah hangat."
+      },
+      "gyudon": {
+        "name": "Gyudon",
+        "type": "Semangkuk nasi hangat dan mengenyangkan",
+        "alt": "Semangkuk gyudon dengan daging sapi dan bawang",
+        "description": "Gyudon adalah semangkuk nasi dengan topping irisan tipis daging sapi dan bawang bombai yang dimasak dalam saus gurih bercita rasa sedikit manis. Hidangan ini merupakan makanan sehari-hari yang mudah dijumpai di Jepang.",
+        "recipe": "Masak irisan tipis daging sapi dan bawang bombai dalam saus kecap asin, mirin, dan dashi. Sajikan di atas nasi hangat, bisa ditambah acar jahe."
+      },
+      "dango": {
+        "name": "Dango",
+        "type": "Kue bola-bola beras manis",
+        "alt": "Dango, bola-bola beras Jepang yang ditusuk pada sate",
+        "description": "Dango adalah kudapan kenyal dari tepung beras yang sering disajikan dengan tusuk sate. Topping-nya beragam dan kudapan ini lekat dengan acara musiman serta tradisi menikmati pergantian suasana alam.",
+        "recipe": "Campur tepung beras dan air hingga menjadi adonan lembut, bentuk bola kecil, lalu rebus sampai mengapung. Tusuk dan sajikan dengan saus kecap manis."
+      }
+    },
+    "festivals": {
+      "aomoriNebuta": {
+        "name": "Aomori Nebuta Matsuri",
+        "place": "Aomori",
+        "alt": "Wahana Nebuta yang bercahaya dalam festival Aomori",
+        "description": "Setiap musim panas, jalan-jalan Aomori dipenuhi wahana besar bercahaya yang menggambarkan kesatria, tokoh sejarah, dan karakter kabuki. Wahana bergerak diiringi Nebuta bayashi, musik meriah dari taiko, seruling, dan simbal tangan. Para penari haneto melompat dan menari di sepanjang jalan sambil menyerukan “Rassera.” Pada malam terakhir festival, wahana dibawa dengan perahu melintasi Teluk Aomori, lalu ditutup dengan pertunjukan kembang api."
+      },
+      "gionMatsuri": {
+        "name": "Gion Matsuri",
+        "place": "Kyoto",
+        "alt": "Wahana hias dalam Gion Matsuri di Kyoto",
+        "description": "Gion Matsuri adalah perayaan selama sebulan penuh di bulan Juli untuk Kuil Yasaka. Acara yang paling dikenal adalah parade wahana Yamahoko pada 17 dan 24 Juli, saat wahana berhias indah melintasi pusat Kyoto. Asal-usul festival ini berakar pada ritual tahun 869 saat terjadi wabah. Selama perayaan, rumah-rumah setempat juga memamerkan sekat lipat warisan keluarga dan berbagai benda budaya, sehingga suasananya terasa erat dengan kehidupan warga."
+      },
+      "sanjaMatsuri": {
+        "name": "Sanja Matsuri",
+        "place": "Asakusa, Tokyo",
+        "alt": "Kuil portabel yang diarak di Asakusa saat Sanja Matsuri",
+        "description": "Digelar pada akhir pekan ketiga bulan Mei, Sanja Matsuri membawa ratusan kuil portabel atau mikoshi berkeliling Asakusa. Pada Jumat sore, parade Daigyoretsu menampilkan warga berkostum zaman Edo, musisi, dan para penampil. Hari Sabtu diisi dengan pemberkatan mikoshi dari lingkungan sekitar, sedangkan pada Minggu, tiga mikoshi utama Kuil Asakusa diarak melalui jalan-jalan. Suara taiko dan seruling, kedai makanan, serta permainan festival meramaikan kawasan sepanjang perayaan."
+      },
+      "tenjinMatsuri": {
+        "name": "Tenjin Matsuri",
+        "place": "Osaka",
+        "alt": "Perahu festival bercahaya dalam Tenjin Matsuri di Osaka",
+        "description": "Tenjin Matsuri berpusat di Kuil Osaka Tenmangu dan menghormati Sugawara Michizane, sosok yang dikaitkan dengan ilmu pengetahuan. Festival dimulai dengan ritual di kuil dan sungai, lalu dilanjutkan parade darat yang meriah dengan kuil portabel, musisi, penari, dan peserta berkostum tradisional. Pada malam 25 Juli, mikoshi dibawa ke atas perahu bercahaya di Sungai Okawa. Api unggun di atas perahu dan kembang api menutup perayaan."
+      }
+    }
+  }
+}

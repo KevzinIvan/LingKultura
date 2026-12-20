@@ -1,0 +1,134 @@
+.china-dialects { color: #101820; }
+.china-dialects-heading { max-width: 760px; margin: 0 auto 44px; text-align: center; }
+.china-dialects-heading > .china-eyebrow { font-size: 14px; font-weight: 700; letter-spacing: 3px; }
+.china-dialects-heading h2 { margin: 14px 0; font-size: clamp(36px, 5vw, 64px); letter-spacing: -2px; }
+.china-dialects-heading > p:last-child { font-size: 20px; line-height: 1.65; }
+.china-dialects-layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.85fr) minmax(0, 1.15fr);
+  align-items: start;
+  gap: clamp(24px, 4vw, 56px);
+}
+.china-dialect-list,
+.china-dialect-detail {
+  min-width: 0;
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid rgba(16, 24, 32, 0.12);
+  border-radius: 12px;
+}
+.china-dialect-list > h3 { margin: 0 0 24px; font-size: 24px; }
+.china-dialect-group + .china-dialect-group { margin-top: 20px; }
+.china-dialect-group h4 {
+  margin: 0 0 8px;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.china-dialect-option {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 10px;
+  border: 0;
+  border-bottom: 1px solid rgba(16, 24, 32, 0.1);
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+.china-dialect-option > span:first-child { font-size: 17px; font-weight: 600; }
+.china-dialect-option > span:last-child { font-size: 13px; }
+.china-dialect-option[aria-pressed="true"] { border-radius: 6px; background: #f3f3f1; }
+.china-dialect-option:focus-visible,
+.china-dialect-audio:focus-visible { outline: 2px solid var(--china-red); }
+.china-dialect-option:focus-visible { outline-offset: 2px; }
+.china-dialect-audio:focus-visible { outline-offset: 3px; }
+.china-dialect-area {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 12px;
+  font-size: 15px;
+  font-weight: 600;
+}
+.china-dialect-detail > h3 { margin: 0; font-size: clamp(32px, 4vw, 48px); letter-spacing: -1px; }
+.china-dialect-description { margin: 14px 0 24px; font-size: 18px; line-height: 1.7; }
+.china-dialect-example { padding: 20px; border-radius: 10px; background: #f3f3f1; }
+.china-dialect-example h4 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 18px;
+  font-size: 15px;
+}
+.china-dialect-phrase { margin: 0; font-size: clamp(28px, 3vw, 40px); font-weight: 700; line-height: 1.35; }
+.china-dialect-reading { margin: 6px 0 0; font-size: 15px; font-style: italic; }
+.china-dialect-pronunciation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 6px 0 20px;
+}
+.china-dialect-pronunciation-guide,
+.china-dialect-usage { margin-top: 16px; }
+.china-dialect-pronunciation-guide > span,
+.china-dialect-usage > span { font-size: 13px; font-weight: 700; }
+.china-dialect-pronunciation-guide > p,
+.china-dialect-usage > p {
+  margin: 5px 0 0;
+  font-size: 14px;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+.china-dialect-audio {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid rgba(16, 24, 32, 0.16);
+  border-radius: 50%;
+  background: #e6e6e3;
+  cursor: pointer;
+}
+.china-dialect-audio svg { width: 17px; height: 17px; }
+.china-dialect-audio[aria-disabled="true"] { border-color: rgba(16, 24, 32, 0.14); color: #92999d; cursor: not-allowed; }
+.china-dialect-audio:not([aria-disabled="true"]):hover { border-color: var(--china-red); background: var(--china-red); color: #fff; }
+.china-dialect-standard { margin-top: 16px; padding-top: 16px; border-top: 1px solid rgba(16, 24, 32, 0.12); }
+.china-dialect-standard > span,
+.china-dialect-meaning,
+.china-dialect-note,
+.china-dialect-description,
+.china-dialect-reading,
+.china-dialect-option > span:last-child,
+.china-dialect-group h4,
+.china-dialect-pronunciation-guide > span,
+.china-dialect-usage > span { color: #737c82; }
+.china-dialect-standard p { margin: 6px 0 0; font-size: 20px; font-weight: 600; }
+.china-dialect-meaning { margin: 14px 0 0; font-size: 14px; line-height: 1.5; }
+.china-dialect-note { margin: 18px 0 0; font-size: 13px; line-height: 1.55; }
+.china-dialects-heading > .china-eyebrow,
+.china-dialect-option[aria-pressed="true"],
+.china-dialect-area,
+.china-dialect-example h4,
+.china-dialect-audio { color: var(--china-red); }
+
+@media (max-width: 800px) {
+  .china-dialects-layout { grid-template-columns: 1fr; }
+  .china-dialect-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .china-dialect-list > h3 { grid-column: 1 / -1; margin-bottom: 0; }
+  .china-dialect-group + .china-dialect-group { margin-top: 0; }
+}
+@media (max-width: 700px) {
+  .china-dialects-heading { margin-bottom: 28px; }
+  .china-dialects-heading > p:last-child { font-size: 17px; }
+  .china-dialect-list { grid-template-columns: 1fr; gap: 18px; }
+  .china-dialect-list > h3 { grid-column: auto; }
+  .china-dialect-option { align-items: flex-start; }
+  .china-dialect-option > span:last-child { text-align: right; }
+  .china-dialect-detail { padding: 20px; }
+  .china-dialect-example { padding: 16px; }
+}

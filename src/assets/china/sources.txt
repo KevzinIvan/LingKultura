@@ -1,0 +1,137 @@
+# Sumber Gambar - Halaman China (CultureMap)
+# Semua foto berasal dari Unsplash (https://unsplash.com) kecuali bendera SVG.
+
+================================================================================
+1. HERO / UMUM
+================================================================================
+- great-wall.webp
+  Penggunaan : Hero section (ChinaSummary)
+  Sumber     : Unsplash (nama file asli/ID sudah diganti; silakan lengkapi link foto jika diperlukan)
+
+- china-flag.svg
+  Penggunaan : Bendera China (ChinaDescription)
+  Sumber     : Vektor SVG standar bendera Republik Rakyat Tiongkok (900x600, Public Domain / Wikimedia Commons)
+
+================================================================================
+2. HIGHLIGHTS / PILAR BUDAYA (src/assets/china/highlights/)
+================================================================================
+- tea-culture.webp
+  Penggunaan : Kartu "Tea Culture"
+  Sumber     : Unsplash
+  URL CDN    : https://images.unsplash.com/photo-1776305249767-55bc600a9dc5
+  Pencarian  : https://unsplash.com/s/photos/chinese-tea-ceremony
+
+- imperial-dynasties.webp
+  Penggunaan : Kartu "Imperial Dynasties" (Temple of Heaven, Beijing)
+  Fotografer : Victor He
+  Sumber     : Unsplash
+  URL        : https://unsplash.com/photos/the-temple-of-heaven-with-its-tiered-blue-roof-in-beijing-china-1584872589930-e99fe5bf4408
+  URL CDN    : https://images.unsplash.com/photo-1584872589930-e99fe5bf4408
+
+- calligraphy-ink.webp
+  Penggunaan : Kartu "Calligraphy & Ink"
+  Sumber     : Unsplash
+  URL        : https://unsplash.com/photos/calligraphy-brushes-on-market-stall-793502618536-d66bf46b9d51
+  URL CDN    : https://images.unsplash.com/photo-1793502618536-d66bf46b9d51
+
+- lantern-folk-arts.webp
+  Penggunaan : Kartu "Lantern & Folk Arts"
+  Sumber     : Unsplash
+  URL CDN    : https://images.unsplash.com/photo-1519181245277-cffeb31da2e3
+  Pencarian  : https://unsplash.com/s/photos/chinese-lantern
+
+================================================================================
+3. LANDMARKS (src/assets/china/landmark/)
+================================================================================
+- falco-negenman-40GHwZZSDac-unsplash.webp
+  Penggunaan : Terracotta Army (Xi'an, Shaanxi)
+  Fotografer : Falco Negenman (@f9lco)
+  ID Foto    : 40GHwZZSDac
+  Sumber     : Unsplash
+  URL        : https://unsplash.com/photos/40GHwZZSDac
+
+- kelly-wang-42tCpKrMq2s-unsplash.webp
+  Penggunaan : Potala Palace (Lhasa, Tibet)
+  Fotografer : Kelly Wang (@kelly88888)
+  ID Foto    : 42tCpKrMq2s
+  Sumber     : Unsplash
+  URL        : https://unsplash.com/photos/42tCpKrMq2s
+
+- tommao-wang-YvbOyhgx1qk-unsplash.webp
+  Penggunaan : The Forbidden City (Beijing)
+  Fotografer : tommao wang (@tommaomaoer)
+  ID Foto    : YvbOyhgx1qk
+  Sumber     : Unsplash
+  URL        : https://unsplash.com/photos/YvbOyhgx1qk
+
+- yeh-xintong-eRaOD5vA3-Q-unsplash.webp
+  Penggunaan : The Bund (Shanghai)
+  Fotografer : Yeh Xintong
+  ID Foto    : eRaOD5vA3-Q
+  Sumber     : Unsplash
+  URL        : https://unsplash.com/photos/eRaOD5vA3-Q
+
+(Catatan: Slide "The Great Wall" menggunakan great-wall.webp di atas.)
+
+================================================================================
+4. CUISINE (src/assets/china/cuisine/)
+================================================================================
+- yu-o8awPHmAzh8-unsplash.webp
+  Penggunaan : Dumplings (Jiaozi)
+  Fotografer : Yu
+  ID Foto    : o8awPHmAzh8
+  Sumber     : Unsplash
+  URL        : https://unsplash.com/photos/o8awPHmAzh8
+
+- febrian-zakaria-BnDPpaHR9RQ-unsplash.webp
+  Penggunaan : Dim Sum
+  Fotografer : Febrian Zakaria
+  ID Foto    : BnDPpaHR9RQ
+  Sumber     : Unsplash
+  URL        : https://unsplash.com/photos/BnDPpaHR9RQ
+
+- luke-johnson-xqiTvFFee6Y-unsplash.webp
+  Penggunaan : Wonton Soup
+  Fotografer : Luke Johnson
+  ID Foto    : xqiTvFFee6Y
+  Sumber     : Unsplash
+  URL        : https://unsplash.com/photos/xqiTvFFee6Y
+
+- tommao-wang-5L-7s-OSjlo-unsplash.webp
+  Penggunaan : Spring Rolls
+  Fotografer : tommao wang (@tommaomaoer)
+  ID Foto    : 5L-7s-OSjlo
+  Sumber     : Unsplash
+  URL        : https://unsplash.com/photos/5L-7s-OSjlo
+
+- anh-tuan-to-hGeGkdSOkCg-unsplash.webp
+  Penggunaan : Dandan Noodles
+  Fotografer : Anh Tuan To
+  ID Foto    : hGeGkdSOkCg
+  Sumber     : Unsplash
+  URL        : https://unsplash.com/photos/hGeGkdSOkCg
+
+================================================================================
+5. FESTIVALS (src/assets/china/festivals/)
+================================================================================
+(Nama file asli/ID Unsplash untuk 5 foto di bawah ini sudah di-rename.)
+
+- chinesenewyear.webp
+  Penggunaan : Lunar New Year
+  Sumber     : Unsplash (silakan lengkapi fotografer/URL asli jika diperlukan)
+
+- dragon-boat.webp
+  Penggunaan : Dragon Boat Festival
+  Sumber     : Unsplash (silakan lengkapi fotografer/URL asli jika diperlukan)
+
+- lantern-festival.webp
+  Penggunaan : Lantern Festival
+  Sumber     : Unsplash (silakan lengkapi fotografer/URL asli jika diperlukan)
+
+- lunar-new-year-parade.webp
+  Penggunaan : Lunar New Year Parade
+  Sumber     : Unsplash (silakan lengkapi fotografer/URL asli jika diperlukan)
+
+- temple-fair-night.webp
+  Penggunaan : Temple Fair Nights
+  Sumber     : Unsplash (silakan lengkapi fotografer/URL asli jika diperlukan)

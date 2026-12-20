@@ -1,0 +1,52 @@
+import { lazy, Suspense } from 'react'
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { ExplorerProvider } from '../context/ExplorerContext'
+import ProfileModal from '../components/ProfileModal'
+import '../styles/App.css'
+
+const Home = lazy(() => import('./Home'))
+const Missions = lazy(() => import('./Missions'))
+const MissionDetail = lazy(() => import('./MissionDetail'))
+const Passport = lazy(() => import('./Passport'))
+const Explore = lazy(() => import('./Explore'))
+const About = lazy(() => import('./About'))
+const Japan = lazy(() => import('./japan/Japan'))
+const ChinaLayout = lazy(() => import('./china/ChinaLayout'))
+const China = lazy(() => import('./china/China'))
+const ChinaDialects = lazy(() => import('./china/ChinaDialects'))
+const KoreaLayout = lazy(() => import('./korea/KoreaLayout'))
+const Korea = lazy(() => import('./korea/Korea'))
+const KoreaDialects = lazy(() => import('./korea/KoreaDialects'))
+const JapanDialects = lazy(() => import('./japan/JapanDialects'))
+
+function App() {
+  return (
+    <ExplorerProvider>
+      <BrowserRouter>
+        <ProfileModal />
+        <Suspense fallback={<div className="route-loading">Loading CultureMap…</div>}>
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/missions" element={<Missions />} />
+            <Route path="/missions/:id" element={<MissionDetail />} />
+            <Route path="/passport" element={<Passport />} />
+            <Route path="/explore" element={<Explore />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/country/japan" element={<Japan />} />
+            <Route path="/country/china" element={<ChinaLayout />}>
+              <Route index element={<China />} />
+              <Route path="dialects" element={<ChinaDialects />} />
+            </Route>
+            <Route path="/country/korea" element={<KoreaLayout />}>
+              <Route index element={<Korea />} />
+              <Route path="dialects" element={<KoreaDialects />} />
+            </Route>
+            <Route path="/dialects" element={<JapanDialects />} />
+          </Routes>
+        </Suspense>
+      </BrowserRouter>
+    </ExplorerProvider>
+  )
+}
+
+export default App

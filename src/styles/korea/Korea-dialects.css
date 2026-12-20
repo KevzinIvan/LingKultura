@@ -1,0 +1,134 @@
+.korea-dialects { color: #101820; }
+.korea-dialects-heading { max-width: 760px; margin: 0 auto 44px; text-align: center; }
+.korea-dialects-heading > .korea-eyebrow { font-size: 14px; font-weight: 700; letter-spacing: 3px; }
+.korea-dialects-heading h2 { margin: 14px 0; font-size: clamp(36px, 5vw, 64px); letter-spacing: -2px; }
+.korea-dialects-heading > p:last-child { font-size: 20px; line-height: 1.65; }
+.korea-dialects-layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.85fr) minmax(0, 1.15fr);
+  align-items: start;
+  gap: clamp(24px, 4vw, 56px);
+}
+.korea-dialect-list,
+.korea-dialect-detail {
+  min-width: 0;
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid rgba(16, 24, 32, 0.12);
+  border-radius: 12px;
+}
+.korea-dialect-list > h3 { margin: 0 0 24px; font-size: 24px; }
+.korea-dialect-group + .korea-dialect-group { margin-top: 20px; }
+.korea-dialect-group h4 {
+  margin: 0 0 8px;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.korea-dialect-option {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 10px;
+  border: 0;
+  border-bottom: 1px solid rgba(16, 24, 32, 0.1);
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+.korea-dialect-option > span:first-child { font-size: 17px; font-weight: 600; }
+.korea-dialect-option > span:last-child { font-size: 13px; }
+.korea-dialect-option[aria-pressed="true"] { border-radius: 6px; background: #f1f4f8; }
+.korea-dialect-option:focus-visible,
+.korea-dialect-audio:focus-visible { outline: 2px solid var(--korea-accent); }
+.korea-dialect-option:focus-visible { outline-offset: 2px; }
+.korea-dialect-audio:focus-visible { outline-offset: 3px; }
+.korea-dialect-area {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 12px;
+  font-size: 15px;
+  font-weight: 600;
+}
+.korea-dialect-detail > h3 { margin: 0; font-size: clamp(32px, 4vw, 48px); letter-spacing: -1px; }
+.korea-dialect-description { margin: 14px 0 24px; font-size: 18px; line-height: 1.7; }
+.korea-dialect-example { padding: 20px; border-radius: 10px; background: #f1f4f8; }
+.korea-dialect-example h4 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 18px;
+  font-size: 15px;
+}
+.korea-dialect-phrase { margin: 0; font-size: clamp(28px, 3vw, 40px); font-weight: 700; line-height: 1.35; }
+.korea-dialect-reading { margin: 6px 0 0; font-size: 15px; font-style: italic; }
+.korea-dialect-pronunciation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 6px 0 20px;
+}
+.korea-dialect-pronunciation-guide,
+.korea-dialect-usage { margin-top: 16px; }
+.korea-dialect-pronunciation-guide > span,
+.korea-dialect-usage > span { font-size: 13px; font-weight: 700; }
+.korea-dialect-pronunciation-guide > p,
+.korea-dialect-usage > p {
+  margin: 5px 0 0;
+  font-size: 14px;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+.korea-dialect-audio {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid rgba(16, 24, 32, 0.16);
+  border-radius: 50%;
+  background: #e4eaf2;
+  cursor: pointer;
+}
+.korea-dialect-audio svg { width: 17px; height: 17px; }
+.korea-dialect-audio[aria-disabled="true"] { border-color: rgba(16, 24, 32, 0.14); color: #92999d; cursor: not-allowed; }
+.korea-dialect-audio:not([aria-disabled="true"]):hover { border-color: var(--korea-accent); background: var(--korea-accent); color: #fff; }
+.korea-dialect-standard { margin-top: 16px; padding-top: 16px; border-top: 1px solid rgba(16, 24, 32, 0.12); }
+.korea-dialect-standard > span,
+.korea-dialect-meaning,
+.korea-dialect-note,
+.korea-dialect-description,
+.korea-dialect-reading,
+.korea-dialect-option > span:last-child,
+.korea-dialect-group h4,
+.korea-dialect-pronunciation-guide > span,
+.korea-dialect-usage > span { color: #737c82; }
+.korea-dialect-standard p { margin: 6px 0 0; font-size: 20px; font-weight: 600; }
+.korea-dialect-meaning { margin: 14px 0 0; font-size: 14px; line-height: 1.5; }
+.korea-dialect-note { margin: 18px 0 0; font-size: 13px; line-height: 1.55; }
+.korea-dialects-heading > .korea-eyebrow,
+.korea-dialect-option[aria-pressed="true"],
+.korea-dialect-area,
+.korea-dialect-example h4,
+.korea-dialect-audio { color: var(--korea-accent); }
+
+@media (max-width: 800px) {
+  .korea-dialects-layout { grid-template-columns: 1fr; }
+  .korea-dialect-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .korea-dialect-list > h3 { grid-column: 1 / -1; margin-bottom: 0; }
+  .korea-dialect-group + .korea-dialect-group { margin-top: 0; }
+}
+@media (max-width: 700px) {
+  .korea-dialects-heading { margin-bottom: 28px; }
+  .korea-dialects-heading > p:last-child { font-size: 17px; }
+  .korea-dialect-list { grid-template-columns: 1fr; gap: 18px; }
+  .korea-dialect-list > h3 { grid-column: auto; }
+  .korea-dialect-option { align-items: flex-start; }
+  .korea-dialect-option > span:last-child { text-align: right; }
+  .korea-dialect-detail { padding: 20px; }
+  .korea-dialect-example { padding: 16px; }
+}

@@ -1,0 +1,32 @@
+.korea-story-recipe {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 24px;
+  padding: 16px;
+  border-radius: 8px;
+  background: #f1f4f8;
+  color: #737c82;
+}
+
+.korea-story-recipe > svg {
+  flex: 0 0 auto;
+  margin-top: 3px;
+  color: var(--korea-accent);
+  font-size: 20px;
+}
+
+.korea-story-recipe-label {
+  margin: 0 0 6px;
+  color: var(--korea-accent);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.korea-story-recipe-text {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.65;
+}

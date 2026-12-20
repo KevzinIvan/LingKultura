@@ -1,0 +1,103 @@
+.japan-navbar {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  pointer-events: none;
+}
+
+.japan-navbar .japan-back-link,
+.japan-navbar .japan-language-switch,
+.japan-navbar .japan-tool-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #f5f1e8;
+  font-size: 14px;
+  text-decoration: none;
+  pointer-events: auto;
+}
+
+.japan-navbar .japan-back-link {
+  position: absolute;
+  top: 32px;
+  left: max(24px, 5%);
+}
+
+.japan-navbar .japan-quick-nav {
+  position: absolute;
+  top: 32px;
+  right: max(24px, 5%);
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  pointer-events: auto;
+}
+
+.japan-navbar .japan-language-switch {
+  gap: 8px;
+}
+
+.japan-navbar svg {
+  flex-shrink: 0;
+  font-size: 16px;
+}
+
+.japan-navbar .japan-language-switch button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.japan-navbar .japan-language-switch button[aria-pressed="true"] {
+  font-weight: 700;
+}
+
+.japan-navbar .japan-quick-nav,
+.japan-navbar .japan-language-switch,
+.japan-navbar .japan-language-switch button,
+.japan-navbar .japan-tool-link {
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+.japan-navbar .japan-back-link:hover,
+.japan-navbar .japan-language-switch button:hover,
+.japan-navbar .japan-tool-link:hover {
+  color: #c8cdd1;
+}
+
+.japan-navbar :focus-visible {
+  color: #ba2636;
+}
+
+.japan-navbar .japan-tool-link[aria-current="page"] {
+  color: #ba2636;
+  font-weight: 700;
+}
+
+.japan-navbar :focus-visible {
+  outline: 2px solid #e8a0ad;
+  outline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+  .japan-navbar .japan-back-link {
+    top: 20px;
+  }
+
+  .japan-navbar .japan-quick-nav {
+    top: 52px;
+    right: 16px;
+  }
+
+  .japan-navbar .japan-back-link,
+  .japan-navbar .japan-language-switch,
+  .japan-navbar .japan-tool-link,
+  .japan-navbar .japan-language-switch button {
+    font-size: 12px;
+  }
+}

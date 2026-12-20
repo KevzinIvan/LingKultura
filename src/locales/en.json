@@ -1,0 +1,754 @@
+{
+  "common": {
+    "backToExplore": "Back to Explore",
+    "languageLabel": "Select language",
+    "pageTools": "Japan page tools",
+    "switchToEnglish": "Switch to English",
+    "switchToJapanese": "Switch to Japanese",
+    "switchToChinese": "Switch to Chinese",
+    "switchToKorean": "Switch to Korean",
+    "japanHome": "Home",
+    "chinaHome": "Home",
+    "koreaHome": "Home",
+    "chinaPageTools": "China page tools",
+    "koreaPageTools": "Korea page tools",
+    "dialects": "Dialects",
+    "quiz": "Quiz",
+    "shortRecipe": "Quick recipe",
+    "atAGlance": "At a glance",
+    "landmarkGallery": "Japan landmark gallery",
+    "previousLandmark": "Previous landmark",
+    "nextLandmark": "Next landmark",
+    "cuisineGallery": "Japan cuisine gallery",
+    "previousCuisine": "Previous cuisine",
+    "nextCuisine": "Next cuisine",
+    "festivalGallery": "Swipe to explore Japanese festivals",
+    "chinaFestivalGallery": "Chinese festival gallery",
+    "koreaFestivalGallery": "Korean festival gallery",
+    "showFestival": "Show {{name}}",
+    "previousFestival": "Previous festival",
+    "nextFestival": "Next festival"
+  },
+  "japan": {
+    "eyebrow": "EXPLORE EAST ASIA",
+    "title": "Japan",
+    "intro": "An archipelago where centuries-old traditions exist side by side with modern life.",
+    "descriptionEyebrow": "A CLOSER LOOK AT JAPAN",
+    "descriptionTitle": "An island nation of many cultures",
+    "pageDescription": "Japan reveals a different side of itself in every region. Travel from northern landscapes to southern shores to discover local flavors, lively festivals, and traditions passed down through generations. Historic landmarks stand alongside the rhythms of modern life, giving every place its own way to tell Japan's story.",
+    "flagAlt": "Flag of Japan",
+    "facts": {
+      "capitalCity": {
+        "label": "Capital City",
+        "value": "Tokyo"
+      },
+      "language": {
+        "label": "Language",
+        "value": "Japanese"
+      },
+      "region": {
+        "label": "Region",
+        "value": "East Asia"
+      },
+      "majorIslands": {
+        "label": "Major Islands",
+        "value": "Honshu, Hokkaido, Kyushu, Shikoku"
+      }
+    },
+    "dialects": {
+      "eyebrow": "LANGUAGE ACROSS JAPAN",
+      "title": "Japanese Dialects",
+      "intro": "Explore regional expressions from across Japan. These are a few examples. Pronunciation and wording can vary from town to town.",
+      "listLabel": "Japanese dialects by region",
+      "listTitle": "Browse by region",
+      "groups": {
+        "north": "Northern Japan",
+        "central": "Central Japan",
+        "west": "Western Japan",
+        "south": "Southern Japan"
+      },
+      "exampleTitle": "A phrase you might hear",
+      "listen": "Listen to pronunciation",
+      "pronunciationLabel": "Pronunciation guide",
+      "standardLabel": "Standard Japanese",
+      "meaningLabel": "Meaning",
+      "usageLabel": "Usage",
+      "note": "Dialect expressions are informal examples. Usage can differ by age, situation, and local area.",
+      "items": {
+        "hokkaido": {
+          "name": "Hokkaido dialect",
+          "area": "Hokkaido",
+          "description": "Hokkaido speech has been shaped by migration from different parts of Japan, so it shares many features with standard Japanese while also having local words and expressions.",
+          "phrase": "なまら寒い",
+          "reading": "Namara samui",
+          "pronunciationGuide": "Say each beat evenly: na-ma-ra sa-mu-i. Keep every vowel clear, without strong word stress.",
+          "standard": "とても寒い",
+          "meaning": "It is very cold.",
+          "usage": "なまら is a casual intensifier used before adjectives."
+        },
+        "tohoku": {
+          "name": "Tohoku dialects",
+          "area": "Tohoku, northern Honshu",
+          "description": "Tohoku includes many local varieties. The short expression “んだ” is commonly used in parts of the region to agree or confirm something.",
+          "phrase": "んだ",
+          "reading": "Nda",
+          "pronunciationGuide": "Begin with a short nasal n, then say da. Do not add a vowel between them.",
+          "standard": "そうです",
+          "meaning": "That's right.",
+          "usage": "A casual expression of agreement. Usage varies across Tohoku."
+        },
+        "nagoya": {
+          "name": "Nagoya dialect",
+          "area": "Nagoya, Aichi",
+          "description": "Nagoya-ben is part of the wider Chubu dialect area. “でら” is a familiar local intensifier, often used to mean “very” in casual speech.",
+          "phrase": "でらうまい",
+          "reading": "Dera umai",
+          "pronunciationGuide": "Say de-ra u-ma-i, keeping the a and u sounds distinct.",
+          "standard": "とてもおいしい",
+          "meaning": "It's very tasty.",
+          "usage": "でら informally intensifies the description that follows."
+        },
+        "kansai": {
+          "name": "Kansai dialects",
+          "area": "Osaka, Kyoto, and the Kansai region",
+          "description": "Kansai-ben refers to a group of related varieties, including Osaka and Kyoto speech. Its rhythm and vocabulary are distinctive, though expressions differ across the region.",
+          "phrase": "めっちゃ好きやねん",
+          "reading": "Meccha suki yanen",
+          "pronunciationGuide": "Say mec-cha su-ki ya-nen, pausing briefly before the doubled ch.",
+          "standard": "とても好きです",
+          "meaning": "I really like it.",
+          "usage": "A casual way to express strong liking. やねん is a Kansai-style ending."
+        },
+        "hakata": {
+          "name": "Hakata dialect",
+          "area": "Fukuoka, Kyushu",
+          "description": "Hakata-ben is a well-known variety spoken in and around Fukuoka. Its sentence endings and local expressions give it a recognizable sound.",
+          "phrase": "好いとーよ",
+          "reading": "Suito-yo",
+          "pronunciationGuide": "Say su-i-tō-yo and hold the o in tō slightly longer.",
+          "standard": "好きだよ",
+          "meaning": "I like you.",
+          "usage": "An affectionate, informal way to say you like someone. とー is held longer."
+        }
+      }
+    },
+    "sections": {
+      "landmarks": "名所 — Landmarks",
+      "cuisine": "料理 — Cuisine",
+      "festivals": "祭り — Festivals"
+    },
+    "seasons": {
+      "eyebrow": "JAPAN THROUGH THE YEAR",
+      "title": "A country of four seasons",
+      "note": "Each season brings a different landscape and local traditions. Timing and weather vary across Japan.",
+      "items": {
+        "spring": {
+          "name": "Spring",
+          "period": "March – May",
+          "description": "Cherry blossoms draw visitors to parks and riversides, while hanami picnics celebrate the brief bloom."
+        },
+        "summer": {
+          "name": "Summer",
+          "period": "June – August",
+          "description": "Warm days bring lively matsuri, outdoor food stalls, fireworks, and seasonal celebrations across the country."
+        },
+        "autumn": {
+          "name": "Autumn",
+          "period": "September – November",
+          "description": "Maple and ginkgo leaves turn vivid colors, making gardens, temple grounds, and mountain trails popular destinations."
+        },
+        "winter": {
+          "name": "Winter",
+          "period": "December – February",
+          "description": "Snow transforms northern and mountain regions, where visitors enjoy winter scenery, ski areas, and hot springs."
+        }
+      }
+    },
+    "landmarks": {
+      "mountFuji": {
+        "name": "Mount Fuji",
+        "place": "Yamanashi & Shizuoka",
+        "alt": "Mount Fuji with cherry blossoms in the foreground",
+        "description": "Mount Fuji is Japan's highest mountain and one of its most recognizable landmarks. Its snow-capped peak has inspired artists and travelers for centuries, while the surrounding Fuji Five Lakes region offers scenic views, walking trails, and access to nearby shrines. The mountain is especially popular to climb during the summer season."
+      },
+      "sensoji": {
+        "name": "Senso-ji Temple",
+        "place": "Tokyo, Asakusa",
+        "alt": "Illuminated five-story pagoda at Senso-ji Temple in Asakusa",
+        "description": "Senso-ji is Tokyo's oldest Buddhist temple and a major landmark in the historic Asakusa district. Its grounds include the striking five-story pagoda, temple halls, and Nakamise-dori, a shopping street leading toward the main entrance. The neighborhood offers a glimpse of traditional Tokyo alongside the energy of the modern city."
+      },
+      "yasakaPagoda": {
+        "name": "Yasaka Pagoda",
+        "place": "Kyoto, Higashiyama",
+        "alt": "Yasaka Pagoda and historic streets in Kyoto",
+        "description": "Yasaka Pagoda rises above the preserved streets of Kyoto's Higashiyama district. The five-story pagoda is part of Hokan-ji Temple, and its silhouette has become one of the city's most recognizable views. The surrounding lanes are lined with traditional wooden buildings, small shops, and teahouses that reflect Kyoto's historic atmosphere."
+      },
+      "shibuyaCrossing": {
+        "name": "Shibuya Crossing",
+        "place": "Tokyo, Shibuya",
+        "alt": "Shibuya Crossing and its bright city signs in Tokyo",
+        "description": "Shibuya Crossing is one of Tokyo's best-known intersections, where pedestrians move through the junction from several directions whenever the traffic lights change. The surrounding streets glow with large video screens and signs, capturing the fast-paced energy of the city. Nearby, visitors can explore shops, cafes, and the Hachiko statue just outside Shibuya Station."
+      },
+      "glicoRunningMan": {
+        "name": "Glico Running Man",
+        "place": "Osaka, Dotonbori",
+        "alt": "The famous Glico Running Man sign in Osaka",
+        "description": "The Glico Running Man sign is an iconic fixture above the Dotonbori canal in central Osaka. First installed in 1935, the illuminated runner has become a popular meeting point and photo spot in the lively entertainment district. Dotonbori is also known for its colorful billboards, canal-side walks, and local favorites such as takoyaki and okonomiyaki."
+      }
+    },
+    "cuisine": {
+      "sushi": {
+        "name": "Sushi",
+        "type": "Vinegared rice and seasonal toppings",
+        "alt": "Japanese sushi served with fresh toppings",
+        "description": "Sushi pairs vinegared rice with ingredients such as seafood, vegetables, and egg. From nigiri to maki rolls, its flavors and presentation vary by region and season.",
+        "recipe": "Season cooked rice with rice vinegar, sugar, and salt. Shape it by hand or spread it over nori, then add your choice of fish or vegetables."
+      },
+      "ramen": {
+        "name": "Ramen",
+        "type": "Noodles in a savory broth",
+        "alt": "A bowl of Japanese ramen with toppings",
+        "description": "Ramen brings wheat noodles together with a richly flavored broth and toppings such as sliced pork, egg, and scallions. Broths and styles differ across Japan, making it a dish with many regional variations.",
+        "recipe": "Cook ramen noodles separately. Pour hot broth over them and finish with sliced pork, a soft-boiled egg, and scallions."
+      },
+      "soba": {
+        "name": "Soba",
+        "type": "Buckwheat noodles",
+        "alt": "Japanese soba noodles ready to serve",
+        "description": "Made with buckwheat flour, soba has a distinctive nutty flavor. It can be served chilled with a dipping sauce or warm in a light broth, so it is enjoyed throughout the year.",
+        "recipe": "Boil soba until just tender, then rinse in cold water for a chilled serving. Serve with a soy-based dipping sauce or warm broth."
+      },
+      "gyudon": {
+        "name": "Gyudon",
+        "type": "A comforting rice bowl",
+        "alt": "Gyudon beef and onion rice bowl",
+        "description": "Gyudon is a hearty bowl of rice topped with thinly sliced beef and onions simmered in a lightly sweet, savory sauce. It is a familiar everyday meal found across Japan.",
+        "recipe": "Simmer thinly sliced beef and onions in a sauce of soy, mirin, and dashi. Spoon over steamed rice and add pickled ginger if you like."
+      },
+      "dango": {
+        "name": "Dango",
+        "type": "Sweet rice dumplings",
+        "alt": "Japanese dango rice dumplings on skewers",
+        "description": "Dango are chewy dumplings made from rice flour, often served on skewers. They come with different toppings and are especially associated with seasonal gatherings and enjoying the changing scenery.",
+        "recipe": "Mix rice flour with water into a soft dough, roll into small balls, and boil until they float. Skewer and serve with a sweet soy glaze."
+      }
+    },
+    "festivals": {
+      "aomoriNebuta": {
+        "name": "Aomori Nebuta Matsuri",
+        "place": "Aomori",
+        "alt": "Illuminated Nebuta float at the Aomori festival",
+        "description": "Each summer, Aomori's streets fill with enormous illuminated floats depicting fierce warriors, historical figures, and classic kabuki characters. They move through the city to Nebuta bayashi, a lively ensemble of drums, flutes, and hand cymbals, while energetic haneto dancers jump alongside and call out “Rassera.” On the festival's final evening, the glowing floats are carried by boat across Aomori Bay, followed by fireworks."
+      },
+      "gionMatsuri": {
+        "name": "Gion Matsuri",
+        "place": "Kyoto",
+        "alt": "Decorated festival float during Kyoto's Gion Matsuri",
+        "description": "Gion Matsuri is a month-long July celebration of Yasaka Shrine. Its best-known events are the Yamahoko float processions on July 17 and 24, when richly decorated floats travel through central Kyoto. The festival traces its origins to rites held in 869 during an epidemic. During the festivities, local homes also display heirloom folding screens and other cultural treasures, giving the month a strong neighborhood character."
+      },
+      "sanjaMatsuri": {
+        "name": "Sanja Matsuri",
+        "place": "Asakusa, Tokyo",
+        "alt": "Portable shrine carried through Asakusa during Sanja Matsuri",
+        "description": "Held over the third full weekend in May, Sanja Matsuri brings hundreds of portable shrines, or mikoshi, through Asakusa. Friday's Daigyoretsu procession features locals in Edo-period costumes, traditional musicians, and performers. On Saturday, neighborhood mikoshi are brought to the shrines for blessings. On Sunday, the three main Asakusa Shrine mikoshi are carried energetically through the crowded streets. Taiko drums, flutes, food stalls, and classic festival games fill the entire neighborhood throughout the weekend celebration."
+      },
+      "tenjinMatsuri": {
+        "name": "Tenjin Matsuri",
+        "place": "Osaka",
+        "alt": "Festival boat illuminated during Osaka's Tenjin Matsuri",
+        "description": "Tenjin Matsuri is centered on Osaka Tenmangu and honors Sugawara Michizane, the deity associated with learning. The festival begins with shrine and river rituals, followed by a lively land procession of portable shrines, musicians, dancers, and performers in traditional costume. On the evening of July 25, mikoshi are carried onto illuminated boats on the Okawa River. Bonfires and fireworks bring the celebration to a close."
+      },
+      "sumo": {
+        "name": "Sumo",
+        "place": "Tokyo",
+        "alt": "Sumo wrestlers competing in a traditional ring",
+        "description": "Sumo is Japan's national sport, with origins dating back over 1,500 years. Wrestlers compete in a circular ring, attempting to push each other out or force them to touch the ground with any part of their body other than the soles of their feet. The sport is deeply rooted in Shinto traditions and is considered a form of ritualistic performance."
+      }
+    }
+  },
+  "china": {
+    "eyebrow": "EXPLORE EAST ASIA",
+    "title": "China",
+    "intro": "A land of immense landscapes, layered history, and living traditions shaped by its many regions.",
+    "descriptionEyebrow": "A CLOSER LOOK AT CHINA",
+    "descriptionTitle": "One country, many regional stories",
+    "pageDescription": "From northern grasslands and high mountain plateaus to southern river valleys and coastal cities, China brings together an extraordinary range of landscapes and local cultures. Its history is visible in ancient sites and historic neighborhoods, while regional food, festivals, and everyday traditions continue to evolve.",
+    "flagAlt": "Flag of China",
+    "facts": {
+      "capital": {
+        "label": "Capital",
+        "value": "Beijing"
+      },
+      "language": {
+        "label": "Language",
+        "value": "Standard Chinese"
+      },
+      "region": {
+        "label": "Region",
+        "value": "East Asia"
+      },
+      "majorCities": {
+        "label": "Major Cities",
+        "value": "Beijing, Shanghai, Xi'an, Chengdu"
+      }
+    },
+    "dialects": {
+      "eyebrow": "LANGUAGE ACROSS CHINA",
+      "title": "Chinese Dialects",
+      "intro": "Explore regional expressions from across China. These are a few examples. Pronunciation and wording can vary from city to city.",
+      "listLabel": "Chinese dialects by region",
+      "listTitle": "Browse by region",
+      "groups": {
+        "north": "Northern & Northeastern China",
+        "east": "Eastern China",
+        "southwest": "Southwestern China",
+        "south": "Southern China"
+      },
+      "exampleTitle": "A phrase you might hear",
+      "listen": "Listen to pronunciation",
+      "pronunciationLabel": "Pronunciation guide",
+      "standardLabel": "Standard Mandarin",
+      "meaningLabel": "Meaning",
+      "usageLabel": "Usage",
+      "note": "Dialect expressions are informal examples. Usage can differ by age, situation, and local area.",
+      "items": {
+        "beijing": {
+          "name": "Beijing dialect",
+          "area": "Beijing",
+          "description": "Beijing dialect helped shape the sound of Standard Mandarin and is recognizable for its rounded r-colored endings, relaxed rhythm, and lively neighborhood expressions.",
+          "phrase": "您吃了吗？",
+          "reading": "Nín chī le ma?",
+          "pronunciationGuide": "Say nín with a polite rising tone, followed by chī le ma with a light neutral ma.",
+          "standard": "你吃了吗？",
+          "meaning": "Have you eaten?",
+          "usage": "A warm, traditional greeting in Beijing. People often ask it to say hello rather than to check if you are hungry."
+        },
+        "dongbei": {
+          "name": "Northeastern (Dongbei)",
+          "area": "Heilongjiang, Jilin & Liaoning",
+          "description": "Dongbei speech is famous across China for its direct, humorous tone and expressive vocabulary, making it a staple of everyday banter and comedy.",
+          "phrase": "杠杠的",
+          "reading": "Gàng gàng de",
+          "pronunciationGuide": "Give both gàng syllables a crisp falling tone, then soften de.",
+          "standard": "非常棒",
+          "meaning": "Top-notch / Awesome.",
+          "usage": "Used casually to praise someone or something as really good, reliable, or impressive."
+        },
+        "shanghai": {
+          "name": "Shanghainese",
+          "area": "Shanghai (Wu region)",
+          "description": "Shanghainese is part of the Wu Chinese family. It has softer consonants and distinct tones, with vocabulary and pronunciation that sound noticeably different from Mandarin.",
+          "phrase": "侬好",
+          "reading": "Nóng hǎo",
+          "pronunciationGuide": "Begin nóng with a soft nasal n and rounded vowel, followed by a gentle hǎo.",
+          "standard": "你好",
+          "meaning": "Hello.",
+          "usage": "The everyday greeting in Shanghai; 侬 means “you” in Wu dialects."
+        },
+        "sichuan": {
+          "name": "Sichuanese",
+          "area": "Sichuan & Chongqing",
+          "description": "Sichuanese belongs to Southwestern Mandarin and is known for its lively intonation, playful rhythm, and colorful local expressions.",
+          "phrase": "巴适得板",
+          "reading": "Bā shì dé bǎn",
+          "pronunciationGuide": "Keep bā shì brisk and put warm emphasis on bǎn to express total satisfaction.",
+          "standard": "非常舒服",
+          "meaning": "Super comfortable / Just right.",
+          "usage": "Used to describe great food, cozy weather, or a wonderful mood; 巴适 means comfortable and 得板 intensifies it."
+        },
+        "cantonese": {
+          "name": "Cantonese",
+          "area": "Guangdong, Hong Kong & Macau",
+          "description": "Cantonese is one of the most widely spoken varieties of southern Chinese, celebrated for its rich tone system, pop music, and tea-house culture.",
+          "phrase": "唔该",
+          "reading": "M̀h gōi",
+          "pronunciationGuide": "Start with a low humming nasal m̀h, then rise cleanly into a steady gōi.",
+          "standard": "谢谢 / 麻烦你",
+          "meaning": "Thank you / Excuse me.",
+          "usage": "Used to thank someone for a service or small favor, or to politely get someone's attention."
+        }
+      }
+    },
+    "sections": {
+      "landmarks": "名胜 — Landmarks",
+      "cuisine": "美食 — Cuisine",
+      "festivals": "节日 — Festivals"
+    },
+    "seasons": {
+      "eyebrow": "WHAT MAKES CHINA UNIQUE",
+      "title": "Pillars of Chinese culture",
+      "note": "From quiet tea rituals to millennia of imperial history, these enduring traditions shape everyday life across China.",
+      "items": {
+        "tea": {
+          "name": "Tea Culture",
+          "period": "Tradition · Ritual",
+          "description": "Rooted in thousands of years of history, tea drinking brings together hospitality, regional leaves, and the calm art of brewing."
+        },
+        "dynasties": {
+          "name": "Imperial Dynasties",
+          "period": "History · Architecture",
+          "description": "Palaces, city walls, and sacred peaks preserve the legacy of dynasties that shaped philosophy, governance, and design."
+        },
+        "calligraphy": {
+          "name": "Calligraphy & Ink",
+          "period": "Language · Expression",
+          "description": "Brush, ink, and rice paper turn written characters into a living visual art prized for balance, rhythm, and spirit."
+        },
+        "folkArts": {
+          "name": "Lantern & Folk Arts",
+          "period": "Craft · Celebration",
+          "description": "Glowing paper lanterns, silk embroidery, and paper cutting carry wishes of luck and harmony through festivals and homes."
+        }
+      }
+    },
+    "landmarks": {
+      "greatWall": {
+        "name": "The Great Wall",
+        "place": "Northern China",
+        "alt": "The Great Wall winding across a forested mountain ridge",
+        "subtitle": "A frontier landmark across the northern landscape",
+        "description": "Built and rebuilt over many centuries, the Great Wall stretches across northern China. Its watchtowers and mountain passes tell stories of frontier life, trade, and the many dynasties that shaped the country."
+      },
+      "forbiddenCity": {
+        "name": "The Forbidden City",
+        "place": "Beijing",
+        "alt": "Traditional imperial architecture at the Forbidden City in Beijing",
+        "subtitle": "An imperial palace at the heart of Beijing",
+        "description": "At the heart of Beijing, this vast palace complex served as the home of emperors for nearly five centuries. Its courtyards, gates, and halls showcase the careful symmetry of traditional Chinese palace design."
+      },
+      "terracottaArmy": {
+        "name": "Terracotta Army",
+        "place": "Xi'an, Shaanxi",
+        "alt": "Rows of terracotta warriors in an archaeological excavation hall",
+        "subtitle": "Thousands of figures from the Qin dynasty",
+        "description": "Thousands of life-sized clay soldiers were buried near the mausoleum of Qin Shi Huang, China's first emperor. Each figure has distinctive details, making the discovery one of the world's most remarkable archaeological sites."
+      },
+      "potalaPalace": {
+        "name": "Potala Palace",
+        "place": "Lhasa, Tibet",
+        "alt": "A palace complex set against a high mountain landscape",
+        "subtitle": "A historic palace above the city of Lhasa",
+        "description": "Rising above Lhasa, the Potala Palace is a landmark of Tibetan history and architecture. Its white and red walls hold chapels, historic rooms, and collections that reflect the region's spiritual heritage."
+      },
+      "theBund": {
+        "name": "The Bund",
+        "place": "Shanghai",
+        "alt": "Shanghai's illuminated skyline reflected on the Huangpu River",
+        "subtitle": "Historic riverfront facing a modern skyline",
+        "description": "The Bund follows the western bank of the Huangpu River, facing Pudong's modern skyline. Historic waterfront buildings and striking contemporary towers make it a vivid portrait of Shanghai's changing identity."
+      }
+    },
+    "cuisine": {
+      "dumplings": {
+        "name": "Dumplings",
+        "subtitle": "A beloved festival and family dish",
+        "alt": "Steamed Chinese dumplings in a bamboo basket",
+        "description": "Known as jiaozi, these parcels are filled with ingredients such as pork, vegetables, or seafood. Families often make them together for Lunar New Year and other gatherings.",
+        "detail": "Fill thin wrappers, fold and seal the edges, then boil, steam, or pan-fry until cooked through."
+      },
+      "dimSum": {
+        "name": "Dim Sum",
+        "subtitle": "Small plates served with tea",
+        "alt": "A selection of dim sum served in a bamboo steamer",
+        "description": "Dim sum brings together bite-sized dishes including steamed buns, dumplings, and pastries. It is closely associated with yum cha, the social tradition of sharing tea and small plates.",
+        "detail": "Choose a mix of steamed and baked bites, then serve them warm with tea and dipping sauces."
+      },
+      "wontonSoup": {
+        "name": "Wonton Soup",
+        "subtitle": "Delicate dumplings in a light broth",
+        "alt": "A bowl of wonton soup with greens and a clear broth",
+        "description": "Wontons are thin wrappers folded around a savory filling and served in broth or with noodles. Recipes and seasonings vary across regions and family kitchens.",
+        "detail": "Simmer filled wontons in a clear stock and finish with leafy greens and scallions."
+      },
+      "springRolls": {
+        "name": "Spring Rolls",
+        "subtitle": "Crisp rolls with savory fillings",
+        "alt": "Golden fried spring rolls arranged on a plate",
+        "description": "Spring rolls wrap vegetables and sometimes meat in a thin pastry, then are fried until crisp. They are especially popular during spring celebrations and shared meals.",
+        "detail": "Wrap a cooled vegetable filling in pastry and fry until golden; serve with a light dipping sauce."
+      },
+      "dandanNoodles": {
+        "name": "Dandan Noodles",
+        "subtitle": "A spicy Sichuan street-food classic",
+        "alt": "A bowl of noodles with a rich savory topping",
+        "description": "Dandan noodles originated in Sichuan and are known for a bold mix of chili oil, savory sauce, and often preserved vegetables or minced meat. Local versions range from dry-tossed to brothy.",
+        "detail": "Toss cooked noodles with a sesame, soy, and chili sauce, then add scallions and a savory topping."
+      }
+    },
+    "festivals": {
+      "lunarNewYear": {
+        "name": "Lunar New Year",
+        "place": "Across China",
+        "alt": "Red decorations and festive goods in a Chinese New Year market",
+        "description": "The Spring Festival is China's most important traditional celebration, marking the start of the new lunar year. Families travel from near and far to gather for reunion dinners, exchange red envelopes known as hongbao, and decorate their homes with red lanterns and couplets symbolizing good fortune. Over fifteen days of festivities, streets come alive with firecrackers, visiting relatives, and prayers for health and prosperity in the year ahead."
+      },
+      "dragonBoat": {
+        "name": "Dragon Boat Festival",
+        "place": "China's rivers and lakes",
+        "alt": "Dragon boats racing across the water as spectators watch",
+        "description": "Celebrated on the fifth day of the fifth lunar month, the Dragon Boat Festival honors ancient poet and statesman Qu Yuan. Crowds gather along rivers and lakes to cheer on teams paddling long, ornately carved wooden boats in time with pounding drums. Families also prepare and share zongzi—glutinous rice dumplings wrapped in bamboo leaves—and hang aromatic mugwort by their doors to ward off bad luck."
+      },
+      "lanternFestival": {
+        "name": "Lantern Festival",
+        "place": "The fifteenth day of Lunar New Year",
+        "alt": "Rows of bright red lanterns hanging close together",
+        "description": "Held on the fifteenth day of the first lunar month, the Lantern Festival brings Lunar New Year celebrations to a glowing close under the year's first full moon. Parks and city squares display thousands of colorful paper lanterns, many bearing clever riddles for visitors to solve. In the evening, families share bowls of warm, sweet tangyuan—glutinous rice balls representing unity, togetherness, and a harmonious year ahead."
+      },
+      "lunarParade": {
+        "name": "Lunar New Year Parade",
+        "place": "Chinese communities worldwide",
+        "alt": "A colorful dragon dance moving through a Lunar New Year parade",
+        "description": "Across China and in Chinatowns around the globe, Lunar New Year parades turn bustling avenues into vibrant stages of music, color, and movement. Performers guide sweeping dragon and lion dances to the rhythmic crash of drums, gongs, and cymbals, traditionally believed to chase away evil spirits and bring luck. Floats, martial arts showcases, and traditional costumes unite generations in celebrating shared cultural heritage."
+      },
+      "templeFair": {
+        "name": "Temple Fair Nights",
+        "place": "Historic districts across China",
+        "alt": "A traditional Chinese-style street glowing with lights and visitors at night",
+        "description": "Dating back centuries, seasonal temple fairs transform historic neighborhoods and courtyard lanes into lively open-air gatherings after dark. Visitors stroll beneath glowing lantern canopies past stalls serving regional snacks, candied hawthorn skewers, and steaming bowls of noodles. Folk performances, shadow puppetry, calligraphy demonstrations, and handmade crafts fill the air with energy, keeping time-honored local customs vibrantly alive."
+      }
+    }
+  },
+  "korea": {
+    "eyebrow": "EXPLORE EAST ASIA",
+    "title": "Korea",
+    "intro": "A peninsula where timeless royal palaces, distinct regional dialects, and vibrant modern culture live side by side.",
+    "descriptionEyebrow": "A CLOSER LOOK AT KOREA",
+    "descriptionTitle": "Where heritage meets modern rhythm",
+    "pageDescription": "From golden-leafed palace courtyards and quiet hanok alleys to glowing city skylines and volcanic island coastlines, South Korea offers striking contrasts in every region. Its deeply social food culture, expressive regional dialects, and seasonal festivals create a lively portrait of life across the peninsula.",
+    "flagAlt": "Flag of South Korea",
+    "facts": {
+      "capital": {
+        "label": "Capital",
+        "value": "Seoul"
+      },
+      "language": {
+        "label": "Language",
+        "value": "Korean"
+      },
+      "region": {
+        "label": "Region",
+        "value": "East Asia"
+      },
+      "majorCities": {
+        "label": "Major Cities",
+        "value": "Seoul, Busan, Gyeongju, Jeju"
+      }
+    },
+    "dialects": {
+      "eyebrow": "LANGUAGE ACROSS KOREA",
+      "title": "Korean Dialects",
+      "intro": "Explore warm regional expressions from across South Korea. These are a few examples—pitch, rhythm, and wording can vary even between neighboring towns.",
+      "listLabel": "Korean dialects by region",
+      "listTitle": "Browse by region",
+      "groups": {
+        "capital": "Capital Area",
+        "southeast": "Gyeongsang (Southeast)",
+        "southwest": "Jeolla (Southwest)",
+        "central": "Chungcheong (Central)",
+        "island": "Jeju Island"
+      },
+      "exampleTitle": "A phrase you might hear",
+      "listen": "Listen to pronunciation",
+      "pronunciationLabel": "Pronunciation guide",
+      "standardLabel": "Standard Korean",
+      "meaningLabel": "Meaning",
+      "usageLabel": "Usage",
+      "note": "Dialect expressions are informal everyday examples. Usage can differ by age, setting, and local area.",
+      "items": {
+        "seoul": {
+          "name": "Seoul dialect (Standard)",
+          "area": "Seoul & Gyeonggi",
+          "description": "Seoul speech forms the foundation of Standard Korean. It features a relatively even pitch contour and smooth, gentle rhythm.",
+          "phrase": "밥 먹었어요?",
+          "reading": "Bap meogeosseoyo?",
+          "pronunciationGuide": "Say bap crisply, then link meo-geo-sseo-yo smoothly with a light rise at the end.",
+          "standard": "밥 먹었어요?",
+          "meaning": "Have you eaten?",
+          "usage": "One of the warmest everyday greetings in Korea—used to show care and start conversation."
+        },
+        "busan": {
+          "name": "Busan / Gyeongsang",
+          "area": "Busan, Daegu & Gyeongsang",
+          "description": "Gyeongsang-do satoori is famous for its distinct pitch accent, giving everyday speech a lively, direct, and energetic melody.",
+          "phrase": "억수로 좋다!",
+          "reading": "Eoksuro jota!",
+          "pronunciationGuide": "Stress eok-su-ro briskly, then finish firmly on jo-ta.",
+          "standard": "정말 좋다!",
+          "meaning": "It's really great!",
+          "usage": "억수로 is a lively Gyeongsang intensifier meaning “really” or “super,” commonly used in casual excitement."
+        },
+        "jeolla": {
+          "name": "Jeolla dialect",
+          "area": "Gwangju, Jeonju & Jeolla",
+          "description": "Jeolla speech is prized for its affectionate cadence, expressive exclamations, and rich storytelling charm.",
+          "phrase": "오메, 거시기하네",
+          "reading": "Ome, geosigihane",
+          "pronunciationGuide": "Let o-me lift gently in surprise, then glide smoothly through geo-si-gi-ha-ne.",
+          "standard": "어머, 좀 그렇네",
+          "meaning": "Oh my, that's quite something!",
+          "usage": "A versatile expression of surprise or amazement; 거시기 flexibly stands in for a word understood from context."
+        },
+        "chungcheong": {
+          "name": "Chungcheong dialect",
+          "area": "Daejeon, Cheongju & Chungcheong",
+          "description": "Known for its unhurried pace and understated humor, Chungcheong speech often softens sentence endings with warm vowel glides.",
+          "phrase": "괜찮유",
+          "reading": "Gwaenchanyu",
+          "pronunciationGuide": "Say gwaen-chan evenly and gently draw out the final yu sound.",
+          "standard": "괜찮아요",
+          "meaning": "It's alright / No worries.",
+          "usage": "A warm, relaxed way to reassure someone; the ending -yu is a hallmark of Chungcheong speech."
+        },
+        "jeju": {
+          "name": "Jeju language",
+          "area": "Jeju Island",
+          "description": "Preserving features of Middle Korean, Jeju speech differs so much from mainland dialects that linguists often classify it as a distinct language.",
+          "phrase": "혼저 옵서예",
+          "reading": "Honjeo opseoye",
+          "pronunciationGuide": "Say hon-jeo clearly, followed by a warm, welcoming op-seo-ye.",
+          "standard": "어서 오세요",
+          "meaning": "Welcome!",
+          "usage": "Jeju's signature greeting, seen on harbor signs, stone walls, and shops across the island."
+        }
+      }
+    },
+    "sections": {
+      "landmarks": "명소 — Landmarks",
+      "cuisine": "음식 — Cuisine",
+      "festivals": "축제 — Festivals"
+    },
+    "seasons": {
+      "eyebrow": "THE SPIRIT OF KOREA",
+      "title": "Where past and present meet",
+      "note": "Graceful traditions and bold modern creativity shape every corner of daily life across the peninsula.",
+      "items": {
+        "hanbok": {
+          "name": "Hanbok",
+          "period": "Attire · Aesthetics",
+          "description": "Flowing silhouettes and luminous color palettes make Korea's traditional attire a cherished symbol of celebration and grace."
+        },
+        "hanok": {
+          "name": "Hanok Architecture",
+          "period": "Nature · Harmony",
+          "description": "Built from wood, clay, and curved tiles, traditional Korean homes balance seasonal comfort with courtyard serenity."
+        },
+        "hangeul": {
+          "name": "Hangeul & Heritage",
+          "period": "Script · Innovation",
+          "description": "Created in the 15th century, Korea's intuitive phonetic alphabet remains a celebrated landmark of design and literacy."
+        },
+        "cafe": {
+          "name": "Cafe Culture",
+          "period": "Modern · Lifestyle",
+          "description": "Thoughtfully designed cafes serve as Korea's living rooms—blending specialty coffee, pastries, architecture, and community."
+        }
+      }
+    },
+    "landmarks": {
+      "gyeongbokgung": {
+        "name": "Gyeongbokgung Palace",
+        "place": "Jongno-gu, Seoul",
+        "alt": "Traditional Korean palace architecture at Gyeongbokgung framed by cherry blossoms",
+        "subtitle": "Grand royal palace of the Joseon dynasty",
+        "description": "Built in 1395, Gyeongbokgung is the largest of Seoul's five grand Joseon palaces. Surrounded by mountain views, its ornate pavilions, stone courtyards, and changing-of-the-guard ceremony offer a vivid window into Korea's royal history."
+      },
+      "nSeoulTower": {
+        "name": "N Seoul Tower",
+        "place": "Namsan, Seoul",
+        "alt": "N Seoul Tower rising above the city skyline of Seoul",
+        "subtitle": "Panoramic beacon above Namsan Mountain",
+        "description": "Crowning Namsan Mountain at the center of Seoul, N Seoul Tower offers sweeping 360-degree views from daylight rooftops to dazzling night lights. Forest walking paths and observation decks make it a beloved city landmark."
+      },
+      "bukchonHanok": {
+        "name": "Bukchon Hanok Village",
+        "place": "Jongno-gu, Seoul",
+        "alt": "Traditional tiled-roof hanok houses lining an alley in Bukchon Hanok Village",
+        "subtitle": "Historic tiled-roof lanes in central Seoul",
+        "description": "Nestled between Gyeongbokgung and Changdeokgung Palaces, Bukchon preserves hundreds of traditional hanok houses. Winding alleys frame classic wooden eaves directly against Seoul's contemporary glass skyline."
+      },
+      "gwanganBridge": {
+        "name": "Gwangan Bridge",
+        "place": "Busan",
+        "alt": "Gwangan Bridge stretching across the blue waters of Busan",
+        "subtitle": "Iconic coastal bridge illuminating Busan",
+        "description": "Spanning the bay between Suyeong and Haeundae, Gwangan Bridge is one of Busan's most recognizable sights. By day it frames wide ocean views from Gwangalli Beach, and by night colorful LED displays shimmer across the water."
+      },
+      "jejuIsland": {
+        "name": "Jeju Island",
+        "place": "Southern Korea",
+        "alt": "Volcanic coastal scenery on Jeju Island, South Korea",
+        "subtitle": "Volcanic island of wind, stone, and sea",
+        "description": "A UNESCO-listed natural wonder, Jeju Island pairs dramatic volcanic cliffs and Hallasan Mountain with tranquil coastal trails. Its distinct landscape, fresh seafood, and island traditions make it Korea's favorite getaway."
+      }
+    },
+    "cuisine": {
+      "bibimbap": {
+        "name": "Bibimbap",
+        "subtitle": "Colorful mixed rice bowl with gochujang",
+        "alt": "A Korean meal featuring bibimbap, rice, and assorted side dishes",
+        "description": "Bibimbap layers warm rice with seasoned vegetables, savory toppings, egg, and spicy-sweet gochujang chili paste. Stirring everything together balances earthy, crisp, nutty, and bold flavors in every bite.",
+        "detail": "Top steamed rice with seasoned greens and a fried egg, then drizzle sesame oil and gochujang before mixing well."
+      },
+      "kbbq": {
+        "name": "Samgyeopsal",
+        "subtitle": "Grilled pork belly served with ssam",
+        "alt": "A generous spread of grilled samgyeopsal pork belly and Korean side dishes",
+        "description": "Samgyeopsal is Korea's iconic grilled pork belly dish, cooked right at the table until crisp on the edges and juicy inside. Diners wrap each slice in crisp lettuce or perilla leaves with garlic, green chili, and savory ssamjang paste.",
+        "detail": "Grill thick slices of pork belly until golden, then wrap in fresh leaves with roasted garlic, scallions, and ssamjang."
+      },
+      "kimchi": {
+        "name": "Kimchi & Banchan",
+        "subtitle": "Essential fermented flavors at every meal",
+        "alt": "A table filled with kimchi and colorful Korean banchan side dishes",
+        "description": "Kimchi—napa cabbage or radish fermented with chili, garlic, and aromatics—anchors Korean dining. Alongside an array of seasonal banchan side dishes, it brings bright acidity and depth to the table.",
+        "detail": "Serve small shared plates of kimchi and seasoned sides alongside steamed rice and warm soup."
+      },
+      "ramyeon": {
+        "name": "Ramyeon",
+        "subtitle": "Spicy, comforting instant noodle favorite",
+        "alt": "A steaming bowl of Korean-style noodles with savory toppings",
+        "description": "Loved worldwide for its springy noodles and bold, peppery broth, Korean ramyeon is a staple late-night comfort meal. Home cooks love customizing it with egg, scallions, rice cakes, or cheese.",
+        "detail": "Simmer noodles and seasoning in boiling water, then finish with a soft egg and sliced green onions."
+      },
+      "streetFood": {
+        "name": "Twigim",
+        "subtitle": "Crispy Korean deep-fried snacks",
+        "alt": "Assorted crispy Korean twigim deep-fried snacks displayed at a market stall",
+        "description": "Twigim refers to Korea's beloved assortment of lightly battered, crispy deep-fried snacks—ranging from shrimp and squid to sweet potato and seaweed noodle rolls (gimmari). Commonly found alongside tteokbokki at market stalls, they are best enjoyed dipped right into spicy-sweet sauce.",
+        "detail": "Coat shrimp, vegetables, or gimmari in a chilled light batter, fry until crisp and golden, and dip into tteokbokki or soy sauce."
+      }
+    },
+    "festivals": {
+      "lotusLantern": {
+        "name": "Lotus Lantern Festival",
+        "place": "Seoul & temples nationwide",
+        "alt": "A temple pathway lined with glowing colorful lanterns at night in Korea",
+        "description": "Recognized by UNESCO as Intangible Cultural Heritage, Yeondeunghoe celebrates Buddha's Birthday with traditions stretching back more than a thousand years. Tens of thousands of glowing paper lanterns transform temples and city avenues into rivers of light, uniting communities in parades, music, and wishes for peace."
+      },
+      "gyeongjuLantern": {
+        "name": "Gyeongju Lantern Nights",
+        "place": "Gyeongju, North Gyeongsang",
+        "alt": "A walkway illuminated by traditional glowing lanterns in Gyeongju",
+        "description": "In the ancient capital of Gyeongju, dusk brings historic ponds, pagodas, and stone pathways alive with soft traditional lanterns. Reflected in calm water alongside evening music and heritage tours, the lights recreate the poetic atmosphere of the Silla dynasty for modern visitors."
+      },
+      "cherryBlossom": {
+        "name": "Yeouido Spring Flower Festival",
+        "place": "Yeouido Hangang Park, Seoul",
+        "alt": "Cherry blossoms blooming along a pathway in Yeouido Hangang Park, Seoul",
+        "description": "Each spring, riverside avenues in Yeouido blossom into sweeping canopies of soft pink and white flowers. Locals and travelers gather along the Han River for afternoon strolls, street performances, night illuminations, and seasonal snacks marking the arrival of warmer days."
+      },
+      "fireworks": {
+        "name": "Seoul International Fireworks Festival",
+        "place": "Han River, Seoul",
+        "alt": "Bright fireworks bursting over a city river at night",
+        "description": "Every autumn, pyrotechnic teams from around the world illuminate the night sky above Seoul's Han River in a choreographed showcase of light and music. Huge crowds line the riverbanks as golden and crimson bursts mirror dramatically across the dark water below."
+      },
+      "palaceHanbok": {
+        "name": "Royal Culture Festival",
+        "place": "Seoul's Five Grand Palaces",
+        "alt": "Visitors wearing traditional hanbok exploring a historic Korean palace",
+        "description": "Hosted across Seoul's historic royal palaces, this seasonal celebration brings Joseon-era customs vividly to life with traditional court music, folk dances, lantern-lit night tours, and royal guard ceremonies. Visitors strolling in colorful hanbok turn palace courtyards into living galleries of heritage."
+      }
+    }
+  }
+}

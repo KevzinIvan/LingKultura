@@ -1,0 +1,180 @@
+.about-page {
+  min-height: 100vh;
+  background: #101820;
+  color: #f5f1e8;
+}
+.about-content {
+  width: min(calc(100% - clamp(40px, 5vw, 88px)), 1280px);
+  margin: 0 auto;
+  padding: clamp(100px, 8.75vw, 112px) 0 72px;
+}
+.about-intro,
+.about-feature-card,
+.about-pillar-card,
+.about-team-card,
+.about-quote {
+  border: 0;
+  border-radius: 4px;
+  background: #141f27;
+}
+.about-intro {
+  padding: clamp(32px, 3.44vw, 44px) 7%;
+  border-radius: 4px;
+  text-align: center;
+}
+.about-intro-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 16px;
+  border-radius: 4px;
+  background: rgba(196, 243, 106, 0.08);
+  color: #C4F36A;
+  font-size: 13px;
+}
+.about-intro h1 {
+  margin: 18px 0 12px;
+  font-size: clamp(36px, 5vw, 56px);
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+}
+.about-intro h1 span,
+.about-section-heading > svg,
+.about-feature-icon,
+.about-pillar-icon,
+.about-team-role {
+  color: #C4F36A;
+}
+.about-intro > p {
+  max-width: 760px;
+  margin: 0 auto;
+  color: #aeb7bd;
+  font-size: clamp(14px, 1.25vw, 16px);
+  line-height: 1.8;
+}
+.about-features {
+  padding-top: 42px;
+}
+.about-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.about-section-heading > svg {
+  flex: 0 0 auto;
+  font-size: 21px;
+}
+.about-section-heading h2 {
+  font-size: clamp(22px, 3vw, 29px);
+}
+.about-feature-grid,
+.about-pillars,
+.about-team-grid {
+  display: grid;
+}
+.about-feature-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 350px), 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+.about-feature-card {
+  min-height: clamp(0px, 15.625vw, 200px);
+  padding: 22px;
+}
+.about-feature-icon,
+.about-pillar-icon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 4px;
+  background: rgba(196, 243, 106, 0.08);
+  font-size: 19px;
+}
+.about-feature-card h3 {
+  margin: 15px 0 8px;
+  font-size: 17px;
+}
+.about-feature-card p,
+.about-pillar-card p,
+.about-team-heading > p,
+.about-team-description {
+  color: #aeb7bd;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.about-pillars {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 560px), 1fr));
+  gap: clamp(14px, 1.5625vw, 20px);
+  margin-top: clamp(18px, 2.34vw, 30px);
+}
+.about-pillar-card {
+  min-height: 220px;
+  padding: 26px;
+}
+.about-pillar-card h2 {
+  margin: 15px 0 9px;
+  font-size: 22px;
+}
+.about-team {
+  padding-top: clamp(42px, 4.22vw, 54px);
+}
+.about-team-heading {
+  margin-bottom: 20px;
+}
+.about-team-heading > p {
+  margin-top: 8px;
+}
+.about-team-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 350px), 1fr));
+  gap: 18px;
+}
+.about-team-card {
+  min-width: 0;
+  padding: 22px 18px 24px;
+  text-align: center;
+}
+.about-team-avatar {
+  width: 175px;
+  height: 175px;
+  margin: 0 auto 17px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 4px;
+  background: #000;
+}
+.about-team-card h3 {
+  min-height: clamp(0px, 2.44vw, 44px);
+  display: grid;
+  place-items: center;
+  font-size: 20px;
+  line-height: 1.35;
+}
+.about-team-role {
+  margin: 6px 0;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.about-team-description {
+  max-width: 320px;
+  margin: 0 auto;
+  font-size: 13px;
+}
+.about-quote {
+  margin-top: 30px;
+  padding: 25px 20px;
+  text-align: center;
+}
+.about-quote blockquote {
+  color: #f5f1e8;
+  font-size: 16px;
+  font-style: italic;
+  line-height: 1.6;
+}
+.about-quote p {
+  margin-top: 10px;
+  color: #849099;
+  font-size: 10px;
+  letter-spacing: 2px;
+}

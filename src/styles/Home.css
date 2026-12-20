@@ -1,0 +1,253 @@
+.home-editorial {
+  width: 100%;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 76px 24px 72px;
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+/* Welcome Hero + 3D Globe */
+.welcome-hero {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 28px;
+  min-height: calc(100svh - 76px);
+  padding: 40px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.welcome-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 600px;
+}
+
+.welcome-copy .eyebrow {
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 4px;
+  color: #C4F36A;
+  margin-bottom: 18px;
+}
+
+.welcome-copy h1 {
+  font-size: clamp(40px, 5.2vw, 60px);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: #f5f1e8;
+}
+
+.welcome-lead {
+  margin-top: 20px;
+  font-size: 17px;
+  line-height: 1.65;
+  color: #aebcc2;
+  max-width: 440px;
+}
+
+.welcome-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.welcome-actions .btn-primary {
+  border-radius: 0;
+  padding: 16px 28px;
+  font-size: 15px;
+  font-weight: 700;
+  background: #C4F36A;
+  color: #101820;
+}
+
+.welcome-profile-btn {
+  padding: 8px 6px;
+  border: none;
+  background: transparent;
+  color: #9bb0b8;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  cursor: pointer;
+}
+
+.welcome-profile-btn:hover {
+  color: #C4F36A;
+}
+
+.welcome-globe {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 500px;
+  min-height: 360px;
+  overflow: visible;
+}
+
+.globe-fallback {
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(196, 243, 106, 0.08), transparent 70%);
+}
+
+/* Compact Personal Overview */
+.overview-strip {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  align-items: center;
+  gap: 32px;
+  padding: 20px 24px;
+  border-radius: 10px;
+  background: #141f29;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.overview-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+}
+
+.overview-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.overview-item:not(:first-child) {
+  padding-left: 16px;
+  border-left: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.overview-item dt {
+  font-size: 12px;
+  color: #92a5ad;
+}
+
+.overview-item dd {
+  font-size: 22px;
+  font-weight: 700;
+  color: #f5f1e8;
+  line-height: 1.15;
+}
+
+.overview-total {
+  font-size: 14px;
+  font-weight: 500;
+  color: #82969f;
+}
+
+.overview-progress {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.overview-progress-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #aebcc2;
+}
+
+.overview-progress-meta strong {
+  color: #C4F36A;
+}
+
+.overview-track {
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.09);
+  overflow: hidden;
+}
+
+.overview-fill {
+  height: 100%;
+  background: #C4F36A;
+  border-radius: 999px;
+  transition: width 300ms ease;
+}
+
+@media (max-width: 960px) {
+  .welcome-hero {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    min-height: auto;
+  }
+
+  .welcome-globe {
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    min-height: 260px;
+    margin: 0 auto;
+    overflow: hidden;
+  }
+
+  .overview-strip {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 640px) {
+  .home-editorial {
+    padding: 76px 16px 48px;
+    gap: 44px;
+    overflow-x: clip;
+  }
+
+  .welcome-hero {
+    padding: 28px 0 36px;
+    gap: 20px;
+  }
+
+  .welcome-copy {
+    max-width: 100%;
+  }
+
+  .welcome-copy h1 {
+    font-size: clamp(32px, 9.5vw, 44px);
+    line-height: 1.1;
+  }
+
+  .welcome-lead {
+    font-size: 15px;
+    max-width: 100%;
+  }
+
+  .welcome-actions .btn-primary {
+    padding: 14px 22px;
+    font-size: 14px;
+  }
+
+  .welcome-globe {
+    min-height: 240px;
+  }
+
+  .globe-fallback {
+    width: 240px;
+    height: 240px;
+  }
+
+  .overview-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 12px;
+  }
+
+  .overview-item:nth-child(3) {
+    padding-left: 0;
+    border-left: none;
+  }
+}

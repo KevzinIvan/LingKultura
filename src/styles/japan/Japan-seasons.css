@@ -1,0 +1,138 @@
+.japan-seasons {
+  padding: 72px 0 24px;
+  color: #101820;
+}
+
+.japan-seasons-heading {
+  max-width: 720px;
+  margin: 0 auto 36px;
+  text-align: center;
+}
+
+.japan-seasons-heading > .angka {
+  color: #ba2636;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.japan-seasons-heading h2 {
+  margin: 14px 0;
+  font-size: clamp(32px, 4vw, 52px);
+  line-height: 1.1;
+  letter-spacing: -1px;
+}
+
+.japan-seasons-heading > p:last-child {
+  color: #737c82;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.japan-season-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.japan-season-card {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  padding: 24px 20px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 12px;
+  isolation: isolate;
+  color: #f5f1e8;
+}
+
+.japan-season-card::before,
+.japan-season-card::after {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  content: "";
+}
+
+.japan-season-card::before {
+  background: var(--season-background) center / cover no-repeat;
+  filter: blur(4px);
+  transform: scale(1.06);
+}
+
+.japan-season-card::after {
+  background: linear-gradient(
+    135deg,
+    rgba(17, 24, 32, 0.52),
+    rgba(24, 18, 24, 0.42)
+  );
+}
+
+.japan-season-icon {
+  width: 26px;
+  height: 26px;
+  color: #f5f1e8;
+}
+
+.japan-season-period {
+  margin: 22px 0 8px;
+  color: #e8a0ad;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.japan-season-card h3 {
+  margin: 0 0 12px;
+  font-size: 24px;
+  color: #f5f1e8;
+}
+
+.japan-season-description {
+  margin: 0;
+  color: #e1e3e4;
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+@media (max-width: 900px) {
+  .japan-season-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .japan-seasons {
+    padding-top: 56px;
+  }
+
+  .japan-seasons-heading {
+    margin-bottom: 24px;
+  }
+
+  .japan-seasons-heading > p:last-child {
+    font-size: 16px;
+  }
+
+  .japan-season-grid {
+    gap: 12px;
+  }
+
+  .japan-season-card {
+    padding: 18px 14px;
+  }
+
+  .japan-season-period {
+    margin-top: 16px;
+    font-size: 12px;
+  }
+
+  .japan-season-card h3 {
+    font-size: 20px;
+  }
+
+  .japan-season-description {
+    font-size: 16px;
+  }
+}
