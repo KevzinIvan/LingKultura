@@ -1,3 +1,4 @@
+
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { NavLink } from 'react-router-dom'
@@ -35,7 +36,13 @@ function Navbar() {
           aria-label="LingKultura"
           onClick={closeMenu}
         >
-          <img className="logo-mark" src="/favicon.svg" alt="" aria-hidden="true" />
+          <img
+            className="logo-mark"
+            src={`${import.meta.env.BASE_URL}favicon.svg`}
+            alt=""
+            aria-hidden="true"
+          />
+
           <span className="logo-wordmark">
             Ling<span>Kultura</span>
           </span>
@@ -49,18 +56,22 @@ function Navbar() {
             <FiHome aria-hidden="true" />
             <span>{t('explorer.nav.home')}</span>
           </NavLink>
+
           <NavLink to="/explore" onClick={closeMenu}>
             <FiGlobe aria-hidden="true" />
             <span>{t('explorer.nav.explore')}</span>
           </NavLink>
+
           <NavLink to="/missions" onClick={closeMenu}>
             <FiTarget aria-hidden="true" />
             <span>{t('explorer.nav.missions')}</span>
           </NavLink>
+
           <NavLink to="/passport" onClick={closeMenu}>
             <BsPassport aria-hidden="true" />
             <span>{t('explorer.nav.passport')}</span>
           </NavLink>
+
           <NavLink to="/about" onClick={closeMenu}>
             <FiInfo aria-hidden="true" />
             <span>{t('explorer.nav.about')}</span>
@@ -74,6 +85,7 @@ function Navbar() {
             aria-label={t('explorer.nav.switchLang')}
           >
             <MdOutlineTranslate aria-hidden="true" />
+
             <button
               type="button"
               className={currentLang === 'id' ? 'is-active' : ''}
@@ -82,6 +94,7 @@ function Navbar() {
             >
               ID
             </button>
+
             <button
               type="button"
               className={currentLang === 'en' ? 'is-active' : ''}

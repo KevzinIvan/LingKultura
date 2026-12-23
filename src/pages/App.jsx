@@ -1,3 +1,4 @@
+
 import { lazy, Suspense } from 'react'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import { ExplorerProvider } from '../context/ExplorerContext'
@@ -28,7 +29,7 @@ const AmericaDialects = lazy(() => import('./america/AmericaDialects'))
 function App() {
   return (
     <ExplorerProvider>
-      <BrowserRouter>
+      <BrowserRouter basename="/LingKultura">
         <ProfileModal />
         <Suspense fallback={<div className="route-loading">Loading LingKultura…</div>}>
           <Routes>
@@ -38,23 +39,29 @@ function App() {
             <Route path="/passport" element={<Passport />} />
             <Route path="/explore" element={<Explore />} />
             <Route path="/about" element={<About />} />
+
             <Route path="/country/japan" element={<Japan />} />
+
             <Route path="/country/indonesia" element={<IndonesiaLayout />}>
               <Route index element={<Indonesia />} />
               <Route path="dialects" element={<IndonesiaDialects />} />
             </Route>
+
             <Route path="/country/america" element={<AmericaLayout />}>
               <Route index element={<America />} />
               <Route path="dialects" element={<AmericaDialects />} />
             </Route>
+
             <Route path="/country/china" element={<ChinaLayout />}>
               <Route index element={<China />} />
               <Route path="dialects" element={<ChinaDialects />} />
             </Route>
+
             <Route path="/country/korea" element={<KoreaLayout />}>
               <Route index element={<Korea />} />
               <Route path="dialects" element={<KoreaDialects />} />
             </Route>
+
             <Route path="/dialects" element={<JapanDialects />} />
           </Routes>
         </Suspense>
