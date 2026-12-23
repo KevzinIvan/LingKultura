@@ -1,0 +1,128 @@
+.indonesia-summary {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow: hidden;
+  place-items: center;
+  background:
+    linear-gradient(135deg, rgba(17, 24, 32, 0.76), rgba(24, 18, 24, 0.56)),
+    var(--indonesia-hero-image) center 52% / cover no-repeat;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+.indonesia-summary::after {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  background: linear-gradient(
+    180deg,
+    rgba(13, 19, 25, 0.36),
+    rgba(13, 19, 25, 0.3) 48%,
+    rgba(13, 19, 25, 0.62)
+  );
+  content: "";
+  pointer-events: none;
+}
+
+.indonesia-rain-canvas {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: block;
+  width: 100%;
+  height: 100%;
+  mix-blend-mode: screen;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 180ms ease;
+}
+
+.indonesia-rain-canvas[data-ready="true"] {
+  opacity: 1;
+}
+
+.indonesia-rain-canvas[hidden] {
+  display: none;
+}
+
+.indonesia-summary-inner {
+  position: relative;
+  z-index: 4;
+  width: min(100% - 48px, 1120px);
+  padding: 104px 0 48px;
+  text-align: center;
+}
+
+.indonesia-intro {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 0 0 48px;
+}
+
+.indonesia-kicker {
+  color: var(--indonesia-terracotta);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.indonesia-intro .indonesia-kicker {
+  color: #e5b3a1;
+}
+
+.indonesia-intro h1 {
+  margin: 14px 0 18px;
+  color: #f5f1e8;
+  font-size: clamp(72px, 10vw, 128px);
+  letter-spacing: -5px;
+  line-height: 0.95;
+  text-align: center;
+}
+
+.indonesia-intro h1 span {
+  color: var(--indonesia-gold);
+}
+
+.indonesia-lead {
+  max-width: 700px;
+  margin: 0 auto;
+  color: #c8cdd1;
+  font-size: clamp(18px, 2.5vw, 24px);
+  line-height: 1.55;
+  text-align: center;
+}
+
+.indonesia-facts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+  text-align: left;
+}
+
+.indonesia-facts > div {
+  min-height: 112px;
+  padding: 22px;
+  border-right: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.indonesia-facts > div:last-child {
+  border-right: 0;
+}
+
+.indonesia-facts dt {
+  margin-bottom: 10px;
+  color: #e5b3a1;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.indonesia-facts dd {
+  color: #f5f1e8;
+  font-size: 18px;
+  line-height: 1.5;
+}

@@ -1,0 +1,65 @@
+.indonesia-description {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 240px;
+  align-items: center;
+  gap: 56px;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 56px;
+  overflow: hidden;
+  border: 1px solid #eee7df;
+  border-radius: 24px;
+  background: linear-gradient(115deg, #f8f5ef, #fff 72%);
+  color: var(--indonesia-muted);
+  font-size: 20px;
+  line-height: 1.7;
+}
+
+.indonesia-description-copy {
+  min-width: 0;
+}
+
+.indonesia-description-heading {
+  margin-bottom: 20px;
+}
+
+.indonesia-description-heading h2 {
+  margin: 14px 0 0;
+  color: var(--indonesia-ink);
+  font-size: clamp(34px, 4vw, 48px);
+  letter-spacing: -1px;
+  line-height: 1.1;
+}
+
+.indonesia-description-copy > p {
+  text-align: justify;
+}
+
+.indonesia-flag-figure {
+  justify-self: center;
+  width: min(100%, 190px);
+  margin: 0;
+  transform: translateX(-8px);
+}
+
+.indonesia-flag {
+  overflow: hidden;
+  aspect-ratio: 3 / 2;
+  border: 2px solid rgba(16, 24, 32, 0.24);
+  border-radius: 3px;
+  box-shadow: 0 8px 18px rgba(16, 24, 32, 0.1);
+}
+
+.indonesia-flag span {
+  display: block;
+  height: 50%;
+}
+
+.indonesia-flag span:first-child {
+  background: var(--indonesia-crimson);
+}
+
+.indonesia-flag span:last-child {
+  background: #fff;
+}

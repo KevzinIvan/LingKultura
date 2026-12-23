@@ -12,8 +12,8 @@ export const dailyPhrases = [
       id: 'Ungkapan hangat untuk mengajak teman baru belajar bersama.',
     },
     usage: {
-      en: 'Great icebreaker when joining a cross-school YEN team chat.',
-      id: 'Cocok sebagai pembuka saat baru bergabung ke grup tim YEN lintas sekolah.',
+      en: 'A friendly icebreaker when joining a cross-school language exchange.',
+      id: 'Ungkapan pembuka yang ramah saat bergabung dalam pertukaran bahasa lintas sekolah.',
     },
     region: 'Indonesia',
     accent: '#ff9d66',

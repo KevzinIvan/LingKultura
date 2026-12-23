@@ -1,0 +1,134 @@
+.america-dialects { color: #101820; }
+.america-dialects-heading { max-width: 760px; margin: 0 auto 44px; text-align: center; }
+.america-dialects-heading > .america-kicker { font-size: 14px; font-weight: 700; letter-spacing: 3px; }
+.america-dialects-heading h2 { margin: 14px 0; font-size: clamp(36px, 5vw, 64px); letter-spacing: -2px; }
+.america-dialects-heading > p:last-child { font-size: 20px; line-height: 1.65; }
+.america-dialects-layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.85fr) minmax(0, 1.15fr);
+  align-items: start;
+  gap: clamp(24px, 4vw, 56px);
+}
+.america-dialect-list,
+.america-dialect-detail {
+  min-width: 0;
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid rgba(16, 24, 32, 0.12);
+  border-radius: 12px;
+}
+.america-dialect-list > h3 { margin: 0 0 24px; font-size: 24px; }
+.america-dialect-group + .america-dialect-group { margin-top: 20px; }
+.america-dialect-group h4 {
+  margin: 0 0 8px;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.america-dialect-option {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 10px;
+  border: 0;
+  border-bottom: 1px solid rgba(16, 24, 32, 0.1);
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+.america-dialect-option > span:first-child { font-size: 17px; font-weight: 600; }
+.america-dialect-option > span:last-child { font-size: 13px; }
+.america-dialect-option[aria-pressed="true"] { border-radius: 6px; background: #f1f4f8; }
+.america-dialect-option:focus-visible,
+.america-dialect-audio:focus-visible { outline: 2px solid var(--america-accent); }
+.america-dialect-option:focus-visible { outline-offset: 2px; }
+.america-dialect-audio:focus-visible { outline-offset: 3px; }
+.america-dialect-area {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 12px;
+  font-size: 15px;
+  font-weight: 600;
+}
+.america-dialect-detail > h3 { margin: 0; font-size: clamp(32px, 4vw, 48px); letter-spacing: -1px; }
+.america-dialect-description { margin: 14px 0 24px; font-size: 18px; line-height: 1.7; }
+.america-dialect-example { padding: 20px; border-radius: 10px; background: #f1f4f8; }
+.america-dialect-example h4 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 18px;
+  font-size: 15px;
+}
+.america-dialect-phrase { margin: 0; font-size: clamp(28px, 3vw, 40px); font-weight: 700; line-height: 1.35; }
+.america-dialect-reading { margin: 6px 0 0; font-size: 15px; font-style: italic; }
+.america-dialect-pronunciation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 6px 0 20px;
+}
+.america-dialect-pronunciation-guide,
+.america-dialect-usage { margin-top: 16px; }
+.america-dialect-pronunciation-guide > span,
+.america-dialect-usage > span { font-size: 13px; font-weight: 700; }
+.america-dialect-pronunciation-guide > p,
+.america-dialect-usage > p {
+  margin: 5px 0 0;
+  font-size: 14px;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+.america-dialect-audio {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid rgba(16, 24, 32, 0.16);
+  border-radius: 50%;
+  background: #e4eaf2;
+  cursor: pointer;
+}
+.america-dialect-audio svg { width: 17px; height: 17px; }
+.america-dialect-audio:disabled { border-color: rgba(16, 24, 32, 0.14); color: #92999d; cursor: not-allowed; }
+.america-dialect-audio:not(:disabled):hover { border-color: var(--america-accent); background: var(--america-accent); color: #fff; }
+.america-dialect-standard { margin-top: 16px; padding-top: 16px; border-top: 1px solid rgba(16, 24, 32, 0.12); }
+.america-dialect-standard > span,
+.america-dialect-meaning,
+.america-dialect-note,
+.america-dialect-description,
+.america-dialect-reading,
+.america-dialect-option > span:last-child,
+.america-dialect-group h4,
+.america-dialect-pronunciation-guide > span,
+.america-dialect-usage > span { color: #737c82; }
+.america-dialect-standard p { margin: 6px 0 0; font-size: 20px; font-weight: 600; }
+.america-dialect-meaning { margin: 14px 0 0; font-size: 14px; line-height: 1.5; }
+.america-dialect-note { margin: 18px 0 0; font-size: 13px; line-height: 1.55; }
+.america-dialects-heading > .america-kicker,
+.america-dialect-option[aria-pressed="true"],
+.america-dialect-area,
+.america-dialect-example h4,
+.america-dialect-audio { color: var(--america-accent); }
+
+@media (max-width: 800px) {
+  .america-dialects-layout { grid-template-columns: 1fr; }
+  .america-dialect-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .america-dialect-list > h3 { grid-column: 1 / -1; margin-bottom: 0; }
+  .america-dialect-group + .america-dialect-group { margin-top: 0; }
+}
+@media (max-width: 700px) {
+  .america-dialects-heading { margin-bottom: 28px; }
+  .america-dialects-heading > p:last-child { font-size: 17px; }
+  .america-dialect-list { grid-template-columns: 1fr; gap: 18px; }
+  .america-dialect-list > h3 { grid-column: auto; }
+  .america-dialect-option { align-items: flex-start; }
+  .america-dialect-option > span:last-child { text-align: right; }
+  .america-dialect-detail { padding: 20px; }
+  .america-dialect-example { padding: 16px; }
+}

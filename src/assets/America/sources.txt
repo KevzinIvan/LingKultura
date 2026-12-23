@@ -1,0 +1,92 @@
+America — image sources
+All photographs are from Unsplash. The image CDN supplied each local asset as WebP.
+
+HERO
+- hero-new-york-winter.webp — New York in winter
+  Photographer: Clay LeConey
+  Photo: https://unsplash.com/photos/cars-on-road-between-high-rise-buildings-during-daytime-Cx3vViO8T0w
+  Profile: https://unsplash.com/@clayleconey
+
+REGIONAL HIGHLIGHTS
+- regions/region-new-york.webp — Times Square, New York
+  Photographer: Luca Bravo
+  Photo: https://unsplash.com/photos/time-square-new-york-during-daytime-TaCk3NspYe0
+  Profile: https://unsplash.com/@lucabravo
+- regions/region-new-orleans.webp — Historic building in the French Quarter
+  Photographer: Rosie Kerr
+  Photo: https://unsplash.com/photos/brown-and-gray-3-story-building-nUkxLPE5Fto
+  Profile: https://unsplash.com/@rosiekerr
+- regions/region-chicago.webp — Chicago skyline and Lake Michigan
+  Photographer: Pedro Lastra
+  Photo: https://unsplash.com/photos/white-and-brown-city-buildings-during-daytime-Nyvq2juw4_o
+  Profile: https://unsplash.com/@peterlaster
+- regions/region-hawaii.webp — Oahu beach with palm trees
+  Photographer: Angela Bailey
+  Photo: https://unsplash.com/photos/seashore-and-green-palm-trees-scenery-5rokU4g5ZAU
+  Profile: https://unsplash.com/@angelabaileyy
+
+LANDMARKS
+- landmarks/statue-of-liberty.webp — Statue of Liberty
+  Photographer: AussieActive
+  Photo: https://unsplash.com/photos/statue-of-liberty-new-york-1brtlzDq-o8
+  Profile: https://unsplash.com/@aussieactive
+- landmarks/grand-canyon.webp — Grand Canyon at golden hour
+  Photographer: Jennifer Rogalla
+  Photo: https://unsplash.com/photos/landscape-of-mountain-HleqO6kuL9c
+  Profile: https://unsplash.com/@vioiola
+- landmarks/golden-gate-bridge.webp — Golden Gate Bridge
+  Photographer: Maarten van den Heuvel
+  Photo: https://unsplash.com/photos/golden-gate-bridge-during-daytime-gZXx8lKAb7Y
+  Profile: https://unsplash.com/@mvdheuvel
+- landmarks/yellowstone.webp — Grand Prismatic Spring, Yellowstone
+  Photographer: James Lee
+  Photo: https://unsplash.com/photos/people-on-beach-shore-during-daytime-_3MkVwpRXcI
+  Profile: https://unsplash.com/@picsbyjameslee
+- landmarks/mount-rushmore.webp — Mount Rushmore
+  Photographer: Dennis Guten
+  Photo: https://unsplash.com/photos/mount-rushmore-during-daytime-KbdwyljPeko
+  Profile: https://unsplash.com/@gushin27
+
+CUISINE
+- cuisine/cheeseburger.webp — Cheeseburger with fries
+  Photographer: Jonathan Borba
+  Photo: https://unsplash.com/photos/burger-with-fries-8l8Yl2ruUsg
+  Profile: https://unsplash.com/@jonathanborba
+- cuisine/apple-pie.webp — Apple pie
+  Photographer: Danil Aksenov
+  Photo: https://unsplash.com/photos/baked-pie-bkXzABDt08Q
+  Profile: https://unsplash.com/@nebe3etogo
+- cuisine/barbecue-ribs.webp — Barbecue ribs on a grill
+  Photographer: Brian Wegman
+  Photo: https://unsplash.com/photos/a-rack-of-ribs-cooking-on-a-grill-QtLYiB6P-KM
+  Profile: https://unsplash.com/@trytoscareme
+- cuisine/philly-cheesesteak.webp — Philly cheesesteak with fries
+  Photographer: Snappr
+  Photo: https://unsplash.com/photos/a-white-plate-topped-with-a-sandwich-and-fries-IKsF2Nfh9NY
+  Profile: https://unsplash.com/@snappr
+- cuisine/fried-chicken.webp — Fried chicken
+  Photographer: Kevin kevin
+  Photo: https://unsplash.com/photos/food-lot-on-a-green-leaf-plate-nwmZhwOSVnM
+  Profile: https://unsplash.com/@0x00kevin
+
+FESTIVALS AND EVENTS
+- festivals/mardi-gras.webp — Mardi Gras parade, New Orleans
+  Photographer: Carol M. Highsmith / Library of Congress
+  Photo: https://unsplash.com/photos/mardi-gras-parade-new-orleans-louisiana-Yhobvl4y-Hk
+  Profile: https://unsplash.com/@libraryofcongress
+- festivals/fourth-of-july.webp — Fireworks
+  Photographer: DESIGNECOLOGIST
+  Photo: https://unsplash.com/photos/yellow-and-red-fireworks-5mj5jLhYWpY
+  Profile: https://unsplash.com/@designecologist
+- festivals/thanksgiving-parade.webp — Macy's Thanksgiving Day Parade
+  Photographer: Rain Wu
+  Photo: https://unsplash.com/photos/an-orange-and-white-balloon-floating-in-the-air-on-a-city-street-c85RKzM1YjU
+  Profile: https://unsplash.com/@rain_w
+- festivals/burning-man.webp — Burning Man, Black Rock City
+  Photographer: Sasha Matveeva
+  Photo: https://unsplash.com/photos/a-group-of-people-walking-down-a-dirt-road-NZ1R61JJboY
+  Profile: https://unsplash.com/@sashamatveeva
+- festivals/coachella.webp — Coachella art installation
+  Photographer: Andrew Ruiz
+  Photo: https://unsplash.com/photos/group-of-person-standing-on-green-grass-field-ab5jn3Ikj8M
+  Profile: https://unsplash.com/@andrewruiz

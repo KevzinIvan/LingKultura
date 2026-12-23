@@ -1,0 +1,187 @@
+.america-story-section {
+  padding: 72px 0 24px;
+}
+
+.america-story-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  max-width: 1200px;
+  margin-inline: auto;
+  align-items: start;
+  gap: clamp(40px, 6vw, 88px);
+}
+
+.america-story-copy {
+  min-width: 0;
+}
+
+.america-story-copy > .america-section-label {
+  font-size: clamp(20px, 2.4vw, 32px);
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.america-story-count {
+  margin: 32px 0 12px;
+  color: var(--america-accent);
+  font-size: 13px;
+  letter-spacing: 3px;
+}
+
+.america-story-copy h2 {
+  margin: 0 0 10px;
+  color: #000;
+  font-size: clamp(38px, 5vw, 72px);
+  line-height: 1;
+  letter-spacing: -2px;
+}
+
+.america-story-type {
+  color: var(--america-accent);
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.america-story-description {
+  max-width: 560px;
+  margin-top: 22px;
+  color: var(--america-muted);
+  text-align: justify;
+  font-size: 22px;
+  line-height: 1.75;
+}
+
+.america-story-place {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  color: var(--america-accent);
+  font-size: 17px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.america-story-place svg {
+  flex: 0 0 auto;
+  font-size: 20px;
+}
+
+.america-story-gallery {
+  position: relative;
+  justify-self: start;
+  width: 100%;
+  height: clamp(520px, 44vw, 680px);
+  overflow: hidden;
+  background: #e7edf1;
+}
+
+.america-story-gallery-first .america-story-gallery {
+  order: -1;
+}
+
+.america-gallery-track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.america-gallery-track::-webkit-scrollbar {
+  display: none;
+}
+
+.america-gallery-slide {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+}
+
+.america-gallery-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.america-story-controls {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.america-gallery-button {
+  position: absolute;
+  bottom: 18px;
+  z-index: 3;
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--america-ink);
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.america-gallery-button:first-child {
+  left: 18px;
+}
+
+.america-gallery-button:last-child {
+  left: 70px;
+}
+
+.america-gallery-button:hover,
+.america-gallery-button:focus-visible {
+  background: var(--america-accent);
+  color: #fff;
+  outline: none;
+}
+
+.america-story-recipe {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 24px;
+  padding: 16px;
+  border-radius: 8px;
+  background: #f1f4f8;
+  color: #737c82;
+}
+
+.america-story-recipe > svg {
+  flex: 0 0 auto;
+  margin-top: 3px;
+  color: var(--america-accent);
+  font-size: 20px;
+}
+
+.america-story-recipe-label {
+  margin: 0 0 6px;
+  color: var(--america-accent);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.america-story-recipe-text {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  .america-gallery-track {
+    scroll-behavior: auto;
+  }
+}

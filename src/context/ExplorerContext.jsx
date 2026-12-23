@@ -9,7 +9,6 @@ const DEFAULT_STATE = {
     name: 'Explorer',
     school: '',
     location: 'Indonesia',
-    avatar: '🧭',
     interest: 'culture',
     isCustom: false,
   },
@@ -24,13 +23,19 @@ function loadState() {
     const raw = window.localStorage.getItem(STORAGE_KEY)
     if (!raw) return DEFAULT_STATE
     const parsed = JSON.parse(raw)
+    const profile = {
+      ...DEFAULT_STATE.profile,
+      ...(parsed.profile || {}),
+    }
+    if (profile.school === 'Young Explorers Network') {
+      profile.school = ''
+    }
+    delete profile.avatar
+
     return {
       ...DEFAULT_STATE,
       ...parsed,
-      profile: {
-        ...DEFAULT_STATE.profile,
-        ...(parsed.profile || {}),
-      },
+      profile,
     }
   } catch {
     return DEFAULT_STATE

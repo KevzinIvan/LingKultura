@@ -1,0 +1,137 @@
+# Sumber Gambar - Halaman Indonesia (LingKultura)
+# Semua foto berasal dari Unsplash dan disimpan sebagai WebP.
+
+================================================================================
+1. HERO / UMUM
+================================================================================
+- hero-mount-bromo.webp
+  Penggunaan          : Hero section — lanskap Gunung Bromo
+  Fotografer          : Alessio Roversi
+  Halaman foto        : https://unsplash.com/photos/brown-and-black-mountain-under-blue-sky-during-daytime-EYHMtABHYf8
+  Profil fotografer   : https://unsplash.com/@alessionord
+
+================================================================================
+2. REGIONS (src/assets/Indonesia/Regions/)
+================================================================================
+- region-raja-ampat.webp
+  Penggunaan          : Kartu wilayah Raja Ampat
+  Fotografer          : Simon Spring
+  Halaman foto        : https://unsplash.com/photos/an-aerial-view-of-a-body-of-water-surrounded-by-rocks-FchaBnBLDk4
+  Profil fotografer   : https://unsplash.com/@springsimon
+
+- region-toraja.webp
+  Penggunaan          : Kartu wilayah Tana Toraja
+  Fotografer          : Heru Haryanto
+  Halaman foto        : https://unsplash.com/photos/brown-wooden-house-surrounded-by-green-trees-under-blue-sky-during-daytime-9uJbHTrhe8U
+  Profil fotografer   : https://unsplash.com/@heruhar008
+
+- region-bromo.webp
+  Penggunaan          : Kartu wilayah Gunung Bromo
+  Fotografer          : Snowscat
+  Halaman foto        : https://unsplash.com/photos/brown-mountain-under-blue-sky-z5gpw7UqCvk
+  Profil fotografer   : https://unsplash.com/@snowscat
+
+- region-toba.webp
+  Penggunaan          : Kartu wilayah Danau Toba
+  Fotografer          : Marc St
+  Halaman foto        : https://unsplash.com/photos/aerial-photo-of-mountains-LU1dhnTY8ZU
+  Profil fotografer   : https://unsplash.com/@marcst84
+
+================================================================================
+3. LANDMARKS (src/assets/Indonesia/Landmarks/)
+================================================================================
+- landmark-borobudur.webp
+  Penggunaan          : Candi Borobudur
+  Fotografer          : Mario La Pergola
+  Halaman foto        : https://unsplash.com/photos/buddha-statue-at-borobudur-temple-KTHA8H_qpOw
+  Profil fotografer   : https://unsplash.com/@mlapergolaphoto
+
+- landmark-prambanan.webp
+  Penggunaan          : Candi Prambanan
+  Fotografer          : Eugenia Clara
+  Halaman foto        : https://unsplash.com/photos/prambanan-temple-complex-stone-spires-_QTeGT478_8
+  Profil fotografer   : https://unsplash.com/@eugeniaclara
+
+- landmark-ulun-danu.webp
+  Penggunaan          : Pura Ulun Danu Beratan
+  Fotografer          : Norbert Braun
+  Halaman foto        : https://unsplash.com/photos/a-group-of-buildings-sitting-on-top-of-a-body-of-water-nKxzrl6mfYU
+  Profil fotografer   : https://unsplash.com/@medion4you
+
+- tanah-lot.webp
+  Penggunaan          : Pura Tanah Lot
+  Fotografer          : Nick Fewings
+  Halaman foto        : https://unsplash.com/photos/house-on-rock-formation-vVkayXvZnwQ
+  Profil fotografer   : https://unsplash.com/@jannerboy62
+
+- tangkuban-perahu.webp
+  Penggunaan          : Gunung Tangkuban Perahu
+  Fotografer          : sxpistols sxpstls
+  Halaman foto        : https://unsplash.com/photos/green-and-black-mountain-under-white-clouds-and-blue-sky-during-daytime-o9C_1ycJ6ZY
+  Profil fotografer   : https://unsplash.com/@sxpistols
+
+================================================================================
+4. CUISINE (src/assets/Indonesia/Cuisine/)
+================================================================================
+- food-nasi-goreng.webp
+  Penggunaan          : Nasi goreng
+  Fotografer          : visualsofdana
+  Halaman foto        : https://unsplash.com/photos/sunny-side-up-egg-on-brown-wooden-round-plate-ZwTxyXtCn1Q
+  Profil fotografer   : https://unsplash.com/@visualsofdana
+
+- food-sate.webp
+  Penggunaan          : Sate
+  Fotografer          : R Eris
+  Halaman foto        : https://unsplash.com/photos/a-white-plate-topped-with-meat-and-veggies-LuBREV-wIik
+  Profil fotografer   : https://unsplash.com/@eprayatama
+
+- food-soto.webp
+  Penggunaan          : Soto ayam
+  Fotografer          : ikhsan baihaqi
+  Halaman foto        : https://unsplash.com/photos/a-wooden-cutting-board-topped-with-a-bowl-of-food-F9eHJv8IQUs
+  Profil fotografer   : https://unsplash.com/@his_and
+
+- bakso.webp
+  Penggunaan          : Bakso
+  Fotografer          : Muhammad Arifin Nursalim
+  Halaman foto        : https://unsplash.com/photos/a-bowl-of-food-on-a-cutting-board-next-to-a-bowl-of-sauce-oL-7AiO-Tyw
+  Profil fotografer   : https://unsplash.com/@mans130192
+
+- food-rendang.webp
+  Penggunaan          : Rendang
+  Fotografer          : qaz farid
+  Halaman foto        : https://unsplash.com/photos/a-close-up-of-a-bowl-of-food-on-a-table-bX7UPKH1vxs
+  Profil fotografer   : https://unsplash.com/@qazvii
+
+================================================================================
+5. FESTIVALS / TRADITIONS (src/assets/Indonesia/Festival/)
+================================================================================
+- tradition-bali-procession.webp
+  Penggunaan          : Prosesi pura di Bali
+  Fotografer          : Ruben Hutabarat
+  Halaman foto        : https://unsplash.com/photos/women-in-traditional-dress-with-flower-pots-on-head-during-daytime-VvJ0DL_PLR8
+  Profil fotografer   : https://unsplash.com/@rubenhutabarat
+
+- tradition-hudoq.webp
+  Penggunaan          : Tari Hudoq
+  Fotografer          : Fadhil Abhimantra
+  Halaman foto        : https://unsplash.com/photos/a-group-of-people-standing-next-to-each-other-COJlTpv3olQ
+  Profil fotografer   : https://unsplash.com/@fabhimantra
+
+- tradition-barong.webp
+  Penggunaan          : Tari Barong
+  Fotografer          : Rozan Naufal
+  Halaman foto        : https://unsplash.com/photos/woman-in-white-and-red-skirt-with-gold-mask-0c9aTOCTDTw
+  Profil fotografer   : https://unsplash.com/@sambelgoreng39
+
+- kecak.webp
+  Penggunaan          : Tari Kecak
+  Fotografer          : Gabriel Federa
+  Halaman foto        : https://unsplash.com/photos/dancer-in-elaborate-mask-carried-by-performers-at-night-kPHkkssRnLE
+  Profil fotografer   : https://unsplash.com/@jesse_federa
+
+- balinese-dance.webp
+  Penggunaan          : Pertunjukan tari Bali
+  Fotografer          : Didi Paul
+  Halaman foto        : https://unsplash.com/photos/a-balinese-dancer-performs-with-an-ensemble-fWvv8L9Ann0
+  Profil fotografer   : https://unsplash.com/@didipaul

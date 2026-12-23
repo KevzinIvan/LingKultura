@@ -6,7 +6,7 @@ export const CATEGORY_META = {
 }
 
 export const missions = [
-  // ================= LANGUAGE (3) =================
+  // ================= LANGUAGE (5) =================
   {
     id: 'lang-japan-dialects',
     category: 'language',
@@ -30,8 +30,8 @@ export const missions = [
       id: 'Bandingkan Dialek Regional Jepang',
     },
     summary: {
-      en: 'Explore CultureMap’s Japanese Dialects page to discover how everyday expressions change from Hokkaido to Okinawa.',
-      id: 'Jelajahi halaman Dialek Jepang di CultureMap untuk melihat perbedaan ungkapan sehari-hari dari Hokkaido hingga Okinawa.',
+      en: 'Explore LingKultura’s Japanese Dialects page to discover how everyday expressions change from Hokkaido to Okinawa.',
+      id: 'Jelajahi halaman Dialek Jepang di LingKultura untuk melihat perbedaan ungkapan sehari-hari dari Hokkaido hingga Okinawa.',
     },
     objectives: {
       en: [
@@ -83,8 +83,8 @@ export const missions = [
       id: 'Kenali Ragam Dialek Tiongkok',
     },
     summary: {
-      en: 'Visit China’s dialect section on CultureMap to see how shared writing connects speakers of diverse regional varieties.',
-      id: 'Kunjungi bagian dialek Tiongkok di CultureMap untuk memahami bagaimana aksara bersama menghubungkan berbagai penutur daerah.',
+      en: 'Visit China’s dialect section on LingKultura to see how shared writing connects speakers of diverse regional varieties.',
+      id: 'Kunjungi bagian dialek Tiongkok di LingKultura untuk memahami bagaimana aksara bersama menghubungkan berbagai penutur daerah.',
     },
     objectives: {
       en: [
@@ -142,12 +142,12 @@ export const missions = [
     objectives: {
       en: [
         'Understand the difference between formal and regional expressions.',
-        'Explore at least two Korean regions on CultureMap.',
+        'Explore at least two Korean regions on LingKultura.',
         'Recognize Hangul and basic everyday Korean phrases.',
       ],
       id: [
         'Memahami perbedaan ungkapan formal dan ungkapan daerah.',
-        'Menjelajahi minimal dua wilayah Korea di CultureMap.',
+        'Menjelajahi minimal dua wilayah Korea di LingKultura.',
         'Mengenali Hangul dan ungkapan dasar bahasa Korea.',
       ],
     },
@@ -166,8 +166,120 @@ export const missions = [
       ],
     },
   },
+  {
+    id: 'lang-america-dialects',
+    category: 'language',
+    difficulty: 'easy',
+    minutes: 15,
+    points: 120,
+    featured: false,
+    stamp: {
+      code: 'LANG-US',
+      region: 'AMERICA',
+      color: '#c4f36a',
+      icon: 'message',
+      name: { en: 'American English', id: 'Bahasa Inggris Amerika' },
+    },
+    resource: {
+      path: '/country/america/dialects',
+      label: {
+        en: 'American English Regional Voices',
+        id: 'Panduan Ragam Bahasa Inggris Amerika',
+      },
+    },
+    title: {
+      en: 'Explore Regional American English',
+      id: 'Jelajahi Ragam Bahasa Inggris Amerika',
+    },
+    summary: {
+      en: 'Listen to expressions from several parts of the United States and notice how regional speech varies across communities.',
+      id: 'Dengarkan ungkapan dari berbagai wilayah Amerika Serikat dan amati keragaman tutur di setiap komunitas.',
+    },
+    objectives: {
+      en: [
+        'Compare expressions from at least two regional varieties of American English.',
+        'Explain the meaning of a local expression in its example.',
+        'Recognize that regional speech varies within communities and is not a rule for everyone.',
+      ],
+      id: [
+        'Membandingkan ungkapan dari minimal dua ragam bahasa Inggris daerah di Amerika Serikat.',
+        'Menjelaskan arti ungkapan lokal dari contohnya.',
+        'Memahami bahwa ragam tutur berbeda di setiap komunitas dan tidak berlaku untuk semua orang.',
+      ],
+    },
+    steps: {
+      en: [
+        'Open the American English Regional Voices guide below.',
+        'Listen to examples from at least two regions.',
+        'Compare a regional expression with its standard-English equivalent.',
+        'Complete the quiz below to earn this badge.',
+      ],
+      id: [
+        'Buka Panduan Ragam Bahasa Inggris Amerika melalui tautan di bawah.',
+        'Dengarkan contoh dari minimal dua wilayah.',
+        'Bandingkan ungkapan daerah dengan padanannya dalam bahasa Inggris standar.',
+        'Kerjakan kuis di bawah untuk mendapatkan lencana ini.',
+      ],
+    },
+  },
+  {
+    id: 'lang-indonesia-regional-languages',
+    category: 'language',
+    difficulty: 'easy',
+    minutes: 15,
+    points: 120,
+    featured: false,
+    stamp: {
+      code: 'LANG-ID',
+      region: 'INDONESIA',
+      color: '#c4f36a',
+      icon: 'message',
+      name: { en: 'Regional Languages', id: 'Bahasa Daerah' },
+    },
+    resource: {
+      path: '/country/indonesia/dialects',
+      label: {
+        en: 'Indonesia Regional Languages Guide',
+        id: 'Panduan Bahasa Daerah Indonesia',
+      },
+    },
+    title: {
+      en: 'Explore Regional Languages Across Indonesia',
+      id: 'Jelajahi Bahasa Daerah di Indonesia',
+    },
+    summary: {
+      en: 'Explore examples from Indonesia’s regional languages and local Malay varieties, which are distinct from standard Indonesian.',
+      id: 'Jelajahi contoh bahasa daerah dan ragam Melayu setempat di Indonesia yang berbeda dari bahasa Indonesia baku.',
+    },
+    objectives: {
+      en: [
+        'Recognize examples of distinct regional languages and local Malay varieties.',
+        'Compare a regional phrase with its Indonesian equivalent.',
+        'Understand how multilingual communities use regional languages alongside Indonesian.',
+      ],
+      id: [
+        'Mengenali contoh bahasa daerah dan ragam Melayu setempat.',
+        'Membandingkan ungkapan daerah dengan padanannya dalam bahasa Indonesia.',
+        'Memahami penggunaan bahasa daerah berdampingan dengan bahasa Indonesia dalam masyarakat multilingual.',
+      ],
+    },
+    steps: {
+      en: [
+        'Open the Indonesia Regional Languages guide below.',
+        'Choose and listen to at least two regional examples.',
+        'Read their meanings and Indonesian equivalents.',
+        'Complete the quiz below to earn this badge.',
+      ],
+      id: [
+        'Buka Panduan Bahasa Daerah Indonesia melalui tautan di bawah.',
+        'Pilih dan dengarkan minimal dua contoh bahasa daerah.',
+        'Baca arti dan padanannya dalam bahasa Indonesia.',
+        'Kerjakan kuis di bawah untuk mendapatkan lencana ini.',
+      ],
+    },
+  },
 
-  // ================= CULTURE (3) =================
+  // ================= CULTURE (5) =================
   {
     id: 'cult-japan-seasons',
     category: 'culture',
@@ -191,8 +303,8 @@ export const missions = [
       id: 'Jelajahi Festival & Kuliner Jepang',
     },
     summary: {
-      en: 'Travel through CultureMap’s Japan guide to discover seasonal traditions, historic landmarks, and dishes passed down through generations.',
-      id: 'Telusuri halaman Jepang di CultureMap untuk mengenal tradisi musiman, landmark bersejarah, dan kuliner lintas generasi.',
+      en: 'Travel through LingKultura’s Japan guide to discover seasonal traditions, historic landmarks, and dishes passed down through generations.',
+      id: 'Telusuri halaman Jepang di LingKultura untuk mengenal tradisi musiman, landmark bersejarah, dan kuliner lintas generasi.',
     },
     objectives: {
       en: [
@@ -323,6 +435,118 @@ export const missions = [
         'Buka Panduan Budaya Korea melalui tautan di bawah.',
         'Bandingkan satu landmark bersejarah dengan satu budaya modern.',
         'Pilih satu hidangan tradisional dan catat makna kebersamaannya.',
+        'Kerjakan kuis di bawah untuk mendapatkan lencana ini.',
+      ],
+    },
+  },
+  {
+    id: 'cult-america-festivals',
+    category: 'culture',
+    difficulty: 'easy',
+    minutes: 18,
+    points: 130,
+    featured: false,
+    stamp: {
+      code: 'CULT-US',
+      region: 'AMERICA',
+      color: '#ff9d66',
+      icon: 'sun',
+      name: { en: 'American Festivals', id: 'Festival Amerika' },
+    },
+    resource: {
+      path: '/country/america',
+      label: {
+        en: 'United States Culture Guide',
+        id: 'Panduan Budaya Amerika Serikat',
+      },
+    },
+    title: {
+      en: 'Discover Festivals Across the United States',
+      id: 'Kenali Festival di Amerika Serikat',
+    },
+    summary: {
+      en: 'Explore community celebrations, from New Orleans Mardi Gras to Independence Day events across the country.',
+      id: 'Jelajahi perayaan komunitas, dari Mardi Gras di New Orleans hingga acara Hari Kemerdekaan di berbagai wilayah.',
+    },
+    objectives: {
+      en: [
+        'Connect selected festivals with the communities and places where they are celebrated.',
+        'Identify how music, parades, and gatherings shape festival experiences.',
+        'Recognize the variety of local traditions across the United States.',
+      ],
+      id: [
+        'Menghubungkan festival dengan komunitas dan tempat perayaannya.',
+        'Mengenali peran musik, parade, dan pertemuan dalam perayaan.',
+        'Memahami keragaman tradisi lokal di Amerika Serikat.',
+      ],
+    },
+    steps: {
+      en: [
+        'Open the United States Culture Guide below.',
+        'Explore at least two festivals and note where they take place.',
+        'Read how each celebration brings people together in its own way.',
+        'Complete the quiz below to earn this badge.',
+      ],
+      id: [
+        'Buka Panduan Budaya Amerika Serikat melalui tautan di bawah.',
+        'Jelajahi minimal dua festival dan catat tempat perayaannya.',
+        'Baca bagaimana tiap perayaan mempertemukan masyarakat dengan caranya sendiri.',
+        'Kerjakan kuis di bawah untuk mendapatkan lencana ini.',
+      ],
+    },
+  },
+  {
+    id: 'cult-indonesia-heritage',
+    category: 'culture',
+    difficulty: 'medium',
+    minutes: 18,
+    points: 140,
+    featured: false,
+    stamp: {
+      code: 'CULT-ID',
+      region: 'INDONESIA',
+      color: '#ff9d66',
+      icon: 'compass',
+      name: { en: 'Indonesian Heritage', id: 'Warisan Budaya Indonesia' },
+    },
+    resource: {
+      path: '/country/indonesia',
+      label: {
+        en: 'Indonesia Culture Guide',
+        id: 'Panduan Budaya Indonesia',
+      },
+    },
+    title: {
+      en: 'Explore Indonesia’s Cultural Heritage',
+      id: 'Jelajahi Warisan Budaya Indonesia',
+    },
+    summary: {
+      en: 'Discover how landmarks, regional cuisine, and performances reflect the many cultures of the Indonesian archipelago.',
+      id: 'Kenali bagaimana landmark, kuliner daerah, dan pertunjukan mencerminkan keragaman budaya Nusantara.',
+    },
+    objectives: {
+      en: [
+        'Distinguish the Buddhist heritage of Borobudur from the Hindu temples of Prambanan.',
+        'Connect a regional dish with the community where it originated.',
+        'Recognize how performances and ceremonies express local cultural traditions.',
+      ],
+      id: [
+        'Membedakan warisan Buddha di Borobudur dari kompleks candi Hindu Prambanan.',
+        'Menghubungkan hidangan daerah dengan komunitas asalnya.',
+        'Mengenali cara pertunjukan dan upacara mengekspresikan tradisi budaya setempat.',
+      ],
+    },
+    steps: {
+      en: [
+        'Open the Indonesia Culture Guide below.',
+        'Explore at least one landmark, one dish, and one cultural performance.',
+        'Note the place and cultural context of each example.',
+        'Complete the quiz below to earn this badge.',
+      ],
+      id: [
+        'Buka Panduan Budaya Indonesia melalui tautan di bawah.',
+        'Jelajahi minimal satu landmark, satu hidangan, dan satu pertunjukan budaya.',
+        'Catat tempat dan konteks budaya dari tiap contoh.',
         'Kerjakan kuis di bawah untuk mendapatkan lencana ini.',
       ],
     },

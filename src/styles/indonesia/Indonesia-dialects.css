@@ -1,0 +1,299 @@
+.indonesia-dialects {
+  color: var(--indonesia-ink);
+}
+
+.indonesia-dialects-heading {
+  max-width: 760px;
+  margin: 0 auto 44px;
+  text-align: center;
+}
+
+.indonesia-dialects-heading > .indonesia-kicker {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.indonesia-dialects-heading h2 {
+  margin: 14px 0;
+  font-size: clamp(36px, 5vw, 64px);
+  letter-spacing: -2px;
+}
+
+.indonesia-dialects-heading > p:last-child {
+  font-size: 20px;
+  line-height: 1.65;
+}
+
+.indonesia-dialects-layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.85fr) minmax(0, 1.15fr);
+  align-items: start;
+  gap: clamp(24px, 4vw, 56px);
+}
+
+.indonesia-dialect-list,
+.indonesia-dialect-detail {
+  min-width: 0;
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid rgba(16, 24, 32, 0.12);
+  border-radius: 12px;
+}
+
+.indonesia-dialect-list > h3 {
+  margin: 0 0 24px;
+  font-size: 24px;
+}
+
+.indonesia-dialect-group + .indonesia-dialect-group {
+  margin-top: 20px;
+}
+
+.indonesia-dialect-group h4 {
+  margin: 0 0 8px;
+  color: var(--indonesia-muted);
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.indonesia-dialect-option {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 10px;
+  border: 0;
+  border-bottom: 1px solid rgba(16, 24, 32, 0.1);
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+
+.indonesia-dialect-option > span:first-child {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.indonesia-dialect-option > span:last-child {
+  color: var(--indonesia-muted);
+  font-size: 13px;
+}
+
+.indonesia-dialect-option[aria-pressed="true"] {
+  border-radius: 6px;
+  background: #f1f4f8;
+  color: var(--indonesia-crimson);
+}
+
+.indonesia-dialect-option:focus-visible {
+  outline: 2px solid var(--indonesia-crimson);
+  outline-offset: 2px;
+}
+
+.indonesia-dialect-area {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 12px;
+  color: var(--indonesia-terracotta);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.indonesia-dialect-detail > h3 {
+  margin: 0;
+  font-size: clamp(32px, 4vw, 48px);
+  letter-spacing: -1px;
+}
+
+.indonesia-dialect-description {
+  margin: 14px 0 24px;
+  color: var(--indonesia-muted);
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.indonesia-dialect-example {
+  padding: 20px;
+  border-radius: 10px;
+  background: #f1f4f8;
+}
+
+.indonesia-dialect-example h4 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 18px;
+  color: var(--indonesia-crimson);
+  font-size: 15px;
+}
+
+.indonesia-dialect-phrase {
+  margin: 0;
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.indonesia-dialect-reading {
+  margin: 6px 0 0;
+  color: var(--indonesia-muted);
+  font-size: 15px;
+  font-style: italic;
+}
+
+.indonesia-dialect-pronunciation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 6px 0 20px;
+}
+
+.indonesia-dialect-audio {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid rgba(16, 24, 32, 0.16);
+  border-radius: 50%;
+  background: #e4eaf2;
+  color: var(--indonesia-crimson);
+  cursor: pointer;
+}
+
+.indonesia-dialect-audio svg {
+  width: 17px;
+  height: 17px;
+}
+
+.indonesia-dialect-audio[aria-disabled="true"] {
+  border-color: rgba(16, 24, 32, 0.14);
+  color: #92999d;
+  cursor: not-allowed;
+}
+
+.indonesia-dialect-audio:not([aria-disabled="true"]):hover {
+  border-color: var(--indonesia-crimson);
+  background: var(--indonesia-crimson);
+  color: white;
+}
+
+.indonesia-dialect-audio:focus-visible {
+  outline: 2px solid var(--indonesia-crimson);
+  outline-offset: 3px;
+}
+
+.indonesia-dialect-pronunciation-guide,
+.indonesia-dialect-usage {
+  margin-top: 16px;
+}
+
+.indonesia-dialect-pronunciation-guide > span,
+.indonesia-dialect-usage > span {
+  color: var(--indonesia-muted);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.indonesia-dialect-pronunciation-guide > p,
+.indonesia-dialect-usage > p {
+  margin: 5px 0 0;
+  color: var(--indonesia-muted);
+  font-size: 14px;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
+.indonesia-dialect-standard {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(16, 24, 32, 0.12);
+}
+
+.indonesia-dialect-standard > span {
+  color: var(--indonesia-muted);
+}
+
+.indonesia-dialect-standard p {
+  margin: 6px 0 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.indonesia-dialect-meaning,
+.indonesia-dialect-note {
+  color: var(--indonesia-muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.indonesia-dialect-meaning {
+  margin: 14px 0 0;
+}
+
+.indonesia-dialect-note {
+  margin: 18px 0 0;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+@media (max-width: 800px) {
+  .indonesia-dialects-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .indonesia-dialect-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .indonesia-dialect-list > h3 {
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+  }
+
+  .indonesia-dialect-group + .indonesia-dialect-group {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 700px) {
+  .indonesia-dialects-heading {
+    margin-bottom: 28px;
+  }
+
+  .indonesia-dialects-heading > p:last-child {
+    font-size: 17px;
+  }
+
+  .indonesia-dialect-list {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .indonesia-dialect-list > h3 {
+    grid-column: auto;
+  }
+
+  .indonesia-dialect-option {
+    align-items: flex-start;
+  }
+
+  .indonesia-dialect-option > span:last-child {
+    text-align: right;
+  }
+
+  .indonesia-dialect-detail {
+    padding: 20px;
+  }
+
+  .indonesia-dialect-example {
+    padding: 16px;
+  }
+}

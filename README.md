@@ -1,6 +1,6 @@
-# CultureMap
+# LingKultura
 
-CultureMap adalah situs web interaktif untuk menjelajahi budaya, bahasa, tradisi, dan karakter regional melalui globe digital.
+LingKultura adalah platform untuk menjelajahi bahasa dan budaya dari seluruh dunia, membantu pengguna menemukan keragaman linguistik, tradisi budaya, dan identitas unik di berbagai negara. Tagline kami: “Explore Languages, Embrace Cultures.”
 
 ## Fitur
 
@@ -45,8 +45,8 @@ CultureMap adalah situs web interaktif untuk menjelajahi budaya, bahasa, tradisi
 ## Instalasi dan Menjalankan Project
 
 ```bash
-git clone https://github.com/KevzinIvan/CultureMap.git
-cd CultureMap
+git clone https://github.com/KevzinIvan/CultureMap.git LingKultura
+cd LingKultura
 npm install
 npm run dev
 ```
@@ -74,7 +74,7 @@ Buka alamat lokal yang ditampilkan Vite, biasanya `http://localhost:5173`.
 ## Struktur Direktori
 
 ```text
-CultureMap/
+LingKultura/
 ├── public/
 │   └── audio/japan-dialects/  # Audio contoh dialek
 ├── src/

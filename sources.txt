@@ -1,0 +1,156 @@
+Indonesia — Hero: Mount Bromo landscape
+Photo: Alessio Roversi
+Image source: https://unsplash.com/photos/brown-and-black-mountain-under-blue-sky-during-daytime-EYHMtABHYf8
+Photographer profile: https://unsplash.com/@alessionord
+Local file: src/assets/Indonesia/hero-mount-bromo.webp
+
+Indonesia — Region: Raja Ampat
+Photo: Simon Spring
+Image source: https://unsplash.com/photos/an-aerial-view-of-a-body-of-water-surrounded-by-rocks-FchaBnBLDk4
+Photographer profile: https://unsplash.com/@springsimon
+Local file: src/assets/Indonesia/Regions/region-raja-ampat.webp
+
+Indonesia — Region: Tana Toraja
+Photo: Heru Haryanto
+Image source: https://unsplash.com/photos/brown-wooden-house-surrounded-by-green-trees-under-blue-sky-during-daytime-9uJbHTrhe8U
+Photographer profile: https://unsplash.com/@heruhar008
+Local file: src/assets/Indonesia/Regions/region-toraja.webp
+
+Indonesia — Region: Mount Bromo
+Photo: Snowscat
+Image source: https://unsplash.com/photos/brown-mountain-under-blue-sky-z5gpw7UqCvk
+Photographer profile: https://unsplash.com/@snowscat
+Local file: src/assets/Indonesia/Regions/region-bromo.webp
+
+Indonesia — Region: Lake Toba
+Photo: Marc St
+Image source: https://unsplash.com/photos/aerial-photo-of-mountains-LU1dhnTY8ZU
+Photographer profile: https://unsplash.com/@marcst84
+Local file: src/assets/Indonesia/Regions/region-toba.webp
+
+Indonesia — Landmark: Borobudur
+Photo: Mario La Pergola
+Image source: https://unsplash.com/photos/buddha-statue-at-borobudur-temple-KTHA8H_qpOw
+Photographer profile: https://unsplash.com/@mlapergolaphoto
+Local file: src/assets/Indonesia/Landmarks/landmark-borobudur.webp
+
+Indonesia — Landmark: Prambanan
+Photo: Eugenia Clara
+Image source: https://unsplash.com/photos/prambanan-temple-complex-stone-spires-_QTeGT478_8
+Photographer profile: https://unsplash.com/@eugeniaclara
+Local file: src/assets/Indonesia/Landmarks/landmark-prambanan.webp
+
+Indonesia — Landmark: Ulun Danu Beratan
+Photo: Norbert Braun
+Image source: https://unsplash.com/photos/a-group-of-buildings-sitting-on-top-of-a-body-of-water-nKxzrl6mfYU
+Photographer profile: https://unsplash.com/@medion4you
+Local file: src/assets/Indonesia/Landmarks/landmark-ulun-danu.webp
+
+Indonesia — Cuisine: Nasi goreng
+Photo: visualsofdana
+Image source: https://unsplash.com/photos/sunny-side-up-egg-on-brown-wooden-round-plate-ZwTxyXtCn1Q
+Photographer profile: https://unsplash.com/@visualsofdana
+Local file: src/assets/Indonesia/Cuisine/food-nasi-goreng.webp
+
+Indonesia — Cuisine: Sate
+Photo: R Eris
+Image source: https://unsplash.com/photos/a-white-plate-topped-with-meat-and-veggies-LuBREV-wIik
+Photographer profile: https://unsplash.com/@eprayatama
+Local file: src/assets/Indonesia/Cuisine/food-sate.webp
+
+Indonesia — Cuisine: Soto ayam
+Photo: ikhsan baihaqi
+Image source: https://unsplash.com/photos/a-wooden-cutting-board-topped-with-a-bowl-of-food-F9eHJv8IQUs
+Photographer profile: https://unsplash.com/@his_and
+Local file: src/assets/Indonesia/Cuisine/food-soto.webp
+
+Indonesia — Tradition: Balinese temple procession
+Photo: Ruben Hutabarat
+Image source: https://unsplash.com/photos/women-in-traditional-dress-with-flower-pots-on-head-during-daytime-VvJ0DL_PLR8
+Photographer profile: https://unsplash.com/@rubenhutabarat
+Local file: src/assets/Indonesia/Festival/tradition-bali-procession.webp
+
+Indonesia — Tradition: Hudoq dance
+Photo: Fadhil Abhimantra
+Image source: https://unsplash.com/photos/a-group-of-people-standing-next-to-each-other-COJlTpv3olQ
+Photographer profile: https://unsplash.com/@fabhimantra
+Local file: src/assets/Indonesia/Festival/tradition-hudoq.webp
+
+Indonesia — Tradition: Barong dance
+Photo: Rozan Naufal
+Image source: https://unsplash.com/photos/woman-in-white-and-red-skirt-with-gold-mask-0c9aTOCTDTw
+Photographer profile: https://unsplash.com/@sambelgoreng39
+Local file: src/assets/Indonesia/Festival/tradition-barong.webp
+
+Indonesia — Landmark: Tanah Lot
+Photo: Nick Fewings
+Image source: https://unsplash.com/photos/house-on-rock-formation-vVkayXvZnwQ
+Photographer profile: https://unsplash.com/@jannerboy62
+Local file: src/assets/Indonesia/Landmarks/tanah-lot.webp
+
+Indonesia — Landmark: Tangkuban Perahu
+Photo: sxpistols sxpstls
+Image source: https://unsplash.com/photos/green-and-black-mountain-under-white-clouds-and-blue-sky-during-daytime-o9C_1ycJ6ZY
+Photographer profile: https://unsplash.com/@sxpistols
+Local file: src/assets/Indonesia/Landmarks/tangkuban-perahu.webp
+
+Indonesia — Cuisine: Bakso
+Photo: Muhammad Arifin Nursalim
+Image source: https://unsplash.com/photos/a-bowl-of-food-on-a-cutting-board-next-to-a-bowl-of-sauce-oL-7AiO-Tyw
+Photographer profile: https://unsplash.com/@mans130192
+Local file: src/assets/Indonesia/Cuisine/bakso.webp
+
+Indonesia — Cuisine: Rendang
+Photo: qaz farid
+Image source: https://unsplash.com/photos/a-close-up-of-a-bowl-of-food-on-a-table-bX7UPKH1vxs
+Photographer profile: https://unsplash.com/@qazvii
+Local file: src/assets/Indonesia/Cuisine/food-rendang.webp
+
+Indonesia — Tradition: Kecak dance
+Photo: Gabriel Federa
+Image source: https://unsplash.com/photos/dancer-in-elaborate-mask-carried-by-performers-at-night-kPHkkssRnLE
+Photographer profile: https://unsplash.com/@jesse_federa
+Local file: src/assets/Indonesia/Festival/kecak.webp
+
+Indonesia — Tradition: Balinese dance performance
+Photo: Didi Paul
+Image source: https://unsplash.com/photos/a-balinese-dancer-performs-with-an-ensemble-fWvv8L9Ann0
+Photographer profile: https://unsplash.com/@didipaul
+Local file: src/assets/Indonesia/Festival/balinese-dance.webp
+
+America — Image sources
+All 20 photographs below are from Unsplash. Local WebP files were delivered in WebP format by the Unsplash image CDN.
+
+Hero — New York in winter
+Photographer: Clay LeConey
+Photo: https://unsplash.com/photos/cars-on-road-between-high-rise-buildings-during-daytime-Cx3vViO8T0w
+Local file: src/assets/America/hero-new-york-winter.webp
+
+Regional highlights
+- New York: Luca Bravo — https://unsplash.com/photos/time-square-new-york-during-daytime-TaCk3NspYe0
+- New Orleans: Rosie Kerr — https://unsplash.com/photos/brown-and-gray-3-story-building-nUkxLPE5Fto
+- Chicago: Pedro Lastra — https://unsplash.com/photos/white-and-brown-city-buildings-during-daytime-Nyvq2juw4_o
+- Hawaiʻi: Angela Bailey — https://unsplash.com/photos/seashore-and-green-palm-trees-scenery-5rokU4g5ZAU
+
+Landmarks
+- Statue of Liberty: AussieActive — https://unsplash.com/photos/statue-of-liberty-new-york-1brtlzDq-o8
+- Grand Canyon: Jennifer Rogalla — https://unsplash.com/photos/landscape-of-mountain-HleqO6kuL9c
+- Golden Gate Bridge: Maarten van den Heuvel — https://unsplash.com/photos/golden-gate-bridge-during-daytime-gZXx8lKAb7Y
+- Yellowstone: James Lee — https://unsplash.com/photos/people-on-beach-shore-during-daytime-_3MkVwpRXcI
+- Mount Rushmore: Dennis Guten — https://unsplash.com/photos/mount-rushmore-during-daytime-KbdwyljPeko
+
+Cuisine
+- Cheeseburger: Jonathan Borba — https://unsplash.com/photos/burger-with-fries-8l8Yl2ruUsg
+- Apple pie: Danil Aksenov — https://unsplash.com/photos/baked-pie-bkXzABDt08Q
+- Barbecue ribs: Brian Wegman — https://unsplash.com/photos/a-rack-of-ribs-cooking-on-a-grill-QtLYiB6P-KM
+- Philly cheesesteak: Snappr — https://unsplash.com/photos/a-white-plate-topped-with-a-sandwich-and-fries-IKsF2Nfh9NY
+- Fried chicken: Kevin kevin — https://unsplash.com/photos/food-lot-on-a-green-leaf-plate-nwmZhwOSVnM
+
+Festivals and events
+- Mardi Gras: Carol M. Highsmith / Library of Congress — https://unsplash.com/photos/mardi-gras-parade-new-orleans-louisiana-Yhobvl4y-Hk
+- Independence Day fireworks: DESIGNECOLOGIST — https://unsplash.com/photos/yellow-and-red-fireworks-5mj5jLhYWpY
+- Macy's Thanksgiving Day Parade: Rain Wu — https://unsplash.com/photos/an-orange-and-white-balloon-floating-in-the-air-on-a-city-street-c85RKzM1YjU
+- Burning Man: Sasha Matveeva — https://unsplash.com/photos/a-group-of-people-walking-down-a-dirt-road-NZ1R61JJboY
+- Coachella: Andrew Ruiz — https://unsplash.com/photos/group-of-person-standing-on-green-grass-field-ab5jn3Ikj8M
+
+Per-asset details and photographer profiles: src/assets/America/sources.txt

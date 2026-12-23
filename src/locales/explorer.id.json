@@ -11,10 +11,10 @@
     "editProfile": "Ubah profil"
   },
   "footer": {
-    "tagline": "Jelajahi bahasa, tradisi, dan kisah yang membuat setiap budaya di dunia unik.",
-    "navLabel": "Jelajahi CultureMap",
-    "rights": "© {{year}} CultureMap. Seluruh hak cipta dilindungi.",
-    "motto": "Discover the world, beyond words."
+    "tagline": "Explore Languages, Embrace Cultures.",
+    "navLabel": "Jelajahi LingKultura",
+    "rights": "© {{year}} LingKultura. Seluruh hak cipta dilindungi.",
+    "motto": "Pengetahuan Linguistik, Pemahaman, Bahasa, Tradisi, dan Seni Budaya."
   },
   "profile": {
     "title": "Profil Penjelajah",
@@ -25,7 +25,6 @@
     "schoolPlaceholder": "contoh: SMA Negeri 1 Bogor",
     "locationLabel": "Kota / Negara",
     "locationPlaceholder": "contoh: Bogor, Indonesia",
-    "avatarLabel": "Ikon",
     "roleLabel": "Topik Favorit",
     "save": "Simpan Profil",
     "cancel": "Batal",
@@ -35,6 +34,11 @@
   "home": {
     "greeting": "Jelajahi Dunia Melampaui Kata",
     "greetingSub": "Temukan budaya, bahasa, tradisi, dan dialek daerah dari berbagai negara — lalu uji pemahamanmu lewat misi interaktif dan kumpulkan lencana di Culture Passport.",
+    "heroEyebrow": "JELAJAHI DUNIA",
+    "heroTitleLine1": "Jelajahi Dunia",
+    "heroTitleLine2": "Melampaui Kata.",
+    "heroSubtitle": "Explore Languages, Embrace Cultures.",
+    "heroCta": "Mulai Menjelajah",
     "startMissions": "Lihat Daftar Misi",
     "openPassport": "Culture Passport",
     "exploreGlobe": "Buka Globe",
@@ -48,9 +52,9 @@
     "featuredTitle": "Misi Pilihan",
     "viewAll": "Semua misi",
     "dailyPhraseTitle": "Kartu Ungkapan Harian",
-    "dailyPhraseSub": "Latih ungkapan sehari-hari dari bahasa yang tersedia di CultureMap.",
+    "dailyPhraseSub": "Latih ungkapan sehari-hari dari berbagai bahasa di dunia.",
     "globeTitle": "Atlas Budaya & Bahasa Daerah",
-    "globeDesc": "Jelajahi negara, tradisi budaya, kuliner, landmark, dan dialek daerah melalui halaman globe interaktif CultureMap."
+    "globeDesc": "Jelajahi negara, tradisi budaya, kuliner, landmark, dan dialek daerah melalui globe interaktif."
   },
   "categories": {
     "all": "Semua Kategori",
@@ -71,7 +75,7 @@
   },
   "missions": {
     "title": "Daftar Misi",
-    "subtitle": "Pelajari bahasa, dialek, landmark, kuliner, dan tradisi di CultureMap. Selesaikan kuis di tiap misi untuk mendapatkan lencananya.",
+    "subtitle": "Pelajari bahasa, dialek, landmark, kuliner, dan tradisi di LingKultura. Selesaikan kuis misi untuk mendapatkan lencana.",
     "searchPlaceholder": "Cari misi atau negara...",
     "resetFilters": "Reset filter",
     "resultsCount": "{{count}} misi ditemukan",
@@ -85,8 +89,8 @@
     "backToMissions": "Kembali ke Daftar Misi",
     "objectivesTitle": "Tujuan Pembelajaran",
     "instructionsTitle": "Cara Mempersiapkan Diri",
-    "resourceTitle": "Materi Belajar CultureMap",
-    "resourceDesc": "Baca panduan CultureMap ini terlebih dahulu untuk mengenal negara, bahasa, atau dialek sebelum mengerjakan kuis.",
+    "resourceTitle": "Materi Belajar LingKultura",
+    "resourceDesc": "Baca panduan LingKultura ini untuk mengenal negara, bahasa, atau dialek sebelum mengerjakan kuis.",
     "completedBannerTitle": "Lencana Terbuka! Misi Selesai",
     "completedBannerDesc": "Kamu mendapatkan +{{pts}} poin dan menambahkan lencana \"{{stamp}}\" ke Culture Passport.",
     "goToPassport": "Lihat Culture Passport",
@@ -112,6 +116,7 @@
   "passport": {
     "title": "Culture Passport",
     "subtitle": "Pantau misi yang telah selesai, progres eksplorasi, dan lencana yang terkumpul.",
+    "profileDescriptor": "Culture & Language Explorer",
     "totalPoints": "Total Poin",
     "missionsCompleted": "Selesai",
     "overallProgress": "Progres Keseluruhan",
@@ -123,24 +128,32 @@
   },
   "about": {
     "badge": "Pengalaman budaya interaktif",
-    "title": "Apa itu CultureMap?",
-    "subtitle": "CultureMap adalah tempat untuk menjelajahi bahasa, tradisi, dan kisah yang membuat setiap budaya unik. Kami menyatukan temuan dari berbagai penjuru dunia dalam satu pengalaman interaktif.",
+    "title": "Apa itu LingKultura?",
+    "subtitle": "LingKultura adalah platform untuk menjelajahi bahasa dan budaya dari seluruh dunia, membantu pengguna menemukan keragaman linguistik, tradisi budaya, dan identitas unik di berbagai negara. Namanya merangkum Linguistic Knowledge, Understanding, Language, Traditions, and Cultural Arts. Explore Languages, Embrace Cultures.",
     "featuresTitle": "Yang dapat kamu temukan",
     "features": {
       "globe": {
-        "title": "Globe 3D Interaktif",
+        "title": "Peta Budaya Interaktif",
         "desc": "Jelajahi globe untuk menemukan negara, wilayah, dan budaya unik di dalamnya."
       },
       "culture": {
         "title": "Budaya & Tradisi",
-        "desc": "Pelajari tradisi lokal, landmark bersejarah, festival musiman, dan kuliner sehari-hari."
+        "desc": "Pelajari tradisi lokal, landmark, dan kehidupan sehari-hari di seluruh dunia."
       },
       "language": {
-        "title": "Bahasa & Dialek",
-        "desc": "Jelajahi bahasa dan dialek daerah, lalu uji pemahamanmu melalui misi dan Culture Passport."
+        "title": "Penemuan Bahasa",
+        "desc": "Jelajahi bahasa dan dialek daerah, serta lihat bagaimana bahasa menghubungkan masyarakat."
       }
     },
-    "teamTitle": "Tim CultureMap"
+    "pillarsTitle": "Visi dan misi kami",
+    "visionTitle": "Visi Kami",
+    "vision": "Dunia tempat orang dapat dengan mudah menemukan, menghargai, dan belajar dari beragam budaya di sekitar kita.",
+    "missionTitle": "Misi Kami",
+    "mission": "Membuat pembelajaran budaya lebih menarik melalui peta interaktif, informasi yang mudah diakses, dan penemuan bahasa.",
+    "teamTitle": "Tim di balik LingKultura",
+    "teamSubtitle": "Orang-orang dan gagasan yang menyatukan proyek ini.",
+    "quote": "“Setiap bahasa memiliki cara unik dalam memandang dunia.”",
+    "quoteAttribution": "Proyek LingKultura"
   },
   "phrases": {
     "label": "Kartu {{current}} dari {{total}}",

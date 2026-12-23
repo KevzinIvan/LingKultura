@@ -1,4 +1,4 @@
-import { useCallback, useMemo, useState } from 'react'
+import { useCallback, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router-dom'
 import {
@@ -24,6 +24,8 @@ function Missions() {
   const [difficulty, setDifficulty] = useState('all')
   const [statusFilter, setStatusFilter] = useState('all')
   const [query, setQuery] = useState('')
+  const missionGridScrollRef = useRef(null)
+  const missionGridRef = useRef(null)
 
   const getMissionStatus = useCallback(
     (missionId) => {
@@ -60,6 +62,51 @@ function Missions() {
     })
   }, [category, difficulty, statusFilter, query, getMissionStatus])
 
+  useLayoutEffect(() => {
+    const scroller = missionGridScrollRef.current
+    const grid = missionGridRef.current
+    if (!scroller || !grid) return undefined
+
+    const updateMaxHeight = () => {
+      const cards = [...grid.children]
+      if (cards.length === 0) return
+
+      const gridTop = grid.getBoundingClientRect().top
+      const firstRowTop = cards[0].getBoundingClientRect().top
+      const secondRowTop =
+        cards.find((card) => card.getBoundingClientRect().top > firstRowTop + 1)
+          ?.getBoundingClientRect().top ?? firstRowTop
+      const secondRowBottom = Math.max(
+        ...cards
+          .filter(
+            (card) =>
+              Math.abs(card.getBoundingClientRect().top - secondRowTop) < 1,
+          )
+          .map((card) => card.getBoundingClientRect().bottom),
+      )
+
+      scroller.style.setProperty(
+        '--mission-grid-max-height',
+        `${Math.ceil(secondRowBottom - gridTop)}px`,
+      )
+    }
+
+    updateMaxHeight()
+    const handleResize = () => window.requestAnimationFrame(updateMaxHeight)
+    window.addEventListener('resize', handleResize)
+
+    const resizeObserver = new ResizeObserver(updateMaxHeight)
+    resizeObserver.observe(grid)
+    for (const card of grid.children) {
+      resizeObserver.observe(card)
+    }
+
+    return () => {
+      window.removeEventListener('resize', handleResize)
+      resizeObserver.disconnect()
+    }
+  }, [filtered, lang])
+
   const hasActiveFilters =
     category !== 'all' || difficulty !== 'all' || statusFilter !== 'all' || Boolean(query)
 
@@ -76,7 +123,7 @@ function Missions() {
 
       <main className="page-container missions-page">
         <header className="missions-header">
-          <h1>{t('explorer.missions.title')}</h1>
+          <h1 id="missions-title">{t('explorer.missions.title')}</h1>
           <p className="page-subtitle">{t('explorer.missions.subtitle')}</p>
         </header>
 
@@ -161,64 +208,72 @@ function Missions() {
             </button>
           </div>
         ) : (
-          <div className="mission-grid">
-            {filtered.map((mission) => {
-              const status = getMissionStatus(mission.id)
-              const isDone = status === 'completed'
-              const stepsDone = Object.keys(quizDrafts[mission.id] || {}).length
-              const totalSteps = getQuizByMissionId(mission.id).length
+          <div
+            className="mission-grid-scroll"
+            role="region"
+            aria-labelledby="missions-title"
+            tabIndex={0}
+            ref={missionGridScrollRef}
+          >
+            <div className="mission-grid" ref={missionGridRef}>
+              {filtered.map((mission) => {
+                const status = getMissionStatus(mission.id)
+                const isDone = status === 'completed'
+                const stepsDone = Object.keys(quizDrafts[mission.id] || {}).length
+                const totalSteps = getQuizByMissionId(mission.id).length
 
-              return (
-                <article
-                  key={mission.id}
-                  className={`mission-card${isDone ? ' is-done' : ''}`}
-                >
-                  <div className="mission-card-top">
-                    <span className="mission-cat-label">
-                      {t(`explorer.categories.${mission.category}`)}
-                    </span>
-                    <span className="mission-points-text">
-                      {t('explorer.missions.points', { pts: mission.points })}
-                    </span>
-                  </div>
-
-                  <h2>{mission.title[lang]}</h2>
-                  <p>{mission.summary[lang]}</p>
-
-                  <div className="mission-card-footer">
-                    <div className="mission-meta-inline">
-                      <span>{t('explorer.missions.minutes', { min: mission.minutes })}</span>
-                      <span className="mission-meta-dot" aria-hidden="true">·</span>
-                      <span>{t(`explorer.difficulty.${mission.difficulty}`)}</span>
-                      {status === 'inProgress' && (
-                        <>
-                          <span className="mission-meta-dot" aria-hidden="true">·</span>
-                          <span className="progress-inline">
-                            {stepsDone}/{totalSteps}
-                          </span>
-                        </>
-                      )}
+                return (
+                  <article
+                    key={mission.id}
+                    className={`mission-card${isDone ? ' is-done' : ''}`}
+                  >
+                    <div className="mission-card-top">
+                      <span className="mission-cat-label">
+                        {t(`explorer.categories.${mission.category}`)}
+                      </span>
+                      <span className="mission-points-text">
+                        {t('explorer.missions.points', { pts: mission.points })}
+                      </span>
                     </div>
 
-                    <Link to={`/missions/${mission.id}`} className="mission-open-link">
-                      {isDone ? (
-                        <>
-                          <FiCheck aria-hidden="true" />
-                          {t('explorer.missions.viewStamp')}
-                        </>
-                      ) : (
-                        <>
-                          {status === 'inProgress'
-                            ? t('explorer.missions.continueMission')
-                            : t('explorer.missions.openDetail')}
-                          <FiArrowRight aria-hidden="true" />
-                        </>
-                      )}
-                    </Link>
-                  </div>
-                </article>
-              )
-            })}
+                    <h2>{mission.title[lang]}</h2>
+                    <p>{mission.summary[lang]}</p>
+
+                    <div className="mission-card-footer">
+                      <div className="mission-meta-inline">
+                        <span>{t('explorer.missions.minutes', { min: mission.minutes })}</span>
+                        <span className="mission-meta-dot" aria-hidden="true">·</span>
+                        <span>{t(`explorer.difficulty.${mission.difficulty}`)}</span>
+                        {status === 'inProgress' && (
+                          <>
+                            <span className="mission-meta-dot" aria-hidden="true">·</span>
+                            <span className="progress-inline">
+                              {stepsDone}/{totalSteps}
+                            </span>
+                          </>
+                        )}
+                      </div>
+
+                      <Link to={`/missions/${mission.id}`} className="mission-open-link">
+                        {isDone ? (
+                          <>
+                            <FiCheck aria-hidden="true" />
+                            {t('explorer.missions.viewStamp')}
+                          </>
+                        ) : (
+                          <>
+                            {status === 'inProgress'
+                              ? t('explorer.missions.continueMission')
+                              : t('explorer.missions.openDetail')}
+                            <FiArrowRight aria-hidden="true" />
+                          </>
+                        )}
+                      </Link>
+                    </div>
+                  </article>
+                )
+              })}
+            </div>
           </div>
         )}
 

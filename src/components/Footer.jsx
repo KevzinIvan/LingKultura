@@ -8,8 +8,8 @@ function Footer() {
     <footer className="site-footer">
       <div className="site-footer-main">
         <div className="site-footer-brand">
-          <NavLink to="/" className="site-footer-logo">
-            Culture<span>Map</span>
+          <NavLink to="/" className="site-footer-logo" aria-label="LingKultura">
+            Ling<span>Kultura</span>
           </NavLink>
           <p>{t('explorer.footer.tagline')}</p>
         </div>

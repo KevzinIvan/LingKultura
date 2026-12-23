@@ -11,10 +11,10 @@
     "editProfile": "Edit profile"
   },
   "footer": {
-    "tagline": "Explore the languages, traditions, and stories that make our world unique.",
-    "navLabel": "Explore CultureMap",
-    "rights": "© {{year}} CultureMap. All rights reserved.",
-    "motto": "Discover the world, beyond words."
+    "tagline": "Explore Languages, Embrace Cultures.",
+    "navLabel": "Explore LingKultura",
+    "rights": "© {{year}} LingKultura. All rights reserved.",
+    "motto": "Linguistic Knowledge, Understanding, Language, Traditions, and Cultural Arts."
   },
   "profile": {
     "title": "Explorer Profile",
@@ -25,7 +25,6 @@
     "schoolPlaceholder": "e.g. SMA Negeri 1 Bogor",
     "locationLabel": "City / Country",
     "locationPlaceholder": "e.g. Bogor, Indonesia",
-    "avatarLabel": "Icon",
     "roleLabel": "Favorite Topic",
     "save": "Save Profile",
     "cancel": "Cancel",
@@ -35,6 +34,11 @@
   "home": {
     "greeting": "Discover the World Beyond Words",
     "greetingSub": "Explore cultures, languages, traditions, and regional dialects around the world — then test your knowledge with interactive missions and earn badges in your Culture Passport.",
+    "heroEyebrow": "EXPLORE THE WORLD",
+    "heroTitleLine1": "Discover the World",
+    "heroTitleLine2": "Beyond Words.",
+    "heroSubtitle": "Explore Languages, Embrace Cultures.",
+    "heroCta": "Start Exploring",
     "startMissions": "Explore Missions",
     "openPassport": "Culture Passport",
     "exploreGlobe": "Open Globe",
@@ -48,9 +52,9 @@
     "featuredTitle": "Featured Missions",
     "viewAll": "All missions",
     "dailyPhraseTitle": "Daily Phrase Cards",
-    "dailyPhraseSub": "Practice everyday expressions from languages featured on CultureMap.",
+    "dailyPhraseSub": "Practice everyday expressions from languages around the world.",
     "globeTitle": "Cultural Atlas & Regional Languages",
-    "globeDesc": "Explore countries, traditional customs, food, landmarks, and regional dialects on the interactive CultureMap globe page."
+    "globeDesc": "Explore countries, traditional customs, food, landmarks, and regional dialects on the interactive globe."
   },
   "categories": {
     "all": "All Categories",
@@ -71,7 +75,7 @@
   },
   "missions": {
     "title": "Missions",
-    "subtitle": "Learn about languages, dialects, landmarks, cuisine, and traditions across CultureMap. Complete the quiz in each mission to earn its badge.",
+    "subtitle": "Learn about languages, dialects, landmarks, cuisine, and traditions across LingKultura. Complete each mission quiz to earn its badge.",
     "searchPlaceholder": "Search missions or countries...",
     "resetFilters": "Reset filters",
     "resultsCount": "{{count}} missions found",
@@ -85,8 +89,8 @@
     "backToMissions": "Back to Missions",
     "objectivesTitle": "Learning Objectives",
     "instructionsTitle": "How to Prepare",
-    "resourceTitle": "CultureMap Learning Resource",
-    "resourceDesc": "Read this CultureMap guide first to explore the country, language, or dialect before taking the quiz.",
+    "resourceTitle": "LingKultura Learning Resource",
+    "resourceDesc": "Read this LingKultura guide to explore the country, language, or dialect before taking the quiz.",
     "completedBannerTitle": "Badge Unlocked! Mission Completed",
     "completedBannerDesc": "You earned +{{pts}} points and added the \"{{stamp}}\" badge to your Culture Passport.",
     "goToPassport": "View Culture Passport",
@@ -112,6 +116,7 @@
   "passport": {
     "title": "Culture Passport",
     "subtitle": "Track your completed missions, exploration progress, and earned badges.",
+    "profileDescriptor": "Culture & Language Explorer",
     "totalPoints": "Total Points",
     "missionsCompleted": "Completed",
     "overallProgress": "Overall Progress",
@@ -123,24 +128,32 @@
   },
   "about": {
     "badge": "An interactive cultural experience",
-    "title": "What is CultureMap?",
-    "subtitle": "CultureMap is a place to explore the languages, traditions, and stories that make every culture unique. We bring discoveries from around the world together in one interactive experience.",
+    "title": "What is LingKultura?",
+    "subtitle": "LingKultura is a platform dedicated to exploring languages and cultures from around the world, helping users discover linguistic diversity, cultural traditions, and unique identities across different countries. Its name brings together Linguistic Knowledge, Understanding, Language, Traditions, and Cultural Arts. Explore Languages, Embrace Cultures.",
     "featuresTitle": "What you can discover",
     "features": {
       "globe": {
-        "title": "Interactive 3D Globe",
+        "title": "Interactive Culture Map",
         "desc": "Explore the globe to discover countries, regions, and the cultures that make them unique."
       },
       "culture": {
         "title": "Culture & Traditions",
-        "desc": "Learn about local traditions, landmarks, seasonal festivals, and everyday cuisine around the world."
+        "desc": "Learn about local traditions, landmarks, and everyday life around the world."
       },
       "language": {
-        "title": "Language & Dialects",
-        "desc": "Explore languages and regional dialects, and test what you learned through missions and your Culture Passport."
+        "title": "Language Discovery",
+        "desc": "Explore languages and regional dialects, and see how language connects communities."
       }
     },
-    "teamTitle": "Meet the Team"
+    "pillarsTitle": "Our vision and mission",
+    "visionTitle": "Our Vision",
+    "vision": "A world where people can easily discover, appreciate, and learn from the many cultures that surround us.",
+    "missionTitle": "Our Mission",
+    "mission": "To make cultural learning more engaging through an interactive map, accessible information, and language discovery.",
+    "teamTitle": "The team behind LingKultura",
+    "teamSubtitle": "The people and ideas that brought this project together.",
+    "quote": "“Every language holds a unique way of seeing the world.”",
+    "quoteAttribution": "LingKultura Project"
   },
   "phrases": {
     "label": "Phrase Card {{current}} of {{total}}",

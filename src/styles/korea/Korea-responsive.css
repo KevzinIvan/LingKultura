@@ -8,6 +8,10 @@
     padding: 72px 0 24px;
   }
 
+  .korea-navbar {
+    display: none;
+  }
+
   .korea-summary .korea-intro {
     padding-bottom: 32px;
   }

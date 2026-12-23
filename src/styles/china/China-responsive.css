@@ -8,6 +8,10 @@
     padding: 72px 0 24px;
   }
 
+  .china-navbar {
+    display: none;
+  }
+
   .china-summary .china-intro {
     padding-bottom: 32px;
   }

@@ -1,4 +1,4 @@
-# Sumber Gambar - Halaman Korea (CultureMap)
+# Sumber Gambar - Halaman Korea (LingKultura)
 # Semua foto berasal dari Unsplash (https://unsplash.com) kecuali bendera SVG.
 
 ================================================================================

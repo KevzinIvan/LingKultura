@@ -1,0 +1,74 @@
+.indonesia-story-gallery {
+  position: relative;
+  min-width: 0;
+  height: clamp(520px, 44vw, 680px);
+  overflow: hidden;
+  background: #e9e2d8;
+}
+
+.indonesia-gallery-track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.indonesia-gallery-track::-webkit-scrollbar {
+  display: none;
+}
+
+.indonesia-gallery-slide {
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  scroll-snap-align: start;
+}
+
+.indonesia-gallery-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.indonesia-gallery-button,
+.indonesia-festival-controls button {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--indonesia-ink);
+  cursor: pointer;
+  transition:
+    background 180ms ease,
+    color 180ms ease;
+}
+
+.indonesia-gallery-button {
+  position: absolute;
+  bottom: 18px;
+  z-index: 2;
+}
+
+.indonesia-gallery-button-prev {
+  left: 18px;
+}
+
+.indonesia-gallery-button-next {
+  left: 70px;
+}
+
+.indonesia-gallery-button:hover,
+.indonesia-gallery-button:focus-visible,
+.indonesia-festival-controls button:hover,
+.indonesia-festival-controls button:focus-visible {
+  background: var(--indonesia-crimson);
+  color: white;
+  outline: none;
+}

@@ -1,5 +1,8 @@
 .passport-page {
   max-width: 980px;
+  min-height: calc(100svh - 76px);
+  margin: 76px auto 0;
+  padding-top: 32px;
 }
 
 .passport-header {
@@ -42,7 +45,9 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 28px;
+  color: #C4F36A;
+  font-size: 24px;
+  font-weight: 700;
   flex-shrink: 0;
 }
 
@@ -53,7 +58,7 @@
   line-height: 1.2;
 }
 
-.passport-school {
+.passport-description {
   margin-top: 3px;
   font-size: 14px;
   color: #9eb0b8;

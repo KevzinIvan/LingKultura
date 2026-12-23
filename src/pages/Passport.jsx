@@ -22,7 +22,8 @@ function Passport() {
     setProfileModalOpen,
   } = useExplorer()
 
-  const school = profile.school && profile.school.trim() ? profile.school : null
+  const profileName = profile.name?.trim() || 'Explorer'
+  const profileInitial = Array.from(profile.name?.trim() || '')[0]?.toUpperCase() || 'K'
 
   return (
     <div className="app explorer-shell">
@@ -38,11 +39,13 @@ function Passport() {
         <section className="passport-profile" aria-label={t('explorer.profile.title')}>
           <div className="passport-profile-left">
             <div className="passport-avatar" aria-hidden="true">
-              {profile.avatar}
+              {profileInitial}
             </div>
             <div>
-              <h2>{profile.name}</h2>
-              {school && <p className="passport-school">{school}</p>}
+              <h2>{profileName}</h2>
+              <p className="passport-description">
+                {t('explorer.passport.profileDescriptor')}
+              </p>
             </div>
           </div>
 

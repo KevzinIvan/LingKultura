@@ -297,27 +297,6 @@
   font-size: 14px;
 }
 
-.avatar-picker {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.avatar-option {
-  width: 42px;
-  height: 42px;
-  border-radius: 10px;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  background: #101820;
-  font-size: 20px;
-  cursor: pointer;
-}
-
-.avatar-option.is-selected {
-  border-color: #C4F36A;
-  background: rgba(196, 243, 106, 0.14);
-}
-
 .profile-local-note {
   font-size: 12px;
   color: #8fa3ab;

@@ -1,0 +1,73 @@
+.indonesia-story {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  max-width: 1200px;
+  margin-inline: auto;
+  align-items: start;
+  gap: clamp(40px, 6vw, 88px);
+  padding: 24px 0;
+}
+
+.indonesia-story-copy {
+  min-width: 0;
+}
+
+.indonesia-story-copy > .indonesia-kicker {
+  color: var(--indonesia-terracotta);
+  font-size: clamp(20px, 2.4vw, 32px);
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.indonesia-story-count {
+  margin: 32px 0 12px;
+  color: var(--indonesia-crimson);
+  font-size: 13px;
+  letter-spacing: 3px;
+}
+
+.indonesia-story-copy h2,
+.indonesia-festival-copy h2 {
+  margin: 0 0 16px;
+  color: var(--indonesia-ink);
+  font-size: clamp(36px, 4.4vw, 58px);
+  letter-spacing: -1px;
+  line-height: 1.05;
+}
+
+.indonesia-story-copy h2 {
+  margin-bottom: 10px;
+  font-size: clamp(38px, 5vw, 72px);
+  line-height: 1;
+  letter-spacing: -2px;
+}
+
+.indonesia-story-description,
+.indonesia-festival-description {
+  color: var(--indonesia-muted);
+  font-size: 22px;
+  line-height: 1.75;
+}
+
+.indonesia-story-copy .indonesia-story-description {
+  max-width: 560px;
+  margin-top: 22px;
+  text-align: justify;
+}
+
+.indonesia-story-place {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  color: var(--indonesia-terracotta);
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.indonesia-story-place svg {
+  flex: 0 0 auto;
+  font-size: 20px;
+}

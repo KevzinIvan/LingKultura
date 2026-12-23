@@ -1,0 +1,168 @@
+.america-page {
+  --america-accent: #284968;
+  --america-sky: #c9e6f4;
+  --america-red: #b85c50;
+  --america-ink: #101820;
+  --america-muted: #737c82;
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  background: #fff;
+  color: #f5f1e8;
+}
+
+.america-page-shell {
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+}
+
+.america-page-scroller {
+  scroll-snap-type: y proximity;
+  overscroll-behavior-y: contain;
+}
+
+.america-summary {
+  position: relative;
+  display: grid;
+  height: 100vh;
+  height: 100svh;
+  place-items: center;
+  overflow: hidden;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  background:
+    linear-gradient(135deg, rgba(10, 20, 33, 0.72), rgba(15, 23, 35, 0.5)),
+    var(--america-hero-image) center 52% / cover no-repeat;
+}
+
+.america-snowfall {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.america-snowfall span {
+  position: absolute;
+  top: -12px;
+  display: block;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.65);
+  animation: america-snowfall-drift linear infinite;
+}
+
+@keyframes america-snowfall-drift {
+  to {
+    transform: translate3d(var(--snow-drift), 110vh, 0);
+  }
+}
+
+.america-summary-inner {
+  position: relative;
+  z-index: 2;
+  width: min(100% - 48px, 1120px);
+  padding: 96px 0 48px;
+  text-align: center;
+}
+
+.america-intro {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 0 0 48px;
+}
+
+.america-intro h1 {
+  margin: 14px 0 18px;
+  color: #f5f1e8;
+  font-size: clamp(72px, 10vw, 128px);
+  line-height: 0.95;
+  letter-spacing: -5px;
+}
+
+.america-intro h1 span,
+.america-eyebrow {
+  color: var(--america-sky);
+}
+
+.america-lead {
+  max-width: 700px;
+  margin: 0 auto;
+  color: #d3dae0;
+  font-size: clamp(18px, 2.5vw, 24px);
+  line-height: 1.55;
+}
+
+.america-facts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid rgba(255, 255, 255, 0.22);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+  text-align: left;
+}
+
+.america-facts > div {
+  min-height: 112px;
+  padding: 22px;
+  border-right: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.america-facts > div:last-child {
+  border-right: 0;
+}
+
+.america-facts dt {
+  margin-bottom: 10px;
+  color: var(--america-sky);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.america-facts dd {
+  margin: 0;
+  color: #f5f1e8;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.america-eyebrow,
+.america-kicker,
+.america-section-label {
+  letter-spacing: 3px;
+  font-size: 13px;
+}
+
+.america-eyebrow {
+  font-weight: 700;
+}
+
+.america-content {
+  width: min(100% - 48px, 90%);
+  margin: 0 auto;
+  padding: 72px 0 80px;
+  scroll-snap-align: start;
+}
+
+.america-content > hr {
+  margin: 120px 0 72px;
+  border: 0;
+  border-top: 1px solid var(--america-accent);
+}
+
+.america-section-label,
+.america-kicker {
+  color: var(--america-accent);
+}
+
+.america-content :focus-visible {
+  outline: 2px solid var(--america-accent);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .america-snowfall {
+    display: none;
+  }
+}

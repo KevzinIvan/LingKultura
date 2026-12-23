@@ -1,12 +1,15 @@
-# Sumber Gambar - Halaman China (CultureMap)
+# Sumber Gambar - Halaman China (LingKultura)
 # Semua foto berasal dari Unsplash (https://unsplash.com) kecuali bendera SVG.
+# Tautan "Pencarian" hanya membantu menemukan kandidat foto; bukan URL atribusi langsung.
+# Verifikasi kecocokan foto dan fotografer sebelum menggunakannya sebagai kredit.
 
 ================================================================================
 1. HERO / UMUM
 ================================================================================
 - great-wall.webp
   Penggunaan : Hero section (ChinaSummary)
-  Sumber     : Unsplash (nama file asli/ID sudah diganti; silakan lengkapi link foto jika diperlukan)
+  Sumber     : Unsplash (nama file asli/ID foto sudah diganti)
+  Pencarian  : https://unsplash.com/s/photos/great-wall-of-china
 
 - china-flag.svg
   Penggunaan : Bendera China (ChinaDescription)
@@ -118,20 +121,25 @@
 
 - chinesenewyear.webp
   Penggunaan : Lunar New Year
-  Sumber     : Unsplash (silakan lengkapi fotografer/URL asli jika diperlukan)
+  Sumber     : Unsplash
+  Pencarian  : https://unsplash.com/s/photos/chinese-new-year-celebration
 
 - dragon-boat.webp
   Penggunaan : Dragon Boat Festival
-  Sumber     : Unsplash (silakan lengkapi fotografer/URL asli jika diperlukan)
+  Sumber     : Unsplash
+  Pencarian  : https://unsplash.com/s/photos/china-dragon-boat-festival
 
 - lantern-festival.webp
   Penggunaan : Lantern Festival
-  Sumber     : Unsplash (silakan lengkapi fotografer/URL asli jika diperlukan)
+  Sumber     : Unsplash
+  Pencarian  : https://unsplash.com/s/photos/chinese-lantern-festival
 
 - lunar-new-year-parade.webp
   Penggunaan : Lunar New Year Parade
-  Sumber     : Unsplash (silakan lengkapi fotografer/URL asli jika diperlukan)
+  Sumber     : Unsplash
+  Pencarian  : https://unsplash.com/s/photos/chinese-lunar-new-year-parade
 
 - temple-fair-night.webp
   Penggunaan : Temple Fair Nights
-  Sumber     : Unsplash (silakan lengkapi fotografer/URL asli jika diperlukan)
+  Sumber     : Unsplash
+  Pencarian  : https://unsplash.com/s/photos/chinese-temple-fair-night

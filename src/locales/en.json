@@ -4,6 +4,7 @@
     "languageLabel": "Select language",
     "pageTools": "Japan page tools",
     "switchToEnglish": "Switch to English",
+    "switchToIndonesian": "Switch to Indonesian",
     "switchToJapanese": "Switch to Japanese",
     "switchToChinese": "Switch to Chinese",
     "switchToKorean": "Switch to Korean",
@@ -748,6 +749,507 @@
         "place": "Seoul's Five Grand Palaces",
         "alt": "Visitors wearing traditional hanbok exploring a historic Korean palace",
         "description": "Hosted across Seoul's historic royal palaces, this seasonal celebration brings Joseon-era customs vividly to life with traditional court music, folk dances, lantern-lit night tours, and royal guard ceremonies. Visitors strolling in colorful hanbok turn palace courtyards into living galleries of heritage."
+      }
+    }
+  },
+  "indonesia": {
+    "eyebrow": "EXPLORE SOUTHEAST ASIA",
+    "title": "Indonesia",
+    "intro": "An archipelago of thousands of islands, where living traditions meet extraordinary landscapes.",
+    "descriptionEyebrow": "A CLOSER LOOK AT INDONESIA",
+    "descriptionTitle": "A nation shaped by islands and exchange",
+    "pageDescription": "Across Indonesia, local languages, faiths, foodways, and art forms reflect centuries of exchange between communities and the sea. From volcanic highlands and historic temples to coastal villages, each island carries its own traditions while sharing a strong sense of place.",
+    "flagAlt": "Flag of Indonesia",
+    "facts": {
+      "capitalCity": {
+        "label": "Capital City",
+        "value": "Jakarta"
+      },
+      "language": {
+        "label": "Language",
+        "value": "Indonesian and hundreds of local languages"
+      },
+      "region": {
+        "label": "Region",
+        "value": "Southeast Asia"
+      },
+      "majorIslands": {
+        "label": "Major Islands",
+        "value": "Sumatra, Java, Borneo, Sulawesi, New Guinea"
+      }
+    },
+    "navigation": {
+      "pageTools": "Indonesia page tools",
+      "home": "Home",
+      "landmarks": "Landmarks",
+      "languageLabel": "Select language",
+      "switchToEnglish": "Switch to English",
+      "switchToIndonesian": "Switch to Indonesian",
+      "landmarkGallery": "Indonesia landmark gallery",
+      "previousLandmark": "Previous landmark",
+      "nextLandmark": "Next landmark",
+      "cuisineGallery": "Indonesia cuisine gallery",
+      "previousCuisine": "Previous dish",
+      "nextCuisine": "Next dish",
+      "shortRecipe": "Quick recipe",
+      "festivalGallery": "Indonesian festivals and performances",
+      "showFestival": "Show {{name}}",
+      "previousFestival": "Previous tradition",
+      "nextFestival": "Next tradition"
+    },
+    "dialects": {
+      "eyebrow": "LANGUAGE ACROSS THE ARCHIPELAGO",
+      "title": "Regional voices",
+      "intro": "Bahasa Indonesia connects the country, while local languages and regional ways of speaking bring their own sounds and expressions.",
+      "listLabel": "Regional language varieties",
+      "listTitle": "Explore local voices",
+      "groups": {
+        "west": "Western Indonesia",
+        "central": "Central Indonesia",
+        "east": "Eastern Indonesia"
+      },
+      "exampleTitle": "A phrase to know",
+      "listen": "Listen to the regional language sample",
+      "pronunciationLabel": "Pronunciation note",
+      "standardLabel": "Indonesian equivalent",
+      "meaningLabel": "Meaning",
+      "usageLabel": "Context",
+      "note": "Indonesia is highly multilingual. These examples feature distinct regional languages and local Malay varieties, rather than dialects of standard Indonesian. Usage and pronunciation vary across communities.",
+      "items": {
+        "sundanese": {
+          "name": "Sundanese",
+          "area": "West Java",
+          "description": "Sundanese is a distinct Austronesian language spoken widely in West Java. Many residents also speak Indonesian, and everyday conversations may move between the two.",
+          "phrase": "Kumaha damang?",
+          "reading": "Ku-ma-ha da-mang",
+          "pronunciationGuide": "The final \"ng\" in \"damang\" is pronounced as one sound, as in \"sing.\"",
+          "standard": "Apa kabar?",
+          "meaning": "How are you?",
+          "usage": "A familiar Sundanese greeting; the appropriate form depends on the relationship and level of politeness."
+        },
+        "minangkabau": {
+          "name": "Minangkabau",
+          "area": "West Sumatra",
+          "description": "Minangkabau is a regional language of West Sumatra with its own vocabulary and sound patterns. It is often heard alongside Indonesian in homes, markets, and community life.",
+          "phrase": "Baa kaba?",
+          "reading": "Baa ka-ba",
+          "pronunciationGuide": "The vowel in \"baa\" is held slightly; pronunciation differs across Minangkabau-speaking areas.",
+          "standard": "Apa kabar?",
+          "meaning": "How are you?",
+          "usage": "An informal greeting in Minangkabau; local forms and pronunciation vary."
+        },
+        "javanese": {
+          "name": "Javanese",
+          "area": "Java",
+          "description": "Javanese is a major regional language with speech levels that reflect social context. Speakers commonly use both Javanese and Indonesian, sometimes shifting between them in the same conversation.",
+          "phrase": "Monggo.",
+          "reading": "Mong-go",
+          "pronunciationGuide": "Say the two syllables clearly; the word is often used as a courteous invitation.",
+          "standard": "Silakan.",
+          "meaning": "Please; go ahead.",
+          "usage": "A polite Javanese expression often heard when inviting someone to enter, sit, or proceed."
+        },
+        "balinese": {
+          "name": "Balinese",
+          "area": "Bali",
+          "description": "Balinese is a distinct regional language with speech levels shaped by social relationships and ceremonial settings. It is spoken alongside Indonesian in homes, villages, and cultural life across Bali.",
+          "phrase": "Matur suksma.",
+          "reading": "Ma-tur suks-ma",
+          "pronunciationGuide": "Keep the syllables clear; local pronunciation and speech level can vary.",
+          "standard": "Terima kasih.",
+          "meaning": "Thank you.",
+          "usage": "A polite expression of thanks in Balinese; formality can vary with context."
+        },
+        "papuanMalay": {
+          "name": "Papuan Malay",
+          "area": "Papua",
+          "description": "Papuan Malay is a local Malay variety used as a lingua franca in parts of Papua. It has distinct vocabulary and grammar and should not be mistaken for standard Indonesian.",
+          "phrase": "Sa su makan.",
+          "reading": "Sa su ma-kan",
+          "pronunciationGuide": "\"Sa\" is a first-person pronoun and \"su\" commonly marks a completed action; forms vary locally.",
+          "standard": "Saya sudah makan.",
+          "meaning": "I have eaten.",
+          "usage": "Informal speech in parts of Papua; local languages and individual usage differ across the region."
+        }
+      }
+    },
+    "sections": {
+      "landmarks": "LANDMARKS",
+      "cuisine": "LOCAL CUISINE",
+      "festivals": "FESTIVALS"
+    },
+    "regions": {
+      "eyebrow": "ACROSS THE ARCHIPELAGO",
+      "title": "Many islands, many ways of life",
+      "note": "Volcanic landscapes, coastal communities, and distinct local traditions give every region its own character.",
+      "items": {
+        "sumatra": {
+          "period": "WESTERN ISLANDS",
+          "name": "Lake Toba",
+          "description": "Volcanic Lake Toba surrounds Samosir Island, home to Batak Toba architecture and living heritage."
+        },
+        "java": {
+          "period": "CENTRAL JAVA",
+          "name": "Mount Bromo",
+          "description": "The Tengger highlands are known for a dramatic volcanic landscape and the traditions of communities who live among its peaks."
+        },
+        "sulawesi": {
+          "period": "SOUTH SULAWESI",
+          "name": "Tana Toraja",
+          "description": "Carved wooden Tongkonan houses and intricate community ceremonies make Toraja culture unmistakable."
+        },
+        "papua": {
+          "period": "EASTERN ISLANDS",
+          "name": "Raja Ampat",
+          "description": "Forest-covered limestone islets rise from clear seas in a remote island region celebrated for its marine life."
+        }
+      }
+    },
+    "landmarks": {
+      "borobudur": {
+        "name": "Borobudur",
+        "place": "Magelang, Central Java",
+        "alt": "A stone Buddha statue among bell-shaped stupas at Borobudur",
+        "description": "Built in the 8th and 9th centuries, Borobudur is a monumental Buddhist sanctuary arranged around a stepped stone mandala. Its carved reliefs and bell-shaped stupas tell stories of Buddhist teaching and pilgrimage."
+      },
+      "prambanan": {
+        "name": "Prambanan",
+        "place": "Yogyakarta and Central Java",
+        "alt": "The stone spires of Prambanan temple complex under a bright sky",
+        "description": "This 9th-century Hindu temple complex is famed for its soaring stone towers dedicated to Shiva, Vishnu, and Brahma. Its carved panels and temple courtyards preserve stories from the Ramayana."
+      },
+      "ulunDanu": {
+        "name": "Ulun Danu Beratan",
+        "place": "Lake Beratan, Bali",
+        "alt": "A Balinese temple complex standing beside the water of Lake Beratan",
+        "description": "Set beside Lake Beratan, this water temple is closely connected with the island's irrigation system and Subak rice-growing tradition. Its lakeside shrines are among Bali's most recognizable landmarks."
+      },
+      "tanahLot": {
+        "name": "Tanah Lot",
+        "place": "Tabanan, Bali",
+        "alt": "The sea temple of Tanah Lot standing on a rocky outcrop off Bali",
+        "description": "Built on a rocky outcrop along Bali's southwest coast, Tanah Lot is one of the island's best-known sea temples. Its setting is closely tied to Balinese coastal worship and is especially striking at sunset."
+      },
+      "tangkubanPerahu": {
+        "name": "Tangkuban Perahu",
+        "place": "West Bandung, West Java",
+        "alt": "The green volcanic slopes of Tangkuban Perahu beneath a cloudy sky",
+        "description": "This active stratovolcano rises north of Bandung and is known for its broad crater landscape. The mountain also features in local Sundanese legend and remains an important destination in West Java."
+      }
+    },
+    "cuisine": {
+      "nasiGoreng": {
+        "name": "Nasi Goreng",
+        "type": "Indonesian-style fried rice",
+        "alt": "A plate of nasi goreng topped with a fried egg and served with vegetables",
+        "description": "A much-loved everyday dish, nasi goreng brings cooked rice together with garlic, shallots, chili, and sweet soy sauce. It is often finished with an egg, fresh vegetables, and crisp crackers.",
+        "recipe": "Stir-fry garlic and shallots, add cooked rice with chili and kecap manis, then serve with a fried egg and crackers."
+      },
+      "sate": {
+        "name": "Sate",
+        "type": "Seasoned skewers, grilled over charcoal",
+        "alt": "Indonesian sate served with a rich peanut sauce",
+        "description": "Small pieces of meat or other ingredients are threaded onto skewers, seasoned, and grilled over glowing charcoal. Recipes vary across the islands, with peanut sauce and kecap-based marinades among the familiar accompaniments.",
+        "recipe": "Marinate bite-size pieces with garlic, coriander, and kecap manis, thread onto skewers, grill, and serve with peanut sauce."
+      },
+      "sotoAyam": {
+        "name": "Soto Ayam",
+        "type": "Fragrant chicken soup",
+        "alt": "A bowl of Indonesian soto with chicken and herbs",
+        "description": "This comforting chicken soup is known for a golden, turmeric-scented broth. Depending on the region, it may be served with rice or rice noodles, herbs, lime, and crisp shallots.",
+        "recipe": "Simmer chicken with turmeric, ginger, lemongrass, and garlic; shred the meat and serve the broth with rice, herbs, and lime."
+      },
+      "bakso": {
+        "name": "Bakso",
+        "type": "Meatball soup with noodles",
+        "alt": "A bowl of Indonesian bakso with noodles and chili sauce",
+        "description": "Bakso is a popular Indonesian street-food meal built around savory meatballs, often served in broth with noodles and condiments. Vendors and households make it in many regional styles.",
+        "recipe": "Serve meatballs in hot seasoned broth with noodles, greens, fried shallots, and chili or soy sauce to taste."
+      },
+      "rendang": {
+        "name": "Rendang",
+        "type": "Slow-cooked beef in spiced coconut milk",
+        "alt": "A close-up of rendang beef curry in a patterned bowl with red chilies",
+        "description": "Rendang comes from Minangkabau cooking in West Sumatra, where beef is simmered slowly with coconut milk and aromatic spices until richly coated. It is now enjoyed throughout Indonesia.",
+        "recipe": "Simmer beef with coconut milk, lemongrass, galangal, garlic, shallots, chili, and spices until tender and the sauce has reduced."
+      }
+    },
+    "festivals": {
+      "baliProcession": {
+        "name": "Balinese Temple Processions",
+        "place": "Bali",
+        "alt": "Balinese women in traditional dress carrying offerings during a procession",
+        "description": "Temple ceremonies and village processions bring communities together throughout the Balinese calendar. Participants carry carefully prepared offerings, while music, dress, and shared ritual express devotion and local identity."
+      },
+      "hudoq": {
+        "name": "Hudoq Dance",
+        "place": "East Kalimantan",
+        "alt": "Dayak performers in elaborate Hudoq masks and ceremonial costumes",
+        "description": "Among Dayak communities in East Kalimantan, masked Hudoq dances are performed in seasonal ceremonies connected with planting and harvest. The carved masks and rhythmic movement honor ancestral and agricultural traditions."
+      },
+      "barong": {
+        "name": "Barong Dance",
+        "place": "Bali",
+        "alt": "A performer wearing an ornate Barong mask during a Balinese dance",
+        "description": "This Balinese dance drama follows the Barong, a protective force often shown as a richly decorated creature. Music, expressive movement, and the story's opposing characters make the performance a vivid part of local cultural life."
+      },
+      "kecak": {
+        "name": "Kecak Dance",
+        "place": "Bali",
+        "alt": "A masked performer lifted by dancers during a Balinese Kecak performance",
+        "description": "Kecak is a Balinese performance known for its chorus of rhythmic vocal calls, expressive movement, and scenes drawn from the Ramayana. Performances are often staged outdoors at dusk, bringing the ensemble and story into focus."
+      },
+      "balineseDance": {
+        "name": "Balinese Dance Performance",
+        "place": "Bali",
+        "alt": "A Balinese dancer performing with a traditional ensemble",
+        "description": "Balinese dance brings together precise gestures, expressive eyes, intricate costume, and live gamelan music. Distinct forms are performed in temple ceremonies and on cultural stages, each with its own repertoire and setting."
+      }
+    }
+  },
+  "america": {
+      "eyebrow": "EXPLORE NORTH AMERICA",
+      "title": "America",
+      "intro": "A vast country shaped by regional voices, local traditions, and landscapes from coast to coast.",
+      "descriptionEyebrow": "A CLOSER LOOK AT THE UNITED STATES",
+      "descriptionTitle": "Many regions, many ways of life",
+      "pageDescription": "The United States is home to communities with diverse histories, languages, and traditions. Its regional character can be found in everything from city neighborhoods and national parks to local food and celebrations. English is widely spoken alongside Spanish, Indigenous languages, and many others.",
+      "flagAlt": "Flag of the United States",
+      "facts": {
+        "capital": {
+          "label": "Capital",
+          "value": "Washington, D.C."
+        },
+        "language": {
+          "label": "Languages",
+          "value": "English is most widely spoken"
+        },
+        "region": {
+          "label": "Region",
+          "value": "North America"
+        },
+        "states": {
+          "label": "States",
+          "value": "50 states"
+        }
+      },
+      "navigation": {
+        "pageTools": "America page tools",
+        "home": "Home",
+        "dialects": "Dialects",
+        "landmarkGallery": "American landmark gallery",
+        "previousLandmark": "Previous landmark",
+        "nextLandmark": "Next landmark",
+        "cuisineGallery": "American cuisine gallery",
+        "previousCuisine": "Previous dish",
+        "nextCuisine": "Next dish",
+        "festivalGallery": "American festivals and events",
+        "festivalPagination": "Choose a festival or event",
+        "showFestival": "Show {{name}}",
+        "previousFestival": "Previous event",
+        "nextFestival": "Next event"
+      },
+      "regions": {
+        "eyebrow": "ACROSS THE UNITED STATES",
+        "title": "One country, many regional stories",
+        "note": "Local landscapes, histories, and communities give every region its own character.",
+        "items": {
+          "northeast": {
+            "period": "THE NORTHEAST",
+            "name": "New York City",
+            "description": "A global city of distinct neighborhoods, busy streets, and communities from around the world."
+          },
+          "south": {
+            "period": "THE SOUTH",
+            "name": "New Orleans",
+            "description": "Creole and Cajun influences meet in the city's architecture, music, food, and celebrations."
+          },
+          "midwest": {
+            "period": "THE MIDWEST",
+            "name": "Chicago",
+            "description": "A lakeside city known for its striking skyline, architecture, and deep musical roots."
+          },
+          "pacific": {
+            "period": "THE PACIFIC",
+            "name": "Hawaiʻi",
+            "description": "The island chain's landscapes and living Native Hawaiian culture are distinct within the United States."
+          }
+        }
+      },
+      "sections": {
+        "landmarks": "LANDMARKS",
+        "cuisine": "FOOD & FLAVORS",
+        "festivals": "FESTIVALS & EVENTS"
+      },
+      "landmarks": {
+        "statueOfLiberty": {
+          "name": "Statue of Liberty",
+          "place": "New York Harbor, New York",
+          "alt": "The Statue of Liberty rising above New York Harbor",
+          "description": "The Statue of Liberty stands on Liberty Island in New York Harbor. A gift from France dedicated in 1886, it has become a widely recognized symbol of welcome and freedom."
+        },
+        "grandCanyon": {
+          "name": "Grand Canyon",
+          "place": "Arizona",
+          "alt": "Layered cliffs and the Colorado River in the Grand Canyon",
+          "description": "The Colorado River and its tributaries shaped this immense canyon over millions of years. Its layered rock, changing light, and many ecosystems make it one of the country's best-known natural landmarks."
+        },
+        "goldenGate": {
+          "name": "Golden Gate Bridge",
+          "place": "San Francisco, California",
+          "alt": "The Golden Gate Bridge spanning the water at San Francisco",
+          "description": "Opened in 1937, the Golden Gate Bridge crosses the entrance to San Francisco Bay. Its distinctive red-orange towers and setting among coastal hills have made it an enduring city landmark."
+        },
+        "yellowstone": {
+          "name": "Yellowstone National Park",
+          "place": "Wyoming, Montana, and Idaho",
+          "alt": "The vivid colors of Grand Prismatic Spring in Yellowstone",
+          "description": "Established in 1872, Yellowstone is known for geysers, hot springs, forests, and wildlife. The park spans parts of Wyoming, Montana, and Idaho and protects a remarkable volcanic landscape."
+        },
+        "mountRushmore": {
+          "name": "Mount Rushmore",
+          "place": "Black Hills, South Dakota",
+          "alt": "The presidential portraits carved into Mount Rushmore",
+          "description": "The four presidential portraits carved into the Black Hills are part of Mount Rushmore National Memorial. The site also sits within the ancestral homelands of the Lakota people, a history important to understanding the place."
+        }
+      },
+      "cuisine": {
+        "cheeseburger": {
+          "name": "Cheeseburger",
+          "type": "A familiar American diner favorite",
+          "alt": "A cheeseburger served with fries",
+          "description": "The cheeseburger became a familiar diner and cookout staple, with countless regional variations. Toppings range from simple cheese and pickles to local sauces and vegetables.",
+          "recipe": "Season a beef patty, sear it until cooked through, add cheese to melt, then serve on a toasted bun with your preferred toppings."
+        },
+        "barbecue": {
+          "name": "Barbecue Ribs",
+          "type": "Slow-cooked barbecue",
+          "alt": "Glazed barbecue ribs cooking over a grill",
+          "description": "Barbecue traditions vary widely across the country, especially in the South. Cooks use different woods, rubs, sauces, and methods, making each regional style distinct.",
+          "recipe": "Season ribs with a dry rub, cook them slowly until tender, and brush with barbecue sauce near the end."
+        },
+        "applePie": {
+          "name": "Apple Pie",
+          "type": "A classic baked dessert",
+          "alt": "A golden apple pie with a lattice crust",
+          "description": "Apple pie has roots in several food traditions and became a familiar dessert across the United States. Recipes differ by family and region, from the crust to the spices and serving style.",
+          "recipe": "Fill pastry with sliced apples, sugar, cinnamon, and a little lemon; cover with pastry and bake until the crust is golden."
+        },
+        "phillyCheesesteak": {
+          "name": "Philly Cheesesteak",
+          "type": "A Philadelphia steak sandwich",
+          "alt": "Philly cheesesteak with sliced beef, peppers, and melted cheese in a roll",
+          "description": "Thinly sliced beef and melted cheese fill a long roll; this version also includes peppers and onions. The sandwich is closely associated with Philadelphia, with variations in cheese and toppings.",
+          "recipe": "Sear thinly sliced beef with peppers and onions, melt provolone over the filling, and serve in a split roll."
+        },
+        "friedChicken": {
+          "name": "Southern Fried Chicken",
+          "type": "Crisp, seasoned comfort food",
+          "alt": "Crispy fried chicken served on a plate",
+          "description": "Fried chicken is enjoyed in many forms across the country. Southern traditions, especially those shaped by African American cooks, have had a lasting influence on its preparation and place at the table.",
+          "recipe": "Season chicken, coat it in seasoned flour, and fry carefully until crisp outside and fully cooked inside."
+        }
+      },
+      "festivals": {
+        "mardiGras": {
+          "name": "Mardi Gras",
+          "place": "New Orleans, Louisiana",
+          "alt": "Colorful Mardi Gras parade floats and costumes in New Orleans",
+          "description": "New Orleans Mardi Gras brings neighborhood krewes, music, costumes, and parades into the weeks before Lent. On parade days, decorated floats wind through the city as crowds gather to enjoy the music and celebration. Traditions vary among communities, with each parade reflecting its own history and style. Krewe balls and the tradition of catching throws from parade floats add to the season's festive spirit."
+        },
+        "fourthOfJuly": {
+          "name": "Independence Day",
+          "place": "Celebrated across the United States",
+          "alt": "Red and gold fireworks lighting up the night sky",
+          "description": "Observed on July 4, Independence Day marks the adoption of the Declaration of Independence in 1776. Communities celebrate in different ways, often with neighborhood gatherings, concerts, and public events. Fireworks are a familiar part of many celebrations, lighting up the sky after sunset. The holiday is also a time for friends and families to share meals and take part in local traditions."
+        },
+        "thanksgivingParade": {
+          "name": "Macy's Thanksgiving Day Parade",
+          "place": "New York City, New York",
+          "alt": "A large character balloon floating above a New York parade crowd",
+          "description": "New York City's annual parade features giant character balloons, floats, marching bands, and performers along the city's streets. Spectators line the route to watch the procession, while many others follow it on television. It is one of many local ways people mark Thanksgiving, a holiday with varied histories and family traditions. The parade has become a familiar tradition, bringing the city together before families gather for the holiday."
+        },
+        "burningMan": {
+          "name": "Burning Man",
+          "place": "Black Rock Desert, Nevada",
+          "alt": "Participants walking across the open playa at Burning Man",
+          "description": "Burning Man is a temporary gathering centered on participatory art, creative projects, and community in Nevada's Black Rock Desert. Participants help create a temporary city filled with large-scale artworks, performances, and collaborative projects. It is shaped by the people who build and contribute to the event. Many installations invite interaction, and participants are encouraged to leave no trace in the desert."
+        },
+        "coachella": {
+          "name": "Coachella",
+          "place": "Indio, California",
+          "alt": "A large art installation at an outdoor music festival",
+          "description": "The Coachella Valley Music and Arts Festival brings together live music, visual art, and large-scale installations each spring. Performances take place across multiple stages, with artists representing a wide range of musical styles. Its program spans genres and draws visitors from across the country and abroad, who explore the grounds, discover art installations, and share the festival experience throughout the day. Large-scale sculptures and immersive works turn the festival grounds into an open-air art experience."
+        }
+      },
+      "dialects": {
+        "eyebrow": "REGIONAL VOICES",
+        "title": "English across the United States",
+        "intro": "Explore a few regional English varieties and expressions. Speech varies within every region and between speakers.",
+        "listLabel": "Regional varieties of American English",
+        "listTitle": "Browse regional speech",
+        "groups": {
+          "northeast": "Northeastern United States",
+          "south": "The South & Appalachia",
+          "midwest": "Midwestern United States"
+        },
+        "exampleTitle": "An expression you might hear",
+        "listen": "Listen to this American English phrase",
+        "standardLabel": "In other words",
+        "meaningLabel": "Meaning",
+        "usageLabel": "Usage",
+        "note": "These are informal examples, not rules for everyone in a region. American English includes many accents and language varieties, shaped by community, history, and individual experience.",
+        "items": {
+          "newEngland": {
+            "name": "New England English",
+            "area": "New England",
+            "description": "New England includes several local speech patterns, and the region is not linguistically uniform. In parts of the area, \"wicked\" is used informally as an intensifier.",
+            "phrase": "That is wicked cold.",
+            "reading": "That is very cold.",
+            "standard": "That is very cold.",
+            "meaning": "It is extremely cold.",
+            "usage": "\"Wicked\" can intensify an adjective in casual speech in some New England communities."
+          },
+          "newYorkCity": {
+            "name": "New York City English",
+            "area": "New York City and nearby communities",
+            "description": "New York City English includes a range of accents and vocabulary. The phrase \"on line\" for waiting in a queue is familiar to many speakers in the city.",
+            "phrase": "I'm on line for the train.",
+            "reading": "I'm waiting in line for the train.",
+            "standard": "I'm waiting in line for the train.",
+            "meaning": "I am waiting my turn to board.",
+            "usage": "\"On line\" is a local alternative to \"in line\"; usage differs among New Yorkers."
+          },
+          "southern": {
+            "name": "Southern American English",
+            "area": "The American South",
+            "description": "Southern American English covers many varieties shaped by local histories and communities. \"Y'all\" is a widely used second-person plural pronoun in much of the region.",
+            "phrase": "Y'all are welcome here.",
+            "reading": "You all are welcome here.",
+            "standard": "You are all welcome here.",
+            "meaning": "Everyone in the group is welcome.",
+            "usage": "\"Y'all\" addresses more than one person and is used by speakers with varied backgrounds."
+          },
+          "appalachian": {
+            "name": "Appalachian English",
+            "area": "The Appalachian region",
+            "description": "Appalachian English is diverse and changes across communities and generations. Some speakers use double modals such as \"might could\" in informal conversation.",
+            "phrase": "I might could help.",
+            "reading": "I may be able to help.",
+            "standard": "I might be able to help.",
+            "meaning": "I may be able to offer help.",
+            "usage": "Double modals occur in some Appalachian and Southern speech; they are not used by everyone."
+          },
+          "midwestern": {
+            "name": "Midwestern English",
+            "area": "The Midwest",
+            "description": "The Midwest contains several English varieties rather than one single accent. Some speakers use \"ope\" as a brief, informal reaction when navigating around someone.",
+            "phrase": "Ope, let me get past you.",
+            "reading": "Excuse me, let me get past you.",
+            "standard": "Excuse me, let me get past you.",
+            "meaning": "A casual way to acknowledge someone while moving by.",
+            "usage": "\"Ope\" is a conversational interjection heard among some Midwestern speakers."
+        }
       }
     }
   }

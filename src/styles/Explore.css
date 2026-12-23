@@ -31,6 +31,12 @@ body:has(.explore-page) {
   margin: 12px 0;
 }
 
+.explore-heading .eyebrow {
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 4px;
+}
+
 .explore-heading p:not(.eyebrow) {
   color: #aab4bd;
   font-size: 15px;
@@ -88,5 +94,14 @@ body:has(.explore-page) {
 @media (max-width: 768px) {
   .explore-heading h1 {
     font-size: 30px;
+  }
+
+  .explore-heading .eyebrow {
+    font-size: 11px;
+    letter-spacing: 2.5px;
+  }
+
+  .explore-heading p:not(.eyebrow) {
+    font-size: 15px;
   }
 }

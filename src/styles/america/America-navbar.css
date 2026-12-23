@@ -1,0 +1,78 @@
+.america-navbar {
+  position: absolute;
+  z-index: 20;
+  inset: 0;
+  pointer-events: none;
+}
+
+.america-navbar .america-back-link,
+.america-navbar .america-language-switch,
+.america-navbar .america-tool-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #f5f1e8;
+  font-size: 14px;
+  text-decoration: none;
+  pointer-events: auto;
+}
+
+.america-navbar .america-back-link {
+  position: absolute;
+  top: 32px;
+  left: max(24px, 5%);
+}
+
+.america-navbar .america-quick-nav {
+  position: absolute;
+  top: 32px;
+  right: max(24px, 5%);
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  pointer-events: auto;
+}
+
+.america-navbar .america-language-switch {
+  gap: 8px;
+}
+
+.america-navbar svg {
+  flex-shrink: 0;
+  font-size: 16px;
+}
+
+.america-navbar .america-language-switch button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.america-navbar .america-language-switch button[aria-pressed="true"] {
+  font-weight: 700;
+}
+
+.america-navbar .america-back-link:hover,
+.america-navbar .america-language-switch button:hover,
+.america-navbar .america-tool-link:hover {
+  color: #d3dae0;
+}
+
+.america-navbar .america-tool-link[aria-current="page"] {
+  color: var(--america-sky);
+  font-weight: 700;
+}
+
+.america-navbar :focus-visible {
+  outline: 2px solid var(--america-sky);
+  outline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+  .america-navbar {
+    display: none;
+  }
+}

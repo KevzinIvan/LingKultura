@@ -1,0 +1,72 @@
+.indonesia-navbar {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  pointer-events: none;
+}
+
+.indonesia-back-link,
+.indonesia-language-switch,
+.indonesia-tool-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #f5f1e8;
+  font-size: 14px;
+  text-decoration: none;
+  pointer-events: auto;
+}
+
+.indonesia-back-link {
+  position: absolute;
+  top: 32px;
+  left: max(24px, 5%);
+}
+
+.indonesia-quick-nav {
+  position: absolute;
+  top: 32px;
+  right: max(24px, 5%);
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  pointer-events: auto;
+}
+
+.indonesia-language-switch {
+  gap: 8px;
+}
+
+.indonesia-navbar svg {
+  flex-shrink: 0;
+  font-size: 16px;
+}
+
+.indonesia-language-switch button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.indonesia-language-switch button[aria-pressed="true"] {
+  font-weight: 700;
+}
+
+.indonesia-navbar .indonesia-back-link:hover,
+.indonesia-navbar .indonesia-language-switch button:hover,
+.indonesia-navbar .indonesia-tool-link:hover {
+  color: #e5b3a1;
+}
+
+.indonesia-navbar :focus-visible {
+  outline: 2px solid var(--indonesia-gold);
+  outline-offset: 3px;
+}
+
+.indonesia-navbar .indonesia-tool-link[aria-current="page"] {
+  color: var(--indonesia-gold);
+  font-weight: 700;
+}

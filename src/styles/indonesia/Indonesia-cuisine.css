@@ -1,0 +1,55 @@
+.indonesia-cuisine {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+}
+
+.indonesia-cuisine .indonesia-story-copy {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.indonesia-cuisine .indonesia-story-gallery {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.indonesia-cuisine-type {
+  margin: -4px 0 18px;
+  color: var(--indonesia-terracotta);
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.indonesia-cuisine-recipe {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 24px;
+  padding: 16px;
+  border-radius: 8px;
+  background: #f1f4f8;
+  color: var(--indonesia-muted);
+}
+
+.indonesia-cuisine-recipe > svg {
+  flex: 0 0 auto;
+  margin-top: 3px;
+  color: var(--indonesia-terracotta);
+  font-size: 20px;
+}
+
+.indonesia-cuisine-recipe-label {
+  margin: 0 0 6px;
+  color: var(--indonesia-crimson);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.indonesia-cuisine-recipe-text {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.65;
+}

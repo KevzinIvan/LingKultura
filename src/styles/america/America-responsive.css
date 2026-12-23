@@ -1,0 +1,142 @@
+@media (max-width: 900px) {
+  .america-region-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .america-description {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding: 32px;
+  }
+
+  .america-flag-figure {
+    width: 180px;
+  }
+
+}
+
+@media (max-width: 700px) {
+  .america-summary {
+    min-height: 100svh;
+  }
+
+  .america-summary-inner {
+    width: min(100% - 32px, 1120px);
+    padding: 72px 0 24px;
+  }
+
+  .america-intro {
+    padding-bottom: 32px;
+  }
+
+  .america-intro h1 {
+    font-size: clamp(64px, 20vw, 92px);
+  }
+
+  .america-lead {
+    font-size: 17px;
+  }
+
+  .america-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .america-facts > div {
+    min-height: 92px;
+    padding: 16px 10px;
+  }
+
+  .america-facts > div:nth-child(2) {
+    border-right: 0;
+  }
+
+  .america-content {
+    width: min(100% - 32px, 90%);
+    padding-top: 56px;
+  }
+
+  .america-content > hr {
+    margin: 80px 0 48px;
+  }
+
+  .america-description {
+    gap: 24px;
+    padding: 26px;
+    border-radius: 20px;
+    font-size: 18px;
+  }
+
+  .america-description-heading h2 {
+    font-size: 32px;
+  }
+
+  .america-region-grid {
+    gap: 12px;
+  }
+
+  .america-region-card {
+    padding: 18px 14px;
+  }
+
+  .america-region-period {
+    margin-top: 16px;
+    font-size: 12px;
+  }
+
+  .america-region-card h3 {
+    font-size: 20px;
+  }
+
+  .america-region-description {
+    font-size: 16px;
+  }
+
+  .america-section-heading > p:last-child {
+    font-size: 16px;
+  }
+
+  .america-story-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding-top: 56px;
+  }
+
+  .america-story-gallery-first .america-story-gallery {
+    order: -1;
+  }
+
+  .america-story-gallery {
+    height: 520px;
+  }
+
+  .america-story-copy h2 {
+    font-size: clamp(36px, 12vw, 52px);
+  }
+
+  .america-story-description,
+  .america-festival-description {
+    font-size: 18px;
+  }
+
+  .america-story-section,
+  .america-regions,
+  .america-festivals {
+    padding-top: 56px;
+  }
+
+  .america-festival-heading {
+    margin-bottom: 24px;
+  }
+
+  .america-festival-track {
+    height: clamp(300px, 80vw, 420px);
+  }
+
+  .america-festival-copy {
+    margin-top: 24px;
+  }
+
+  .america-festival-copy h2 {
+    font-size: clamp(36px, 12vw, 52px);
+  }
+}

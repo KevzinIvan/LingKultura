@@ -38,20 +38,17 @@ function Home() {
         {/* 1. HERO + INTERACTIVE 3D GLOBE */}
         <section className="welcome-hero">
           <div className="welcome-copy">
-            <p className="eyebrow">EXPLORE THE WORLD</p>
+            <p className="eyebrow">{t('explorer.home.heroEyebrow')}</p>
             <h1>
-              Discover the World
+              {t('explorer.home.heroTitleLine1')}
               <br />
-              Beyond Words.
+              {t('explorer.home.heroTitleLine2')}
             </h1>
-            <p className="welcome-lead">
-              Explore different cultures, languages, and traditions
-              from around the world.
-            </p>
+            <p className="welcome-lead">{t('explorer.home.heroSubtitle')}</p>
 
             <div className="welcome-actions">
               <Link to="/explore" className="btn-primary">
-                Start Exploring
+                {t('explorer.home.heroCta')}
                 <FiArrowRight aria-hidden="true" />
               </Link>
             </div>
@@ -64,8 +61,8 @@ function Home() {
                 height={globeSize}
                 initialAltitude={globeSize < 420 ? 2.1 : 1.85}
                 zoomable={true}
-                minDistance={240}
-                maxDistance={670}
+                minDistance={340}
+                maxDistance={500}
               />
             </Suspense>
           </div>

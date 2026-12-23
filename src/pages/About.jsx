@@ -1,9 +1,11 @@
 import { useTranslation } from 'react-i18next'
 import {
   FiBookOpen,
+  FiCompass,
   FiGlobe,
   FiMap,
   FiRepeat,
+  FiTarget,
   FiUsers,
 } from 'react-icons/fi'
 import Navbar from '../components/Navbar'
@@ -22,7 +24,7 @@ const teamCreators = [
     name: 'Kevin Ivander Belva Carlen',
     role: 'Frontend & UI/UX',
     description:
-      'Shapes the interface and focuses on making CultureMap clear and enjoyable to use.',
+      'Shapes the interface and focuses on making LingKultura clear and enjoyable to use.',
   },
   {
     name: 'Aufa Atqol Atqiya',
@@ -34,6 +36,8 @@ const teamCreators = [
 
 function About() {
   const { t } = useTranslation()
+  const aboutTitle = t('explorer.about.title')
+  const lingkulturaIndex = aboutTitle.indexOf('LingKultura')
   const features = [
     {
       icon: FiGlobe,
@@ -62,7 +66,17 @@ function About() {
             <FiGlobe aria-hidden="true" />
             {t('explorer.about.badge')}
           </span>
-          <h1 id="about-title">{t('explorer.about.title')}</h1>
+          <h1 id="about-title">
+            {lingkulturaIndex === -1 ? (
+              aboutTitle
+            ) : (
+              <>
+                {aboutTitle.slice(0, lingkulturaIndex)}
+                <span>LingKultura</span>
+                {aboutTitle.slice(lingkulturaIndex + 'LingKultura'.length)}
+              </>
+            )}
+          </h1>
           <p>{t('explorer.about.subtitle')}</p>
         </section>
 
@@ -84,21 +98,45 @@ function About() {
           </div>
         </section>
 
+        <section className="about-pillars" aria-label={t('explorer.about.pillarsTitle')}>
+          <article className="about-pillar-card">
+            <span className="about-pillar-icon">
+              <FiCompass aria-hidden="true" />
+            </span>
+            <h2>{t('explorer.about.visionTitle')}</h2>
+            <p>{t('explorer.about.vision')}</p>
+          </article>
+          <article className="about-pillar-card">
+            <span className="about-pillar-icon">
+              <FiTarget aria-hidden="true" />
+            </span>
+            <h2>{t('explorer.about.missionTitle')}</h2>
+            <p>{t('explorer.about.mission')}</p>
+          </article>
+        </section>
+
         <section className="about-team" aria-labelledby="team-creators-title">
           <div className="about-section-heading">
             <FiUsers aria-hidden="true" />
             <h2 id="team-creators-title">{t('explorer.about.teamTitle')}</h2>
           </div>
+          <p className="about-team-subtitle">{t('explorer.about.teamSubtitle')}</p>
           <div className="about-team-grid">
             {teamCreators.map((member) => (
               <article className="about-team-card" key={member.name}>
+                <div className="about-team-avatar" aria-hidden="true" />
                 <h3>{member.name}</h3>
-                <p className="team-role">{member.role}</p>
-                <p>{member.description}</p>
+                <p className="about-team-role">{member.role}</p>
+                <p className="about-team-description">{member.description}</p>
               </article>
             ))}
           </div>
         </section>
+
+        <figure className="about-quote">
+          <blockquote>{t('explorer.about.quote')}</blockquote>
+          <figcaption>{t('explorer.about.quoteAttribution')}</figcaption>
+        </figure>
       </main>
 
       <Footer />

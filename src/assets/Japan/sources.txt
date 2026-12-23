@@ -1,14 +1,16 @@
-# Sumber Gambar - Halaman Jepang (CultureMap)
+# Sumber Gambar - Halaman Jepang (LingKultura)
 # Catatan: Nama file gambar di folder Japan sudah di-rename sehingga nama fotografer
-# dan ID/URL asli tidak tersimpan di nama file. Silakan lengkapi URL/fotografer
-# dari riwayat unduhan masing-masing jika diperlukan.
+# dan ID/URL foto asli tidak tersimpan. Tautan pencarian berikut membantu menemukan
+# kandidat foto yang sama, tetapi bukan tautan atribusi langsung; verifikasi sebelum
+# menggunakannya sebagai kredit fotografer.
 
 ================================================================================
 1. HERO / UMUM
 ================================================================================
 - ../Sakura.webp (src/assets/Sakura.webp)
   Penggunaan : Hero section background (Japan.css)
-  Sumber     : (belum tercatat — silakan lengkapi link/fotografer asli)
+  Sumber     : Unsplash (sesuai catatan proyek)
+  Pencarian  : https://unsplash.com/s/photos/japan-sakura-cherry-blossoms
 
 - Flag_of_Japan.svg.webp
   Penggunaan : Bendera Jepang (JapanDescription)
@@ -19,85 +21,104 @@
 ================================================================================
 - spring.webp
   Penggunaan : Musim Semi (Spring / 春)
-  Sumber     : (belum tercatat — silakan lengkapi link/fotografer asli)
+  Sumber     : Unsplash (sesuai catatan proyek)
+  Pencarian  : https://unsplash.com/s/photos/japan-spring-cherry-blossoms
 
 - summer.webp
   Penggunaan : Musim Panas (Summer / 夏)
-  Sumber     : (belum tercatat — silakan lengkapi link/fotografer asli)
+  Sumber     : Unsplash (sesuai catatan proyek)
+  Pencarian  : https://unsplash.com/s/photos/japan-summer-festival
 
 - autumn.webp
   Penggunaan : Musim Gugur (Autumn / 秋)
-  Sumber     : (belum tercatat — silakan lengkapi link/fotografer asli)
+  Sumber     : Unsplash (sesuai catatan proyek)
+  Pencarian  : https://unsplash.com/s/photos/japan-autumn-maple-leaves
 
 - winter.webp
   Penggunaan : Musim Dingin (Winter / 冬)
-  Sumber     : (belum tercatat — silakan lengkapi link/fotografer asli)
+  Sumber     : Unsplash (sesuai catatan proyek)
+  Pencarian  : https://unsplash.com/s/photos/japan-winter-snow
 
 ================================================================================
 3. LANDMARKS (src/assets/Japan/Landmarks/)
 ================================================================================
 - Mount-Fuji.webp
   Penggunaan : Mount Fuji (Yamanashi & Shizuoka)
-  Sumber     : (belum tercatat — silakan lengkapi link/fotografer asli)
+  Sumber     : Unsplash (sesuai catatan proyek)
+  Pencarian  : https://unsplash.com/s/photos/mount-fuji-japan
 
 - Asakusa.webp
   Penggunaan : Senso-ji Temple (Tokyo, Asakusa)
-  Sumber     : (belum tercatat — silakan lengkapi link/fotografer asli)
+  Sumber     : Unsplash (sesuai catatan proyek)
+  Pencarian  : https://unsplash.com/s/photos/sensoji-temple-asakusa-tokyo
 
 - Kyoto.webp
   Penggunaan : Yasaka Pagoda (Kyoto, Higashiyama)
-  Sumber     : (belum tercatat — silakan lengkapi link/fotografer asli)
+  Sumber     : Unsplash (sesuai catatan proyek)
+  Pencarian  : https://unsplash.com/s/photos/yasaka-pagoda-kyoto
 
 - Shibuya-Crossing.webp
   Penggunaan : Shibuya Crossing (Tokyo, Shibuya)
-  Sumber     : (belum tercatat — silakan lengkapi link/fotografer asli)
+  Sumber     : Unsplash (sesuai catatan proyek)
+  Pencarian  : https://unsplash.com/s/photos/shibuya-crossing-tokyo
 
 - Glico-Man.webp
   Penggunaan : Glico Running Man (Osaka, Dotonbori)
-  Sumber     : (belum tercatat — silakan lengkapi link/fotografer asli)
+  Sumber     : Unsplash (sesuai catatan proyek)
+  Pencarian  : https://unsplash.com/s/photos/glico-running-man-dotonbori-osaka
 
 ================================================================================
 4. CUISINE (src/assets/Japan/Cuisine/)
 ================================================================================
 - sushi.webp
   Penggunaan : Sushi
-  Sumber     : (belum tercatat — silakan lengkapi link/fotografer asli)
+  Sumber     : Unsplash (sesuai catatan proyek)
+  Pencarian  : https://unsplash.com/s/photos/japanese-sushi
 
 - ramen.webp
   Penggunaan : Ramen
-  Sumber     : (belum tercatat — silakan lengkapi link/fotografer asli)
+  Sumber     : Unsplash (sesuai catatan proyek)
+  Pencarian  : https://unsplash.com/s/photos/japanese-ramen
 
 - soba.webp
   Penggunaan : Soba
-  Sumber     : (belum tercatat — silakan lengkapi link/fotografer asli)
+  Sumber     : Unsplash (sesuai catatan proyek)
+  Pencarian  : https://unsplash.com/s/photos/japanese-soba-noodles
 
 - gyudon.webp
   Penggunaan : Gyudon
-  Sumber     : (belum tercatat — silakan lengkapi link/fotografer asli)
+  Sumber     : Unsplash (sesuai catatan proyek)
+  Pencarian  : https://unsplash.com/s/photos/gyudon
 
 - dango.webp
   Penggunaan : Dango
-  Sumber     : (belum tercatat — silakan lengkapi link/fotografer asli)
+  Sumber     : Unsplash (sesuai catatan proyek)
+  Pencarian  : https://unsplash.com/s/photos/japanese-dango
 
 ================================================================================
 5. FESTIVALS (src/assets/Japan/Festival/)
 ================================================================================
 - AomoriNebutaMatsuri.webp
   Penggunaan : Aomori Nebuta Matsuri (Aomori)
-  Sumber     : (belum tercatat — silakan lengkapi link/fotografer asli)
+  Sumber     : Unsplash (sesuai catatan proyek)
+  Pencarian  : https://unsplash.com/s/photos/aomori-nebuta-matsuri
 
 - GionMatsuri.webp
   Penggunaan : Gion Matsuri (Kyoto)
-  Sumber     : (belum tercatat — silakan lengkapi link/fotografer asli)
+  Sumber     : Unsplash (sesuai catatan proyek)
+  Pencarian  : https://unsplash.com/s/photos/gion-matsuri-kyoto
 
 - SanjaMatsuri.webp
   Penggunaan : Sanja Matsuri (Asakusa, Tokyo)
-  Sumber     : (belum tercatat — silakan lengkapi link/fotografer asli)
+  Sumber     : Unsplash (sesuai catatan proyek)
+  Pencarian  : https://unsplash.com/s/photos/sanja-matsuri-asakusa
 
 - TenjinMatsuri.webp
   Penggunaan : Tenjin Matsuri (Osaka)
-  Sumber     : (belum tercatat — silakan lengkapi link/fotografer asli)
+  Sumber     : Unsplash (sesuai catatan proyek)
+  Pencarian  : https://unsplash.com/s/photos/tenjin-matsuri-osaka
 
 - sumo.webp
   Penggunaan : Sumo (Tokyo)
-  Sumber     : (belum tercatat — silakan lengkapi link/fotografer asli)
+  Sumber     : Unsplash (sesuai catatan proyek)
+  Pencarian  : https://unsplash.com/s/photos/sumo-wrestling-japan

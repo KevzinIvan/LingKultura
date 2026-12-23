@@ -18,13 +18,19 @@ const KoreaLayout = lazy(() => import('./korea/KoreaLayout'))
 const Korea = lazy(() => import('./korea/Korea'))
 const KoreaDialects = lazy(() => import('./korea/KoreaDialects'))
 const JapanDialects = lazy(() => import('./japan/JapanDialects'))
+const IndonesiaLayout = lazy(() => import('./indonesia/IndonesiaLayout'))
+const Indonesia = lazy(() => import('./indonesia/Indonesia'))
+const IndonesiaDialects = lazy(() => import('./indonesia/IndonesiaDialects'))
+const AmericaLayout = lazy(() => import('./america/AmericaLayout'))
+const America = lazy(() => import('./america/America'))
+const AmericaDialects = lazy(() => import('./america/AmericaDialects'))
 
 function App() {
   return (
     <ExplorerProvider>
       <BrowserRouter>
         <ProfileModal />
-        <Suspense fallback={<div className="route-loading">Loading CultureMap…</div>}>
+        <Suspense fallback={<div className="route-loading">Loading LingKultura…</div>}>
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/missions" element={<Missions />} />
@@ -33,6 +39,14 @@ function App() {
             <Route path="/explore" element={<Explore />} />
             <Route path="/about" element={<About />} />
             <Route path="/country/japan" element={<Japan />} />
+            <Route path="/country/indonesia" element={<IndonesiaLayout />}>
+              <Route index element={<Indonesia />} />
+              <Route path="dialects" element={<IndonesiaDialects />} />
+            </Route>
+            <Route path="/country/america" element={<AmericaLayout />}>
+              <Route index element={<America />} />
+              <Route path="dialects" element={<AmericaDialects />} />
+            </Route>
             <Route path="/country/china" element={<ChinaLayout />}>
               <Route index element={<China />} />
               <Route path="dialects" element={<ChinaDialects />} />

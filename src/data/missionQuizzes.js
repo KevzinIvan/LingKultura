@@ -38,8 +38,8 @@ export const missionQuizzes = {
     {
       id: 'q3',
       prompt: {
-        en: 'Why does CultureMap group countries by continent on the Globe page?',
-        id: 'Mengapa CultureMap mengelompokkan negara berdasarkan benua di halaman Globe?',
+        en: 'Why does LingKultura group countries by continent on the Globe page?',
+        id: 'Mengapa LingKultura mengelompokkan negara berdasarkan benua di halaman Globe?',
       },
       options: {
         en: ['To hide all country information', 'To make navigation simpler and reduce visual clutter', 'To prevent zooming in', 'To increase file size'],
@@ -156,8 +156,8 @@ export const missionQuizzes = {
     {
       id: 'q2',
       prompt: {
-        en: 'Why does CultureMap save mission progress in localStorage?',
-        id: 'Mengapa CultureMap menyimpan progres misi di localStorage?',
+        en: 'Why does LingKultura save mission progress in localStorage?',
+        id: 'Mengapa LingKultura menyimpan progres misi di localStorage?',
       },
       options: {
         en: ['To send data to strangers', 'To keep user progress saved in the browser even without a backend or strong connection', 'To slow down page navigation', 'To delete completed stamps'],
@@ -603,6 +603,274 @@ export const missionQuizzes = {
       explanation: {
         en: 'Seoul showcases ancient royal heritage right next to vibrant contemporary life.',
         id: 'Seoul menampilkan warisan istana kuno berdampingan dengan dinamika kehidupan modern.',
+      },
+    },
+  ],
+
+  'lang-america-dialects': [
+    {
+      id: 'q1',
+      prompt: {
+        en: 'Which expression uses a New England English intensifier?',
+        id: 'Ungkapan mana yang menggunakan kata penguat dalam bahasa Inggris New England?',
+      },
+      options: {
+        en: ['That is wicked cold.', 'Y’all are welcome here.', 'I might could help.', 'Ope, let me get past you.'],
+        id: ['That is wicked cold.', 'Y’all are welcome here.', 'I might could help.', 'Ope, let me get past you.'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'In some New England communities, “wicked” informally means “very” before an adjective.',
+        id: 'Di sebagian komunitas New England, “wicked” secara informal berarti “sangat” sebelum kata sifat.',
+      },
+    },
+    {
+      id: 'q2',
+      prompt: {
+        en: 'In the New York City example “I’m on line for the train,” what does “on line” mean?',
+        id: 'Dalam contoh New York City “I’m on line for the train,” apa arti “on line”?',
+      },
+      options: {
+        en: ['Waiting in a queue', 'Using the internet', 'Boarding the wrong train', 'Walking beside the tracks'],
+        id: ['Sedang mengantre', 'Menggunakan internet', 'Naik kereta yang salah', 'Berjalan di samping rel'],
+      },
+      answer: 0,
+      explanation: {
+        en: '“On line” is a local alternative to “in line” for waiting in a queue.',
+        id: '“On line” merupakan ungkapan setempat yang berarti sedang mengantre, seperti “in line”.',
+      },
+    },
+    {
+      id: 'q3',
+      prompt: {
+        en: 'In the Southern English example, who does “y’all” refer to?',
+        id: 'Dalam contoh bahasa Inggris Selatan, siapa yang dimaksud dengan “y’all”?',
+      },
+      options: {
+        en: ['One person being addressed formally', 'A person who is absent', 'More than one person', 'A group of visitors from New England'],
+        id: ['Satu orang yang disapa secara formal', 'Seseorang yang tidak hadir', 'Lebih dari satu orang', 'Sekelompok pengunjung dari New England'],
+      },
+      answer: 2,
+      explanation: {
+        en: '“Y’all” is a second-person plural pronoun used by many speakers in the South.',
+        id: '“Y’all” adalah kata ganti orang kedua jamak yang digunakan banyak penutur di wilayah Selatan.',
+      },
+    },
+    {
+      id: 'q4',
+      prompt: {
+        en: 'What does the regional voices guide emphasize about these expressions?',
+        id: 'Apa yang ditekankan panduan ragam tutur daerah tentang ungkapan-ungkapan ini?',
+      },
+      options: {
+        en: ['They are informal examples and do not describe every speaker in a region.', 'Everyone in a region uses the same expressions.', 'They are required in formal writing.', 'They replace all other forms of English.'],
+        id: ['Contohnya bersifat informal dan tidak mewakili semua penutur di suatu wilayah.', 'Semua orang di suatu wilayah menggunakan ungkapan yang sama.', 'Ungkapan ini wajib digunakan dalam tulisan formal.', 'Ungkapan ini menggantikan semua ragam bahasa Inggris lain.'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Speech varies within every region and between speakers; the examples are not rules for everyone.',
+        id: 'Tuturan berbeda di dalam setiap wilayah dan antarpenutur; contoh tersebut bukan aturan bagi semua orang.',
+      },
+    },
+  ],
+
+  'lang-indonesia-regional-languages': [
+    {
+      id: 'q1',
+      prompt: {
+        en: 'What does the Sundanese greeting “Kumaha damang?” mean?',
+        id: 'Apa arti salam bahasa Sunda “Kumaha damang?”?',
+      },
+      options: {
+        en: ['How are you?', 'Please come in.', 'Thank you.', 'I have eaten.'],
+        id: ['Apa kabar?', 'Silakan masuk.', 'Terima kasih.', 'Saya sudah makan.'],
+      },
+      answer: 0,
+      explanation: {
+        en: '“Kumaha damang?” is a familiar Sundanese greeting meaning “How are you?”',
+        id: '“Kumaha damang?” adalah salam akrab dalam bahasa Sunda yang berarti “Apa kabar?”.',
+      },
+    },
+    {
+      id: 'q2',
+      prompt: {
+        en: 'Which Javanese expression is often used as a polite invitation or to say “go ahead”?',
+        id: 'Ungkapan bahasa Jawa mana yang sering digunakan untuk mempersilakan seseorang?',
+      },
+      options: {
+        en: ['Baa kaba?', 'Monggo.', 'Matur suksma.', 'Sa su makan.'],
+        id: ['Baa kaba?', 'Monggo.', 'Matur suksma.', 'Sa su makan.'],
+      },
+      answer: 1,
+      explanation: {
+        en: '“Monggo” is a polite Javanese expression used to invite someone to enter, sit, or proceed.',
+        id: '“Monggo” adalah ungkapan sopan dalam bahasa Jawa untuk mempersilakan seseorang masuk, duduk, atau melanjutkan.',
+      },
+    },
+    {
+      id: 'q3',
+      prompt: {
+        en: 'What is the standard Indonesian equivalent of Papuan Malay “Sa su makan”?',
+        id: 'Apa padanan bahasa Indonesia baku dari ungkapan Melayu Papua “Sa su makan”?',
+      },
+      options: {
+        en: ['Apa kabar?', 'Silakan.', 'Saya sudah makan.', 'Terima kasih.'],
+        id: ['Apa kabar?', 'Silakan.', 'Saya sudah makan.', 'Terima kasih.'],
+      },
+      answer: 2,
+      explanation: {
+        en: 'The guide gives “Saya sudah makan” as the standard Indonesian equivalent.',
+        id: 'Panduan tersebut memberikan “Saya sudah makan” sebagai padanan bahasa Indonesia baku.',
+      },
+    },
+    {
+      id: 'q4',
+      prompt: {
+        en: 'How does the guide describe the examples from Indonesia?',
+        id: 'Bagaimana panduan menjelaskan contoh-contoh bahasa dari Indonesia?',
+      },
+      options: {
+        en: ['They include distinct regional languages and local Malay varieties, not just dialects of standard Indonesian.', 'They are all forms of Javanese.', 'They are all formal versions of Indonesian.', 'They are identical across every island.'],
+        id: ['Contohnya mencakup bahasa daerah dan ragam Melayu setempat, bukan sekadar dialek bahasa Indonesia baku.', 'Semuanya merupakan ragam bahasa Jawa.', 'Semuanya adalah bentuk formal bahasa Indonesia.', 'Semuanya sama di setiap pulau.'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Indonesia is highly multilingual, and the examples represent several distinct regional languages and varieties.',
+        id: 'Indonesia memiliki keragaman bahasa yang tinggi; contoh-contohnya mewakili sejumlah bahasa dan ragam daerah yang berbeda.',
+      },
+    },
+  ],
+
+  'cult-america-festivals': [
+    {
+      id: 'q1',
+      prompt: {
+        en: 'Where is Mardi Gras celebrated in the country guide?',
+        id: 'Di mana Mardi Gras dirayakan menurut panduan negara?',
+      },
+      options: {
+        en: ['New Orleans, Louisiana', 'Indio, California', 'Black Rock Desert, Nevada', 'New York City, New York'],
+        id: ['New Orleans, Louisiana', 'Indio, California', 'Gurun Black Rock, Nevada', 'New York City, New York'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'The guide features New Orleans Mardi Gras, with neighborhood krewes, music, costumes, and parades.',
+        id: 'Panduan menampilkan Mardi Gras di New Orleans dengan krewe lingkungan, musik, kostum, dan parade.',
+      },
+    },
+    {
+      id: 'q2',
+      prompt: {
+        en: 'What does Independence Day on July 4 mark?',
+        id: 'Apa yang diperingati pada Hari Kemerdekaan tanggal 4 Juli?',
+      },
+      options: {
+        en: ['The adoption of the Declaration of Independence in 1776', 'The opening of the first national park', 'The end of the harvest season', 'The founding of New Orleans'],
+        id: ['Pengesahan Declaration of Independence pada 1776', 'Pembukaan taman nasional pertama', 'Akhir musim panen', 'Pendirian New Orleans'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Independence Day marks the adoption of the Declaration of Independence in 1776.',
+        id: 'Hari Kemerdekaan memperingati pengesahan Declaration of Independence pada 1776.',
+      },
+    },
+    {
+      id: 'q3',
+      prompt: {
+        en: 'What is central to the Burning Man gathering described in the guide?',
+        id: 'Apa yang menjadi bagian utama acara Burning Man dalam panduan?',
+      },
+      options: {
+        en: ['A formal parade of military bands', 'A temporary community centered on participatory art and creative projects', 'A regional harvest ceremony', 'A competition between historic landmarks'],
+        id: ['Parade formal dengan marching band militer', 'Komunitas sementara yang berpusat pada seni partisipatif dan proyek kreatif', 'Upacara panen daerah', 'Kompetisi landmark bersejarah'],
+      },
+      answer: 1,
+      explanation: {
+        en: 'Burning Man is described as a participatory art and community gathering in Nevada’s Black Rock Desert.',
+        id: 'Burning Man dijelaskan sebagai pertemuan komunitas dan seni partisipatif di Gurun Black Rock, Nevada.',
+      },
+    },
+    {
+      id: 'q4',
+      prompt: {
+        en: 'Which combination is part of the Coachella Valley Music and Arts Festival?',
+        id: 'Kombinasi apa yang menjadi bagian dari Coachella Valley Music and Arts Festival?',
+      },
+      options: {
+        en: ['Shrine rituals and river processions', 'A harvest ceremony and masked dances', 'A month-long temple celebration', 'Live music, visual art, and large-scale installations'],
+        id: ['Ritual kuil dan prosesi sungai', 'Upacara panen dan tari bertopeng', 'Perayaan kuil selama sebulan', 'Musik langsung, seni visual, dan instalasi berskala besar'],
+      },
+      answer: 3,
+      explanation: {
+        en: 'Coachella combines live music with visual art and large installations across its festival grounds.',
+        id: 'Coachella memadukan musik langsung dengan seni visual dan instalasi besar di area festival.',
+      },
+    },
+  ],
+
+  'cult-indonesia-heritage': [
+    {
+      id: 'q1',
+      prompt: {
+        en: 'What religious heritage is associated with Borobudur in the guide?',
+        id: 'Warisan agama apa yang dikaitkan dengan Borobudur dalam panduan?',
+      },
+      options: {
+        en: ['Hindu', 'Buddhist', 'Shinto', 'Christian'],
+        id: ['Hindu', 'Buddha', 'Shinto', 'Kristen'],
+      },
+      answer: 1,
+      explanation: {
+        en: 'Borobudur is described as a monumental Buddhist sanctuary with reliefs and bell-shaped stupas.',
+        id: 'Borobudur dijelaskan sebagai tempat suci Buddha dengan relief dan stupa berbentuk lonceng.',
+      },
+    },
+    {
+      id: 'q2',
+      prompt: {
+        en: 'Which deities are the Prambanan temple towers dedicated to?',
+        id: 'Untuk dewa-dewa siapa menara kompleks Candi Prambanan didedikasikan?',
+      },
+      options: {
+        en: ['Buddha, Dharma, and Sangha', 'Zeus, Hera, and Athena', 'Shiva, Vishnu, and Brahma', 'Amaterasu, Susanoo, and Tsukuyomi'],
+        id: ['Buddha, Dharma, dan Sangha', 'Zeus, Hera, dan Athena', 'Siwa, Wisnu, dan Brahma', 'Amaterasu, Susanoo, dan Tsukuyomi'],
+      },
+      answer: 2,
+      explanation: {
+        en: 'Prambanan is a Hindu temple complex with towers dedicated to Shiva, Vishnu, and Brahma.',
+        id: 'Prambanan adalah kompleks candi Hindu dengan menara yang didedikasikan untuk Siwa, Wisnu, dan Brahma.',
+      },
+    },
+    {
+      id: 'q3',
+      prompt: {
+        en: 'Which region is the Minangkabau dish rendang associated with?',
+        id: 'Wilayah mana yang dikaitkan dengan rendang dari tradisi Minangkabau?',
+      },
+      options: {
+        en: ['West Sumatra', 'East Kalimantan', 'Bali', 'Papua'],
+        id: ['Sumatra Barat', 'Kalimantan Timur', 'Bali', 'Papua'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Rendang comes from Minangkabau cooking in West Sumatra and is made by slowly simmering beef with coconut milk and spices.',
+        id: 'Rendang berasal dari masakan Minangkabau di Sumatra Barat dan dibuat dengan memasak daging sapi perlahan bersama santan dan rempah.',
+      },
+    },
+    {
+      id: 'q4',
+      prompt: {
+        en: 'What is a distinctive feature of the Balinese Kecak performance?',
+        id: 'Apa ciri khas pertunjukan Kecak dari Bali?',
+      },
+      options: {
+        en: ['A procession of decorated boats on the Okawa River', 'A masked harvest dance from East Kalimantan', 'A parade of giant character balloons', 'A chorus of rhythmic vocal calls and scenes from the Ramayana'],
+        id: ['Prosesi perahu berhias di Sungai Okawa', 'Tari panen bertopeng dari Kalimantan Timur', 'Parade balon karakter raksasa', 'Paduan seruan vokal ritmis dan adegan dari Ramayana'],
+      },
+      answer: 3,
+      explanation: {
+        en: 'Kecak is known for rhythmic vocal calls, expressive movement, and scenes drawn from the Ramayana.',
+        id: 'Kecak dikenal dengan seruan vokal ritmis, gerak ekspresif, dan adegan yang diambil dari Ramayana.',
       },
     },
   ],

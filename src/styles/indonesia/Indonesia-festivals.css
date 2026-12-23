@@ -1,0 +1,199 @@
+.indonesia-festivals {
+  padding: 72px 0 24px;
+}
+
+.indonesia-festival-heading {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.indonesia-festival-heading .indonesia-kicker {
+  font-size: clamp(20px, 2.4vw, 32px);
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.indonesia-festival-media {
+  position: relative;
+  width: min(100%, 900px);
+  margin: 0 auto;
+}
+
+.indonesia-festival-track {
+  position: relative;
+  height: clamp(320px, 46vw, 560px);
+  perspective: 1200px;
+  transform-style: preserve-3d;
+}
+
+.indonesia-festival-slide {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 70%;
+  height: 78%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  transform-style: preserve-3d;
+  transition:
+    transform 600ms ease,
+    opacity 600ms ease,
+    filter 600ms ease;
+}
+
+.indonesia-festival-slide[data-position="0"] {
+  z-index: 3;
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.indonesia-festival-slide[data-position="-1"] {
+  z-index: 2;
+  opacity: 0.75;
+  transform: translate(calc(-50% - 78%), -50%) scale(0.82) rotateY(16deg)
+    translateZ(-120px);
+}
+
+.indonesia-festival-slide[data-position="1"] {
+  z-index: 2;
+  opacity: 0.75;
+  transform: translate(calc(-50% + 78%), -50%) scale(0.82) rotateY(-16deg)
+    translateZ(-120px);
+}
+
+.indonesia-festival-slide[data-position="-2"],
+.indonesia-festival-slide[data-position="2"] {
+  z-index: 1;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, -50%) scale(0.65) translateZ(-240px);
+}
+
+.indonesia-festival-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+}
+
+.indonesia-festival-controls {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px;
+  pointer-events: none;
+}
+
+.indonesia-festival-controls button {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.92);
+  color: #101820;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.indonesia-festival-controls button:hover,
+.indonesia-festival-controls button:focus-visible {
+  background: var(--indonesia-crimson);
+  color: #fff;
+  outline: none;
+}
+
+.indonesia-festival-copy {
+  width: min(100%, 900px);
+  margin: 32px auto 0;
+  text-align: center;
+}
+
+.indonesia-festival-copy .indonesia-story-count {
+  margin: 0 0 12px;
+  color: var(--indonesia-crimson);
+  font-size: 13px;
+  letter-spacing: 3px;
+}
+
+.indonesia-festival-copy h2 {
+  margin: 12px 0;
+  color: #000;
+  font-size: clamp(32px, 4vw, 56px);
+  line-height: 1.05;
+  letter-spacing: -1px;
+}
+
+.indonesia-festival-copy .indonesia-story-place {
+  justify-content: center;
+  margin-top: 0;
+  color: var(--indonesia-crimson);
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.indonesia-festival-copy .indonesia-story-description {
+  margin-top: 20px;
+  color: #737c82;
+  font-size: 22px;
+  line-height: 1.75;
+}
+
+.indonesia-festival-pagination {
+  position: absolute;
+  right: 0;
+  bottom: 8px;
+  left: 0;
+  z-index: 5;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.indonesia-festival-pagination button {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #c8cdd1;
+  cursor: pointer;
+}
+
+.indonesia-festival-pagination button[aria-pressed="true"] {
+  background: var(--indonesia-crimson);
+}
+
+@media (max-width: 700px) {
+  .indonesia-festivals {
+    padding-top: 56px;
+  }
+
+  .indonesia-festival-heading {
+    margin-bottom: 24px;
+  }
+
+  .indonesia-festival-track {
+    height: clamp(300px, 80vw, 420px);
+  }
+
+  .indonesia-festival-copy {
+    margin-top: 24px;
+  }
+
+  .indonesia-festival-copy h2 {
+    font-size: clamp(36px, 12vw, 52px);
+  }
+
+  .indonesia-festival-copy .indonesia-story-description {
+    font-size: 18px;
+  }
+}

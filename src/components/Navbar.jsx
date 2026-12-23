@@ -29,8 +29,16 @@ function Navbar() {
   return (
     <header className="navbar">
       <div className="navbar-inner">
-        <NavLink to="/" className="logo" onClick={closeMenu}>
-          Culture<span>Map</span>
+        <NavLink
+          to="/"
+          className="logo"
+          aria-label="LingKultura"
+          onClick={closeMenu}
+        >
+          <img className="logo-mark" src="/favicon.svg" alt="" aria-hidden="true" />
+          <span className="logo-wordmark">
+            Ling<span>Kultura</span>
+          </span>
         </NavLink>
 
         <nav

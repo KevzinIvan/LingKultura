@@ -247,5 +247,506 @@
         "description": "Tenjin Matsuri berpusat di Kuil Osaka Tenmangu dan menghormati Sugawara Michizane, sosok yang dikaitkan dengan ilmu pengetahuan. Festival dimulai dengan ritual di kuil dan sungai, lalu dilanjutkan parade darat yang meriah dengan kuil portabel, musisi, penari, dan peserta berkostum tradisional. Pada malam 25 Juli, mikoshi dibawa ke atas perahu bercahaya di Sungai Okawa. Api unggun di atas perahu dan kembang api menutup perayaan."
       }
     }
-  }
-}
+  },
+  "indonesia": {
+      "eyebrow": "JELAJAHI ASIA TENGGARA",
+      "title": "Indonesia",
+      "intro": "Gugusan ribuan pulau dengan tradisi yang terus hidup, bentang alam menakjubkan, dan masyarakat yang beragam.",
+      "descriptionEyebrow": "MENGENAL INDONESIA LEBIH DEKAT",
+      "descriptionTitle": "Negeri yang dibentuk oleh pulau dan perjumpaan budaya",
+      "pageDescription": "Bahasa, kepercayaan, kuliner, dan kesenian di berbagai wilayah Indonesia mencerminkan sejarah panjang perjumpaan antarmasyarakat dan hubungan dengan laut. Dari dataran tinggi vulkanik dan candi bersejarah hingga desa pesisir, setiap pulau memiliki tradisi khas sekaligus rasa kebersamaan.",
+      "flagAlt": "Bendera Indonesia",
+      "facts": {
+        "capitalCity": {
+          "label": "Ibu Kota",
+          "value": "Jakarta"
+        },
+        "language": {
+          "label": "Bahasa",
+          "value": "Bahasa Indonesia dan ratusan bahasa daerah"
+        },
+        "region": {
+          "label": "Wilayah",
+          "value": "Asia Tenggara"
+        },
+        "majorIslands": {
+          "label": "Pulau-Pulau Utama",
+          "value": "Sumatra, Jawa, Kalimantan, Sulawesi, Papua"
+        }
+      },
+      "navigation": {
+        "pageTools": "Menu halaman Indonesia",
+        "home": "Beranda",
+        "landmarks": "Landmark",
+        "languageLabel": "Pilih bahasa",
+        "switchToEnglish": "Beralih ke bahasa Inggris",
+        "switchToIndonesian": "Beralih ke bahasa Indonesia",
+        "landmarkGallery": "Galeri landmark Indonesia",
+        "previousLandmark": "Landmark sebelumnya",
+        "nextLandmark": "Landmark berikutnya",
+        "cuisineGallery": "Galeri kuliner Indonesia",
+        "previousCuisine": "Hidangan sebelumnya",
+        "nextCuisine": "Hidangan berikutnya",
+        "shortRecipe": "Resep singkat",
+        "festivalGallery": "Festival dan pertunjukan Indonesia",
+        "showFestival": "Tampilkan {{name}}",
+        "previousFestival": "Tradisi sebelumnya",
+        "nextFestival": "Tradisi berikutnya"
+      },
+      "dialects": {
+        "eyebrow": "BAHASA DI SELURUH KEPULAUAN",
+        "title": "Ragam suara daerah",
+        "intro": "Bahasa Indonesia menyatukan masyarakat, sementara bahasa daerah dan cara tutur setempat menghadirkan bunyi serta ungkapan yang khas.",
+        "listLabel": "Ragam bahasa daerah",
+        "listTitle": "Jelajahi suara daerah",
+        "groups": {
+          "west": "Indonesia Barat",
+          "central": "Indonesia Tengah",
+          "east": "Indonesia Timur"
+        },
+        "exampleTitle": "Ungkapan yang perlu diketahui",
+        "listen": "Dengarkan contoh bahasa daerah",
+        "pronunciationLabel": "Catatan pelafalan",
+        "standardLabel": "Padanan bahasa Indonesia",
+        "meaningLabel": "Arti",
+        "usageLabel": "Konteks",
+        "note": "Indonesia memiliki keragaman bahasa yang tinggi. Contoh di halaman ini menampilkan bahasa daerah dan ragam Melayu setempat, bukan dialek dari bahasa Indonesia baku. Penggunaan dan pelafalannya berbeda-beda di setiap masyarakat.",
+        "items": {
+          "sundanese": {
+            "name": "Bahasa Sunda",
+            "area": "Jawa Barat",
+            "description": "Bahasa Sunda adalah bahasa Austronesia tersendiri yang banyak digunakan di Jawa Barat. Banyak penduduk juga berbicara bahasa Indonesia dan dapat beralih di antara keduanya dalam percakapan sehari-hari.",
+            "phrase": "Kumaha damang?",
+            "reading": "Ku-ma-ha da-mang",
+            "pronunciationGuide": "Akhiran \"ng\" pada \"damang\" dilafalkan sebagai satu bunyi, seperti pada kata \"senang\".",
+            "standard": "Apa kabar?",
+            "meaning": "Apa kabar?",
+            "usage": "Salam akrab dalam bahasa Sunda; bentuk yang tepat bergantung pada hubungan dan tingkat kesopanan."
+          },
+          "minangkabau": {
+            "name": "Bahasa Minangkabau",
+            "area": "Sumatra Barat",
+            "description": "Bahasa Minangkabau merupakan bahasa daerah Sumatra Barat dengan kosakata dan pola bunyinya sendiri. Bahasa ini sering terdengar berdampingan dengan bahasa Indonesia di rumah, pasar, dan kehidupan masyarakat.",
+            "phrase": "Baa kaba?",
+            "reading": "Baa ka-ba",
+            "pronunciationGuide": "Vokal pada \"baa\" sedikit dipanjangkan; pelafalan berbeda di berbagai wilayah penutur Minangkabau.",
+            "standard": "Apa kabar?",
+            "meaning": "Apa kabar?",
+            "usage": "Salam informal dalam bahasa Minangkabau; bentuk dan pelafalan setempat dapat berbeda."
+          },
+          "javanese": {
+            "name": "Bahasa Jawa",
+            "area": "Pulau Jawa",
+            "description": "Bahasa Jawa adalah bahasa daerah besar dengan tingkat tutur yang mencerminkan konteks sosial. Penuturnya umumnya menggunakan bahasa Jawa dan Indonesia, terkadang berganti di tengah percakapan.",
+            "phrase": "Monggo.",
+            "reading": "Mong-go",
+            "pronunciationGuide": "Ucapkan dua suku katanya dengan jelas; kata ini sering digunakan sebagai ajakan yang santun.",
+            "standard": "Silakan.",
+            "meaning": "Silakan; dipersilakan.",
+            "usage": "Ungkapan sopan dalam bahasa Jawa, misalnya untuk mempersilakan seseorang masuk, duduk, atau melanjutkan."
+          },
+          "balinese": {
+            "name": "Bahasa Bali",
+            "area": "Bali",
+            "description": "Bahasa Bali adalah bahasa daerah tersendiri dengan tingkat tutur yang dipengaruhi hubungan sosial dan konteks upacara. Bahasa ini digunakan berdampingan dengan bahasa Indonesia dalam kehidupan keluarga, desa, dan budaya di Bali.",
+            "phrase": "Matur suksma.",
+            "reading": "Ma-tur suks-ma",
+            "pronunciationGuide": "Ucapkan tiap suku kata dengan jelas; pelafalan dan tingkat tutur dapat berbeda menurut daerah.",
+            "standard": "Terima kasih.",
+            "meaning": "Terima kasih.",
+            "usage": "Ungkapan terima kasih yang sopan dalam bahasa Bali; tingkat formalitas menyesuaikan konteks."
+          },
+          "papuanMalay": {
+            "name": "Melayu Papua",
+            "area": "Papua",
+            "description": "Melayu Papua adalah ragam Melayu setempat yang digunakan sebagai bahasa penghubung di sebagian wilayah Papua. Ragam ini memiliki kosakata dan tata bahasa tersendiri dan berbeda dari bahasa Indonesia baku.",
+            "phrase": "Sa su makan.",
+            "reading": "Sa su ma-kan",
+            "pronunciationGuide": "\"Sa\" adalah kata ganti orang pertama dan \"su\" sering menandai tindakan yang telah selesai; bentuknya bervariasi secara lokal.",
+            "standard": "Saya sudah makan.",
+            "meaning": "Saya sudah makan.",
+            "usage": "Tuturan informal di sebagian wilayah Papua; bahasa daerah dan penggunaan tiap orang berbeda di seluruh kawasan."
+          }
+        }
+      },
+      "sections": {
+        "landmarks": "LANDMARK",
+        "cuisine": "KULINER DAERAH",
+        "festivals": "FESTIVAL"
+      },
+      "regions": {
+        "eyebrow": "MENJELAJAHI KEPULAUAN",
+        "title": "Banyak pulau, banyak cara hidup",
+        "note": "Bentang alam vulkanik, masyarakat pesisir, dan tradisi setempat memberi ciri khas pada setiap wilayah.",
+        "items": {
+          "sumatra": {
+            "period": "KEPULAUAN BARAT",
+            "name": "Danau Toba",
+            "description": "Danau vulkanik Toba mengelilingi Pulau Samosir, pusat budaya dan warisan Batak Toba."
+          },
+          "java": {
+            "period": "JAWA TENGAH",
+            "name": "Gunung Bromo",
+            "description": "Dataran tinggi Tengger dikenal dengan lanskap vulkaniknya yang dramatis dan tradisi masyarakat yang hidup di sekitarnya."
+          },
+          "sulawesi": {
+            "period": "SULAWESI SELATAN",
+            "name": "Tana Toraja",
+            "description": "Rumah Tongkonan dengan ukiran kayu dan upacara komunal yang kaya menjadikan budaya Toraja mudah dikenali."
+          },
+          "papua": {
+            "period": "KEPULAUAN TIMUR",
+            "name": "Raja Ampat",
+            "description": "Pulau-pulau kecil berbatu kapur yang diselimuti hutan muncul dari laut jernih di kawasan yang dikenal akan kehidupan baharinya."
+          }
+        }
+      },
+      "landmarks": {
+        "borobudur": {
+          "name": "Borobudur",
+          "place": "Magelang, Jawa Tengah",
+          "alt": "Patung Buddha batu di antara stupa berbentuk lonceng di Borobudur",
+          "description": "Borobudur dibangun pada abad ke-8 dan ke-9 sebagai tempat suci Buddha yang tersusun seperti mandala bertingkat. Relief batu dan stupa berbentuk loncengnya menceritakan ajaran Buddha dan perjalanan ziarah."
+        },
+        "prambanan": {
+          "name": "Prambanan",
+          "place": "Yogyakarta dan Jawa Tengah",
+          "alt": "Menara batu Candi Prambanan menjulang di bawah langit cerah",
+          "description": "Kompleks candi Hindu abad ke-9 ini terkenal dengan menara batu yang menjulang, dipersembahkan bagi Siwa, Wisnu, dan Brahma. Relief serta halaman candinya mengabadikan kisah Ramayana."
+        },
+        "ulunDanu": {
+          "name": "Ulun Danu Beratan",
+          "place": "Danau Beratan, Bali",
+          "alt": "Kompleks pura Bali berdiri di tepi Danau Beratan",
+          "description": "Pura air ini berdiri di tepi Danau Beratan dan berkaitan erat dengan sistem irigasi serta tradisi pertanian Subak di Bali. Pura-pura di tepi danau ini menjadi salah satu landmark Bali yang paling dikenal."
+        },
+        "tanahLot": {
+          "name": "Tanah Lot",
+          "place": "Tabanan, Bali",
+          "alt": "Pura laut Tanah Lot berdiri di atas batu karang di lepas pantai Bali",
+          "description": "Dibangun di atas batu karang di pesisir barat daya Bali, Tanah Lot merupakan salah satu pura laut paling dikenal di pulau ini. Letaknya berkaitan erat dengan pemujaan pesisir Bali dan tampak menawan saat matahari terbenam."
+        },
+        "tangkubanPerahu": {
+          "name": "Tangkuban Perahu",
+          "place": "Bandung Barat, Jawa Barat",
+          "alt": "Lereng hijau gunung berapi Tangkuban Perahu di bawah langit berawan",
+          "description": "Gunung berapi aktif ini menjulang di utara Bandung dan dikenal dengan bentang kawahnya yang luas. Gunung ini juga hadir dalam legenda Sunda dan menjadi tujuan penting di Jawa Barat."
+        }
+      },
+      "cuisine": {
+        "nasiGoreng": {
+          "name": "Nasi Goreng",
+          "type": "Nasi goreng khas Indonesia",
+          "alt": "Sepiring nasi goreng dengan telur mata sapi dan sayuran",
+          "description": "Hidangan sehari-hari yang digemari ini memadukan nasi dengan bawang putih, bawang merah, cabai, dan kecap manis. Nasi goreng sering disajikan dengan telur, sayuran segar, dan kerupuk.",
+          "recipe": "Tumis bawang putih dan bawang merah, masukkan nasi dengan cabai dan kecap manis, lalu sajikan dengan telur mata sapi dan kerupuk."
+        },
+        "sate": {
+          "name": "Sate",
+          "type": "Tusukan berbumbu yang dibakar",
+          "alt": "Sate Indonesia disajikan dengan saus kacang",
+          "description": "Potongan daging atau bahan lainnya ditusuk, dibumbui, lalu dibakar di atas arang. Setiap daerah memiliki racikan berbeda, dengan saus kacang dan bumbu kecap sebagai pelengkap yang populer.",
+          "recipe": "Bumbui potongan kecil dengan bawang putih, ketumbar, dan kecap manis, tusuk, bakar, lalu sajikan dengan saus kacang."
+        },
+        "sotoAyam": {
+          "name": "Soto Ayam",
+          "type": "Sup ayam berempah",
+          "alt": "Semangkuk soto Indonesia dengan ayam dan rempah segar",
+          "description": "Sup ayam yang menghangatkan ini dikenal dengan kuah kuning beraroma kunyit. Tergantung daerahnya, soto disajikan dengan nasi atau soun, rempah segar, jeruk nipis, dan bawang goreng.",
+          "recipe": "Rebus ayam bersama kunyit, jahe, serai, dan bawang putih; suwir dagingnya dan sajikan kuah dengan nasi, rempah, serta jeruk nipis."
+        },
+        "bakso": {
+          "name": "Bakso",
+          "type": "Sup bakso dengan mi",
+          "alt": "Semangkuk bakso Indonesia dengan mi dan sambal",
+          "description": "Bakso adalah hidangan kaki lima populer yang terdiri dari bakso gurih, biasanya disajikan dalam kuah bersama mi dan pelengkap. Penjual dan keluarga membuatnya dengan beragam gaya daerah.",
+          "recipe": "Sajikan bakso dalam kuah berbumbu panas bersama mi, sayuran, bawang goreng, serta sambal atau kecap sesuai selera."
+        },
+        "rendang": {
+          "name": "Rendang",
+          "type": "Daging sapi berbumbu santan yang dimasak perlahan",
+          "alt": "Rendang daging sapi dalam mangkuk bermotif dengan cabai merah",
+          "description": "Rendang berasal dari tradisi masakan Minangkabau di Sumatra Barat. Daging sapi dimasak perlahan bersama santan dan rempah hingga bumbunya meresap dan mengental. Kini rendang dinikmati di seluruh Indonesia.",
+          "recipe": "Masak daging sapi perlahan dengan santan, serai, lengkuas, bawang putih, bawang merah, cabai, dan rempah hingga empuk serta kuahnya mengental."
+        }
+      },
+      "festivals": {
+        "baliProcession": {
+          "name": "Prosesi Pura di Bali",
+          "place": "Bali",
+          "alt": "Perempuan Bali berpakaian tradisional membawa persembahan dalam sebuah prosesi",
+          "description": "Upacara pura dan prosesi desa mempertemukan masyarakat sepanjang kalender Bali. Peserta membawa persembahan yang disiapkan dengan saksama; musik, busana, dan ritual bersama mencerminkan keyakinan serta identitas setempat."
+        },
+        "hudoq": {
+          "name": "Tari Hudoq",
+          "place": "Kalimantan Timur",
+          "alt": "Penari Dayak mengenakan topeng dan busana upacara Hudoq yang rumit",
+          "description": "Di kalangan masyarakat Dayak Kalimantan Timur, tari bertopeng Hudoq ditampilkan dalam upacara musiman yang berkaitan dengan masa tanam dan panen. Topeng ukir dan gerak berirama mencerminkan tradisi leluhur serta pertanian."
+        },
+        "barong": {
+          "name": "Tari Barong",
+          "place": "Bali",
+          "alt": "Penari mengenakan topeng Barong berhias dalam sebuah pertunjukan tari Bali",
+          "description": "Drama tari Bali ini menampilkan Barong, sosok pelindung yang sering digambarkan sebagai makhluk berhias kaya. Musik, gerak ekspresif, dan tokoh-tokoh yang berlawanan menjadikan pertunjukan ini bagian penting dari kehidupan budaya setempat."
+        },
+        "kecak": {
+          "name": "Tari Kecak",
+          "place": "Bali",
+          "alt": "Penampil bertopeng diangkat oleh penari dalam pertunjukan Kecak Bali",
+          "description": "Kecak adalah pertunjukan Bali yang dikenal dengan paduan suara seruan berirama, gerakan ekspresif, dan kisah dari Ramayana. Pertunjukan sering digelar di ruang terbuka saat senja, menonjolkan ansambel dan ceritanya."
+        },
+        "balineseDance": {
+          "name": "Pertunjukan Tari Bali",
+          "place": "Bali",
+          "alt": "Penari Bali tampil bersama ansambel tradisional",
+          "description": "Tari Bali memadukan gerak tangan yang terperinci, ekspresi mata, busana rumit, dan musik gamelan. Beragam bentuk tari ditampilkan dalam upacara pura maupun panggung budaya, masing-masing dengan repertoar dan konteksnya sendiri."
+        }
+      }
+  },
+  "america": {
+        "eyebrow": "JELAJAHI AMERIKA UTARA",
+        "title": "Amerika",
+        "intro": "Negeri luas dengan suara daerah, tradisi setempat, dan bentang alam dari satu pesisir ke pesisir lain.",
+        "descriptionEyebrow": "MENGENAL AMERIKA SERIKAT LEBIH DEKAT",
+        "descriptionTitle": "Banyak wilayah, beragam cara hidup",
+        "pageDescription": "Amerika Serikat dihuni masyarakat dengan sejarah, bahasa, dan tradisi yang beragam. Karakter tiap wilayah terlihat di lingkungan perkotaan, taman nasional, makanan setempat, hingga perayaan. Bahasa Inggris digunakan secara luas bersama bahasa Spanyol, bahasa masyarakat adat, dan banyak bahasa lainnya.",
+        "flagAlt": "Bendera Amerika Serikat",
+        "facts": {
+          "capital": {
+            "label": "Ibu Kota",
+            "value": "Washington, D.C."
+          },
+          "language": {
+            "label": "Bahasa",
+            "value": "Bahasa Inggris paling banyak digunakan"
+          },
+          "region": {
+            "label": "Wilayah",
+            "value": "Amerika Utara"
+          },
+          "states": {
+            "label": "Negara Bagian",
+            "value": "50 negara bagian"
+          }
+        },
+        "navigation": {
+          "pageTools": "Menu halaman Amerika",
+          "home": "Beranda",
+          "dialects": "Ragam Bahasa",
+          "landmarkGallery": "Galeri landmark Amerika",
+          "previousLandmark": "Landmark sebelumnya",
+          "nextLandmark": "Landmark berikutnya",
+          "cuisineGallery": "Galeri kuliner Amerika",
+          "previousCuisine": "Hidangan sebelumnya",
+          "nextCuisine": "Hidangan berikutnya",
+          "festivalGallery": "Festival dan acara Amerika",
+          "festivalPagination": "Pilih festival atau acara",
+          "showFestival": "Tampilkan {{name}}",
+          "previousFestival": "Acara sebelumnya",
+          "nextFestival": "Acara berikutnya"
+        },
+        "regions": {
+          "eyebrow": "MENJELAJAHI AMERIKA SERIKAT",
+          "title": "Satu negeri, banyak cerita daerah",
+          "note": "Bentang alam, sejarah, dan masyarakat setempat membentuk karakter khas tiap wilayah.",
+          "items": {
+            "northeast": {
+              "period": "AMERIKA TIMUR LAUT",
+              "name": "Kota New York",
+              "description": "Kota global dengan lingkungan yang beragam, jalanan sibuk, dan masyarakat dari berbagai penjuru dunia."
+            },
+            "south": {
+              "period": "AMERIKA SELATAN",
+              "name": "New Orleans",
+              "description": "Pengaruh Kreol dan Cajun berpadu dalam arsitektur, musik, makanan, dan perayaan kota ini."
+            },
+            "midwest": {
+              "period": "WILAYAH MIDWEST",
+              "name": "Chicago",
+              "description": "Kota di tepi danau yang dikenal dengan cakrawala gedung, arsitektur, dan akar musik yang kuat."
+            },
+            "pacific": {
+              "period": "KEPULAUAN PASIFIK",
+              "name": "Hawaiʻi",
+              "description": "Bentang alam dan budaya asli Hawaiʻi yang terus hidup memiliki karakter tersendiri di Amerika Serikat."
+            }
+          }
+        },
+        "sections": {
+          "landmarks": "LANDMARK",
+          "cuisine": "KULINER",
+          "festivals": "FESTIVAL & ACARA"
+        },
+        "landmarks": {
+          "statueOfLiberty": {
+            "name": "Patung Liberty",
+            "place": "Pelabuhan New York, New York",
+            "alt": "Patung Liberty menjulang di atas Pelabuhan New York",
+            "description": "Patung Liberty berdiri di Pulau Liberty, Pelabuhan New York. Hadiah dari Prancis yang diresmikan pada 1886 ini telah menjadi lambang sambutan dan kebebasan yang dikenal luas."
+          },
+          "grandCanyon": {
+            "name": "Grand Canyon",
+            "place": "Arizona",
+            "alt": "Tebing berlapis dan Sungai Colorado di Grand Canyon",
+            "description": "Sungai Colorado dan anak-anak sungainya membentuk ngarai luas ini selama jutaan tahun. Lapisan batu, perubahan cahaya, dan beragam ekosistem menjadikannya salah satu bentang alam paling dikenal di negeri ini."
+          },
+          "goldenGate": {
+            "name": "Jembatan Golden Gate",
+            "place": "San Francisco, California",
+            "alt": "Jembatan Golden Gate membentang di perairan San Francisco",
+            "description": "Dibuka pada 1937, Jembatan Golden Gate melintasi pintu masuk Teluk San Francisco. Menaranya yang berwarna merah jingga dan lokasinya di antara perbukitan pesisir menjadikannya landmark kota yang ikonis."
+          },
+          "yellowstone": {
+            "name": "Taman Nasional Yellowstone",
+            "place": "Wyoming, Montana, dan Idaho",
+            "alt": "Warna-warni mata air Grand Prismatic di Yellowstone",
+            "description": "Didirikan pada 1872, Yellowstone dikenal dengan geyser, mata air panas, hutan, dan satwa liarnya. Taman ini mencakup wilayah Wyoming, Montana, dan Idaho serta melindungi bentang alam vulkanik yang istimewa."
+          },
+          "mountRushmore": {
+            "name": "Gunung Rushmore",
+            "place": "Black Hills, South Dakota",
+            "alt": "Wajah empat presiden terpahat di Gunung Rushmore",
+            "description": "Empat wajah presiden yang terpahat di kawasan Black Hills merupakan bagian dari Monumen Nasional Gunung Rushmore. Kawasan ini juga berada di tanah leluhur masyarakat Lakota, bagian penting dari sejarah tempat tersebut."
+          }
+        },
+        "cuisine": {
+          "cheeseburger": {
+            "name": "Burger Keju",
+            "type": "Hidangan favorit di diner Amerika",
+            "alt": "Burger keju disajikan dengan kentang goreng",
+            "description": "Burger keju menjadi hidangan yang akrab di diner dan acara panggang bersama, dengan banyak variasi daerah. Pelengkapnya beragam, dari keju dan acar hingga saus serta sayuran setempat.",
+            "recipe": "Bumbui patty daging sapi, panggang hingga matang, tambahkan keju sampai meleleh, lalu sajikan dalam roti panggang dengan pelengkap pilihan."
+          },
+          "barbecue": {
+            "name": "Iga Barbeku",
+            "type": "Barbeku yang dimasak perlahan",
+            "alt": "Iga barbeku berlapis saus dimasak di atas panggangan",
+            "description": "Tradisi barbeku berbeda-beda di seluruh negeri, terutama di wilayah Selatan. Jenis kayu, bumbu kering, saus, dan teknik memasaknya membuat tiap daerah memiliki gaya tersendiri.",
+            "recipe": "Lumuri iga dengan bumbu kering, masak perlahan hingga empuk, lalu olesi saus barbeku menjelang matang."
+          },
+          "applePie": {
+            "name": "Pai Apel",
+            "type": "Hidangan penutup panggang klasik",
+            "alt": "Pai apel keemasan dengan kulit berpola anyaman",
+            "description": "Pai apel berakar pada beragam tradisi kuliner dan menjadi hidangan penutup yang akrab di Amerika Serikat. Resepnya berbeda menurut keluarga dan daerah, mulai dari kulit pai, rempah, hingga cara penyajian.",
+            "recipe": "Isi kulit pai dengan irisan apel, gula, kayu manis, dan sedikit lemon; tutup dengan adonan lalu panggang hingga keemasan."
+          },
+          "phillyCheesesteak": {
+            "name": "Philly Cheesesteak",
+            "type": "Sandwich steak khas Philadelphia",
+            "alt": "Philly cheesesteak berisi irisan daging sapi, paprika, dan keju leleh dalam roti panjang",
+            "description": "Irisan tipis daging sapi dan keju leleh disajikan dalam roti panjang; versi ini juga memakai paprika dan bawang. Sandwich ini lekat dengan Philadelphia, dengan variasi jenis keju dan topping.",
+            "recipe": "Tumis irisan tipis daging sapi bersama paprika dan bawang, lelehkan keju provolone di atasnya, lalu sajikan dalam roti panjang."
+          },
+          "friedChicken": {
+            "name": "Ayam Goreng Selatan",
+            "type": "Hidangan rumahan berbumbu renyah",
+            "alt": "Ayam goreng renyah disajikan di atas piring",
+            "description": "Ayam goreng dinikmati dalam beragam bentuk di seluruh negeri. Tradisi wilayah Selatan, terutama yang dibentuk oleh juru masak Afrika-Amerika, berpengaruh besar pada cara memasak dan tempat hidangan ini di meja makan.",
+            "recipe": "Bumbui ayam, balut dengan tepung berbumbu, lalu goreng dengan hati-hati hingga renyah di luar dan matang sempurna di dalam."
+          }
+        },
+        "festivals": {
+          "mardiGras": {
+            "name": "Mardi Gras",
+            "place": "New Orleans, Louisiana",
+            "alt": "Kendaraan hias dan kostum warna-warni dalam parade Mardi Gras di New Orleans",
+            "description": "Mardi Gras di New Orleans menghadirkan kelompok krewes, musik, kostum, dan parade selama beberapa pekan menjelang masa Prapaskah. Pada hari parade, kendaraan hias melintasi kota sementara warga berkumpul untuk menikmati musik dan kemeriahannya. Tradisi tiap komunitas berbeda dan mencerminkan sejarah serta gaya masing-masing. Pesta krewe dan tradisi menangkap suvenir yang dilempar dari kendaraan hias turut menambah semarak perayaan."
+          },
+          "fourthOfJuly": {
+            "name": "Hari Kemerdekaan",
+            "place": "Dirayakan di seluruh Amerika Serikat",
+            "alt": "Kembang api merah dan keemasan menerangi langit malam",
+            "description": "Dirayakan setiap 4 Juli, Hari Kemerdekaan memperingati pengesahan Deklarasi Kemerdekaan pada 1776. Tiap komunitas merayakannya dengan cara berbeda, sering kali melalui pertemuan warga, konser, dan acara publik. Kembang api menjadi bagian dari banyak perayaan dan menerangi langit setelah matahari terbenam. Hari libur ini juga menjadi kesempatan untuk berkumpul bersama keluarga dan teman, menikmati hidangan, serta mengikuti tradisi setempat."
+          },
+          "thanksgivingParade": {
+            "name": "Parade Thanksgiving Macy's",
+            "place": "Kota New York, New York",
+            "alt": "Balon karakter besar melayang di atas kerumunan parade New York",
+            "description": "Parade tahunan di Kota New York ini menampilkan balon karakter raksasa, kendaraan hias, marching band, dan para penampil di sepanjang jalan kota. Penonton memadati rute parade, sementara banyak orang lainnya menyaksikannya melalui televisi. Acara ini merupakan salah satu cara setempat merayakan Thanksgiving, hari libur dengan sejarah dan tradisi keluarga yang beragam. Parade ini menjadi tradisi yang akrab dan mempertemukan warga sebelum keluarga berkumpul merayakan hari libur."
+          },
+          "burningMan": {
+            "name": "Burning Man",
+            "place": "Gurun Black Rock, Nevada",
+            "alt": "Peserta berjalan melintasi dataran terbuka di Burning Man",
+            "description": "Burning Man adalah pertemuan sementara yang berpusat pada seni partisipatif, proyek kreatif, dan kebersamaan di Gurun Black Rock, Nevada. Para peserta turut membangun sebuah kota sementara yang dipenuhi karya seni berskala besar, pertunjukan, dan proyek kolaboratif. Acara ini dibentuk oleh orang-orang yang membangun dan berkontribusi di dalamnya. Banyak instalasi mengajak pengunjung untuk berinteraksi, dan peserta didorong untuk tidak meninggalkan sampah di gurun."
+          },
+          "coachella": {
+            "name": "Coachella",
+            "place": "Indio, California",
+            "alt": "Instalasi seni besar di festival musik luar ruang",
+            "description": "Festival Musik dan Seni Coachella Valley memadukan musik langsung, seni visual, dan instalasi berskala besar setiap musim semi. Pertunjukan berlangsung di beberapa panggung dengan musisi dari beragam gaya musik. Programnya mencakup berbagai genre dan menarik pengunjung dari dalam maupun luar negeri, yang menjelajahi area festival, menikmati instalasi seni, dan berbagi pengalaman sepanjang hari. Patung besar dan karya imersif mengubah area festival menjadi ruang seni terbuka."
+          }
+        },
+        "dialects": {
+          "eyebrow": "RAGAM SUARA DAERAH",
+          "title": "Bahasa Inggris di Amerika Serikat",
+          "intro": "Kenali beberapa ragam bahasa Inggris daerah dan ungkapannya. Cara bicara berbeda di setiap wilayah maupun antarpenutur.",
+          "listLabel": "Ragam bahasa Inggris daerah di Amerika",
+          "listTitle": "Jelajahi ragam tutur",
+          "groups": {
+            "northeast": "Amerika Serikat Bagian Timur Laut",
+            "south": "Wilayah Selatan & Appalachia",
+            "midwest": "Amerika Serikat Bagian Midwest"
+          },
+          "exampleTitle": "Ungkapan yang mungkin terdengar",
+          "listen": "Dengarkan ungkapan bahasa Inggris Amerika",
+          "standardLabel": "Padanan ungkapan",
+          "meaningLabel": "Arti",
+          "usageLabel": "Penggunaan",
+          "note": "Contoh ini bersifat informal dan bukan aturan bagi semua orang di suatu wilayah. Bahasa Inggris Amerika mencakup banyak aksen dan ragam bahasa yang dibentuk oleh komunitas, sejarah, dan pengalaman tiap orang.",
+          "items": {
+            "newEngland": {
+              "name": "Bahasa Inggris New England",
+              "area": "New England",
+              "description": "New England memiliki beberapa pola tutur setempat dan tidak seragam secara linguistik. Di sebagian wilayah, \"wicked\" digunakan secara informal untuk memperkuat makna kata sifat.",
+              "phrase": "That is wicked cold.",
+              "reading": "That is very cold.",
+              "standard": "That is very cold.",
+              "meaning": "Cuacanya sangat dingin.",
+              "usage": "\"Wicked\" dapat memperkuat kata sifat dalam percakapan santai di sejumlah komunitas New England."
+            },
+            "newYorkCity": {
+              "name": "Bahasa Inggris Kota New York",
+              "area": "Kota New York dan sekitarnya",
+              "description": "Bahasa Inggris Kota New York mencakup beragam aksen dan kosakata. Ungkapan \"on line\" untuk mengantre dikenal oleh banyak penutur di kota ini.",
+              "phrase": "I'm on line for the train.",
+              "reading": "I'm waiting in line for the train.",
+              "standard": "I'm waiting in line for the train.",
+              "meaning": "Saya sedang mengantre untuk naik kereta.",
+              "usage": "\"On line\" merupakan alternatif lokal dari \"in line\"; penggunaannya berbeda di kalangan warga New York."
+            },
+            "southern": {
+              "name": "Bahasa Inggris Amerika Selatan",
+              "area": "Wilayah Selatan Amerika Serikat",
+              "description": "Bahasa Inggris Amerika Selatan mencakup banyak ragam yang dipengaruhi sejarah dan masyarakat setempat. \"Y'all\" adalah kata ganti orang kedua jamak yang banyak digunakan di wilayah ini.",
+              "phrase": "Y'all are welcome here.",
+              "reading": "You all are welcome here.",
+              "standard": "You are all welcome here.",
+              "meaning": "Semua orang dalam kelompok ini dipersilakan.",
+              "usage": "\"Y'all\" ditujukan kepada lebih dari satu orang dan digunakan oleh penutur dengan latar belakang beragam."
+            },
+            "appalachian": {
+              "name": "Bahasa Inggris Appalachia",
+              "area": "Wilayah Appalachia",
+              "description": "Bahasa Inggris Appalachia beragam dan berubah di antara komunitas maupun generasi. Sebagian penutur menggunakan dua kata kerja modal seperti \"might could\" dalam percakapan informal.",
+              "phrase": "I might could help.",
+              "reading": "I may be able to help.",
+              "standard": "I might be able to help.",
+              "meaning": "Saya mungkin bisa membantu.",
+              "usage": "Kata kerja modal ganda digunakan di sebagian tutur Appalachia dan Selatan, tetapi tidak oleh semua orang."
+            },
+            "midwestern": {
+              "name": "Bahasa Inggris Midwest",
+              "area": "Wilayah Midwest",
+              "description": "Midwest memiliki beberapa ragam bahasa Inggris, bukan satu aksen tunggal. Sebagian penutur memakai \"ope\" sebagai reaksi singkat dan informal saat berusaha melewati seseorang.",
+              "phrase": "Ope, let me get past you.",
+              "reading": "Excuse me, let me get past you.",
+              "standard": "Excuse me, let me get past you.",
+              "meaning": "Ungkapan santai saat meminta izin untuk lewat.",
+              "usage": "\"Ope\" adalah kata seru dalam percakapan yang terdengar di kalangan sebagian penutur Midwest."
+            }
+          }
+        }
+      }
+    }
