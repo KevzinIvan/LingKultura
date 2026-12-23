@@ -12,11 +12,11 @@ const dialectGroups = [
 ];
 
 const dialectAudio = {
-  seoul: "/audio/korean-dialects/seoul.mp3",
-  busan: "/audio/korean-dialects/busan.mp3",
-  jeolla: "/audio/korean-dialects/jeolla.mp3",
-  chungcheong: "/audio/korean-dialects/chungcheong.mp3",
-  jeju: "/audio/korean-dialects/jeju.mp3",
+  seoul: "audio/korean-dialects/seoul.mp3",
+  busan: "audio/korean-dialects/busan.mp3",
+  jeolla: "audio/korean-dialects/jeolla.mp3",
+  chungcheong: "audio/korean-dialects/chungcheong.mp3",
+  jeju: "audio/korean-dialects/jeju.mp3",
 };
 
 function KoreaDialects() {
@@ -24,7 +24,7 @@ function KoreaDialects() {
   const audioRef = useRef(null);
   const { t } = useTranslation();
   const selected = `korea.dialects.items.${selectedDialect}`;
-  const audioSource = dialectAudio[selectedDialect];
+  const audioSource = `${import.meta.env.BASE_URL}${dialectAudio[selectedDialect]}`;
 
   return (
     <main className="korea-content">

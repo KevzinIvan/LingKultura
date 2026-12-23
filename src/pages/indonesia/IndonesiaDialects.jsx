@@ -10,11 +10,11 @@ const dialectGroups = [
 ];
 
 const dialectAudio = {
-  sundanese: "/audio/indonesia-dialects/Sundanese.mp3",
-  minangkabau: "/audio/indonesia-dialects/Minangkabau.mp3",
-  javanese: "/audio/indonesia-dialects/Javanese.mp3",
-  balinese: "/audio/indonesia-dialects/Balinese.mp3",
-  papuanMalay: "/audio/indonesia-dialects/Papuan.mp3",
+  sundanese: "audio/indonesia-dialects/Sundanese.mp3",
+  minangkabau: "audio/indonesia-dialects/Minangkabau.mp3",
+  javanese: "audio/indonesia-dialects/Javanese.mp3",
+  balinese: "audio/indonesia-dialects/Balinese.mp3",
+  papuanMalay: "audio/indonesia-dialects/Papuan.mp3",
 };
 
 function IndonesiaDialects() {
@@ -22,7 +22,7 @@ function IndonesiaDialects() {
   const audioRef = useRef(null);
   const { t } = useTranslation();
   const selected = `indonesia.dialects.items.${selectedDialect}`;
-  const audioSource = dialectAudio[selectedDialect];
+  const audioSource = `${import.meta.env.BASE_URL}${dialectAudio[selectedDialect]}`;
 
   return (
     <main className="indonesia-content">

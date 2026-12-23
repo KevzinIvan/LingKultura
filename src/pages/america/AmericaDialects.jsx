@@ -10,11 +10,11 @@ const dialectGroups = [
 ];
 
 const dialectAudio = {
-  newEngland: "/audio/america-dialects/newengland.mp3",
-  newYorkCity: "/audio/america-dialects/newyorkcity.mp3",
-  southern: "/audio/america-dialects/southern.mp3",
-  appalachian: "/audio/america-dialects/appalachian.mp3",
-  midwestern: "/audio/america-dialects/midwestern.mp3",
+  newEngland: "audio/america-dialects/newengland.mp3",
+  newYorkCity: "audio/america-dialects/newyorkcity.mp3",
+  southern: "audio/america-dialects/southern.mp3",
+  appalachian: "audio/america-dialects/appalachian.mp3",
+  midwestern: "audio/america-dialects/midwestern.mp3",
 };
 
 
@@ -23,7 +23,7 @@ function AmericaDialects() {
   const audioRef = useRef(null);
   const { t } = useTranslation();
   const selected = `america.dialects.items.${selectedDialect}`;
-  const audioSource = dialectAudio[selectedDialect];
+  const audioSource = `${import.meta.env.BASE_URL}${dialectAudio[selectedDialect]}`;
 
   return (
     <main className="america-content">

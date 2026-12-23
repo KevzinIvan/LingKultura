@@ -15,11 +15,11 @@ const dialectGroups = [
 ];
 
 const dialectAudio = {
-  hokkaido: "/audio/japan-dialects/hokkaido.mp3",
-  tohoku: "/audio/japan-dialects/tohoku.mp3",
-  nagoya: "/audio/japan-dialects/nagoya.mp3",
-  kansai: "/audio/japan-dialects/kansai.mp3",
-  hakata: "/audio/japan-dialects/hakata.mp3",
+  hokkaido: "audio/japan-dialects/hokkaido.mp3",
+  tohoku: "audio/japan-dialects/tohoku.mp3",
+  nagoya: "audio/japan-dialects/nagoya.mp3",
+  kansai: "audio/japan-dialects/kansai.mp3",
+  hakata: "audio/japan-dialects/hakata.mp3",
 };
 
 function JapanDialects() {
@@ -27,7 +27,7 @@ function JapanDialects() {
   const audioRef = useRef(null);
   const { t } = useTranslation();
   const selected = `japan.dialects.items.${selectedDialect}`;
-  const audioSource = dialectAudio[selectedDialect];
+  const audioSource = `${import.meta.env.BASE_URL}${dialectAudio[selectedDialect]}`;
 
   return (
     <JapanPageScroll>

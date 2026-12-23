@@ -11,11 +11,11 @@ const dialectGroups = [
 ];
 
 const dialectAudio = {
-  beijing: "/audio/china-dialects/beijing.mp3",
-  dongbei: "/audio/china-dialects/northeastern.mp3",
-  shanghai: "/audio/china-dialects/shanghainese.mp3",
-  sichuan: "/audio/china-dialects/sichuanese.mp3",
-  cantonese: "/audio/china-dialects/cantonese.mp3",
+  beijing: "audio/china-dialects/beijing.mp3",
+  dongbei: "audio/china-dialects/northeastern.mp3",
+  shanghai: "audio/china-dialects/shanghainese.mp3",
+  sichuan: "audio/china-dialects/sichuanese.mp3",
+  cantonese: "audio/china-dialects/cantonese.mp3",
 };
 
 function ChinaDialects() {
@@ -23,7 +23,7 @@ function ChinaDialects() {
   const audioRef = useRef(null);
   const { t } = useTranslation();
   const selected = `china.dialects.items.${selectedDialect}`;
-  const audioSource = dialectAudio[selectedDialect];
+  const audioSource = `${import.meta.env.BASE_URL}${dialectAudio[selectedDialect]}`;
 
   return (
     <main className="china-content">
