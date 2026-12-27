@@ -35,7 +35,7 @@ const BrazilDialects = lazy(() => import('./brazil/BrazilDialects'))
 function App() {
   return (
     <ExplorerProvider>
-      <BrowserRouter basename="/LingKultura">
+      <BrowserRouter>
         <ProfileModal />
         <Suspense fallback={<div className="route-loading">Loading LingKultura…</div>}>
           <Routes>
