@@ -17,7 +17,7 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  color: #C4F36A;
+  color: #c4f36a;
   text-decoration: none;
   font-size: 14px;
   font-weight: 600;
@@ -103,7 +103,7 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  color: #C4F36A;
+  color: #c4f36a;
   text-decoration: none;
   font-size: 13px;
   font-weight: 600;
@@ -115,7 +115,7 @@
   text-underline-offset: 4px;
 }
 
-/* Editorial CultureMap Strip */
+/* Editorial LingKultura Strip */
 .atlas-strip {
   display: flex;
   align-items: center;
@@ -158,8 +158,8 @@
 }
 
 .atlas-countries a:hover {
-  color: #C4F36A;
-  border-color: #C4F36A;
+  color: #c4f36a;
+  border-color: #c4f36a;
 }
 
 .atlas-link {
@@ -169,7 +169,7 @@
   padding: 10px 16px;
   border-radius: 8px;
   border: 1px solid rgba(196, 243, 106, 0.4);
-  color: #C4F36A;
+  color: #c4f36a;
   text-decoration: none;
   font-size: 14px;
   font-weight: 600;
@@ -178,7 +178,7 @@
 }
 
 .atlas-link:hover {
-  background: #C4F36A;
+  background: #c4f36a;
   color: #101820;
 }
 

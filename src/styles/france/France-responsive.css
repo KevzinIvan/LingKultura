@@ -1,0 +1,147 @@
+@media (max-width: 900px) {
+  .france-description {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding: 28px;
+    border-radius: 20px;
+    font-size: 18px;
+  }
+
+  .france-description-copy h2 {
+    font-size: 32px;
+  }
+
+  .france-flag-figure {
+    width: 100%;
+    max-width: 360px;
+    transform: none;
+  }
+
+  .france-pillar-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .france-summary {
+    min-height: 100svh;
+  }
+
+  .france-summary-inner {
+    width: min(100% - 32px, 1120px);
+    padding: 72px 0 24px;
+  }
+
+  .france-navbar {
+    display: none;
+  }
+
+  .france-intro {
+    padding-bottom: 32px;
+  }
+
+  .france-intro h1 {
+    font-size: clamp(64px, 20vw, 92px);
+  }
+
+  .france-lead {
+    font-size: 17px;
+  }
+
+  .france-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .france-facts > div {
+    min-height: 92px;
+    padding: 16px 10px;
+  }
+
+  .france-facts > div:nth-child(2) {
+    border-right: 0;
+  }
+
+  .france-facts > div:nth-child(-n + 2) {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.19);
+  }
+
+  .france-content {
+    width: min(100% - 32px, 90%);
+    padding: 56px 0 80px;
+  }
+
+  .france-content > hr {
+    margin: 80px 0 48px;
+  }
+
+  .france-story-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding-top: 56px;
+  }
+
+  .france-story-gallery-first .france-story-gallery {
+    order: -1;
+  }
+
+  .france-story-copy h2 {
+    font-size: clamp(36px, 12vw, 52px);
+  }
+
+  .france-story-gallery {
+    width: 100%;
+    height: 520px;
+  }
+
+  .france-story-section,
+  .france-pillars,
+  .france-festivals {
+    padding-top: 56px;
+  }
+
+  .france-pillars-heading {
+    margin-bottom: 24px;
+  }
+
+  .france-pillars-heading > p:last-child {
+    font-size: 16px;
+  }
+
+  .france-pillar-grid {
+    gap: 12px;
+  }
+
+  .france-pillar-card {
+    padding: 18px 14px;
+  }
+
+  .france-pillar-category {
+    margin-top: 16px;
+    font-size: 12px;
+  }
+
+  .france-pillar-card h3 {
+    font-size: 20px;
+  }
+
+  .france-pillar-description {
+    font-size: 16px;
+  }
+
+  .france-story-description,
+  .france-festival-description {
+    font-size: 18px;
+  }
+
+  .france-festival-track {
+    height: clamp(300px, 80vw, 420px);
+  }
+
+  .france-festival-copy {
+    margin-top: 24px;
+  }
+
+  .france-festival-copy h2 {
+    font-size: clamp(36px, 12vw, 52px);
+  }
+}

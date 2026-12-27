@@ -1007,6 +1007,323 @@
       }
     }
   },
+  "france": {
+    "eyebrow": "A JOURNEY THROUGH FRANCE",
+    "title": "France",
+    "intro": "From Atlantic shores to Alpine peaks, discover the places, flavors, and voices that make France wonderfully varied.",
+    "scroll": "Scroll to discover",
+    "facts": {
+      "capital": { "label": "Capital", "value": "Paris" },
+      "language": { "label": "Official language", "value": "French" },
+      "region": { "label": "Region", "value": "Western Europe" },
+      "majorCities": { "label": "Major cities", "value": "Paris, Lyon, Marseille" }
+    },
+    "navigation": {
+      "pageTools": "France page navigation",
+      "home": "Home",
+      "dialects": "Dialects",
+      "landmarkGallery": "French landmarks gallery",
+      "previousLandmark": "Previous landmark",
+      "nextLandmark": "Next landmark",
+      "cuisineGallery": "French cuisine gallery",
+      "previousCuisine": "Previous dish",
+      "nextCuisine": "Next dish",
+      "festivalGallery": "French festivals gallery",
+      "festivalPagination": "Choose a French festival",
+      "showFestival": "Show {{name}}",
+      "previousFestival": "Previous festival",
+      "nextFestival": "Next festival",
+      "switchToEnglish": "Switch to English",
+      "switchToFrench": "Switch to French"
+    },
+    "sections": {
+      "landmarks": "POINTS DE REPÈRE — LANDMARKS",
+      "cuisine": "CUISINE",
+      "festivals": "FÊTES — FESTIVALS"
+    },
+    "description": {
+      "eyebrow": "A CLOSER LOOK",
+      "title": "One country, many local identities",
+      "copy": "France's landscapes and histories shift from the Atlantic coast to the Alps and the Mediterranean. French is the national official language, while regional languages and varieties such as Breton, Occitan, Norman, Picard, Alsatian, and Corsican carry distinct local histories. Provençal is one variety of Occitan. Food, architecture, and festivals add their own regional character.",
+      "flagAlt": "The blue, white, and red flag of France",
+      "dialectLink": "Explore regional languages and ways of speaking"
+    },
+    "pillars": {
+      "eyebrow": "A LIVING CULTURE",
+      "title": "Pillars of French culture",
+      "note": "Explore the traditions, places, and creative expressions that shape everyday life across France.",
+      "items": {
+        "cuisine": {
+          "category": "CUISINE",
+          "name": "Food & conviviality",
+          "description": "Regional ingredients, neighborhood markets, and long meals make food a cherished part of French daily life."
+        },
+        "artArchitecture": {
+          "category": "ART & ARCHITECTURE",
+          "name": "A layered heritage",
+          "description": "From Gothic cathedrals to modern museums, France's buildings and collections reflect centuries of changing ideas."
+        },
+        "fashionLanguage": {
+          "category": "FASHION & LANGUAGE",
+          "name": "Style and expression",
+          "description": "Fashion, literature, and a rich range of local voices all contribute to France's evolving cultural identity."
+        },
+        "festivals": {
+          "category": "FESTIVALS",
+          "name": "Culture in public",
+          "description": "Music, film, and local celebrations bring people together in public squares, streets, and cultural venues."
+        }
+      }
+    },
+    "landmarks": {
+      "eiffelTower": {
+        "name": "Eiffel Tower",
+        "subtitle": "TOUR EIFFEL · PARIS ICON",
+        "place": "Paris",
+        "alt": "The Eiffel Tower rising above Paris",
+        "description": "Built for the 1889 Exposition Universelle, the Eiffel Tower became one of Paris's best-known landmarks and a symbol of modern engineering."
+      },
+      "louvre": {
+        "name": "Louvre Museum",
+        "subtitle": "MUSÉE DU LOUVRE · FORMER ROYAL PALACE",
+        "place": "Paris",
+        "alt": "The Louvre Museum in Paris",
+        "description": "Once a royal palace, the Louvre is now a major museum whose collections span many eras and cultures. Its glass pyramid, added in 1989, marks the museum's central entrance."
+      },
+      "montSaintMichel": {
+        "name": "Mont-Saint-Michel",
+        "subtitle": "ABBAYE DU MONT · NORMANDY'S TIDAL ISLAND",
+        "place": "Normandy",
+        "alt": "Mont-Saint-Michel abbey above its surrounding tidal bay",
+        "description": "This tidal island is crowned by a medieval abbey. The bay's dramatic tides and the winding village streets make the site a singular part of Normandy's heritage."
+      },
+      "versailles": {
+        "name": "Palace of Versailles",
+        "subtitle": "CHÂTEAU DE VERSAILLES · ROYAL ESTATE",
+        "place": "Versailles, Île-de-France",
+        "alt": "The Palace of Versailles and its formal gardens",
+        "description": "Expanded under Louis XIV, the palace and gardens became a center of royal power. Today, Versailles is a museum and a UNESCO World Heritage Site."
+      },
+      "notreDame": {
+        "name": "Notre-Dame Cathedral of Paris",
+        "subtitle": "CATHÉDRALE NOTRE-DAME DE PARIS · GOTHIC MASTERPIECE",
+        "place": "Île de la Cité, Paris",
+        "alt": "Notre-Dame Cathedral rising above the Île de la Cité in Paris",
+        "description": "The medieval cathedral on Île de la Cité is a major work of Gothic architecture. After the 2019 fire, restoration led to its reopening in December 2024."
+      }
+    },
+    "cuisine": {
+      "detailLabel": "AT A GLANCE",
+      "croissant": {
+        "name": "Croissant",
+        "type": "VIENNOISERIE · A BAKERY CLASSIC",
+        "alt": "A golden croissant with crisp, flaky layers",
+        "description": "Its buttery, laminated layers make the croissant a familiar sight in French bakeries. It is often enjoyed at breakfast, plain or alongside coffee.",
+        "detail": "Flaky pastry · commonly served at breakfast"
+      },
+      "baguette": {
+        "name": "Baguette",
+        "type": "PAIN QUOTIDIEN · EVERYDAY BREAD",
+        "alt": "A fresh baguette with a golden crust",
+        "description": "With its crisp crust and airy crumb, the baguette is part of everyday food culture, from a quick bakery stop to bread shared at the table.",
+        "detail": "Crusty loaf · baked in many local styles"
+      },
+      "ratatouille": {
+        "name": "Ratatouille",
+        "type": "SPÉCIALITÉ PROVENÇALE · VEGETABLE DISH",
+        "alt": "A colorful serving of ratatouille with vegetables",
+        "description": "This Provençal dish brings together vegetables such as tomatoes, eggplant, zucchini, and peppers with olive oil and herbs. Recipes and ways of cooking it vary.",
+        "detail": "Tomatoes · eggplant · zucchini · herbs"
+      },
+      "cremeBrulee": {
+        "name": "Crème brûlée",
+        "type": "CLASSIC DESSERT · CARAMELIZED CUSTARD",
+        "alt": "Crème brûlée with a crisp caramelized sugar top",
+        "description": "This baked custard is finished with a thin layer of caramelized sugar, cracked with a spoon just before eating.",
+        "detail": "Vanilla custard · crisp caramelized sugar"
+      },
+      "macarons": {
+        "name": "Macarons",
+        "type": "PÂTISSERIE PARISIENNE · ALMOND PASTRY",
+        "alt": "Colorful French macarons arranged in a row",
+        "description": "Two light almond meringue shells sandwich ganache, buttercream, or jam. This colorful pastry appears in patisseries across France, with flavors that vary by maker.",
+        "detail": "Almond meringue · ganache or buttercream filling"
+      }
+    },
+    "festivals": {
+      "items": {
+        "bastilleDay": {
+          "name": "France's National Day",
+          "place": "14 July · celebrated nationwide",
+          "alt": "A crowd celebrating beneath the French tricolor flag",
+          "description": "France's National Day is marked by ceremonies, public gatherings, concerts, and fireworks. Paris hosts a major military parade, while towns and neighborhoods hold their own celebrations."
+        },
+        "niceCarnival": {
+          "name": "Nice Carnival",
+          "place": "Nice · winter",
+          "alt": "A colorful carnival parade in Nice",
+          "description": "One of the Riviera's best-known winter events, Nice Carnival brings parades, elaborate floats, and flower-themed celebrations to the city."
+        },
+        "cannesFilmFestival": {
+          "name": "Cannes Film Festival",
+          "place": "Cannes · May",
+          "alt": "The red carpet prepared for a premiere at the Cannes Film Festival",
+          "description": "Founded in 1946, this international film festival brings filmmakers and audiences to the French Riviera each May for premieres, screenings, and awards."
+        },
+        "feteDeLaMusique": {
+          "name": "Fête de la Musique",
+          "place": "21 June · celebrated nationwide",
+          "alt": "Musicians performing at an outdoor music festival in France",
+          "description": "Held on the summer solstice, this music celebration fills streets and public spaces with free performances by amateur and professional musicians. It began in France in 1982."
+        },
+        "beaujolaisNouveau": {
+          "name": "Beaujolais Nouveau",
+          "place": "Beaujolais · third Thursday in November",
+          "alt": "People raising glasses of red wine at a gathering",
+          "description": "This annual release celebrates the first wine of the Beaujolais harvest. Tastings and gatherings take place in the region and beyond, usually on the third Thursday of November."
+        }
+      }
+    },
+    "dialects": {
+      "eyebrow": "REGIONAL VOICES",
+      "title": "Languages and ways of speaking",
+      "intro": "Explore a few of the historic languages and regional varieties found in France. The word “dialect” does not describe all of them: several are distinct languages with their own histories.",
+      "listLabel": "Languages and varieties of France",
+      "listTitle": "Browse regional voices",
+      "regions": {
+        "parisAndNorth": "Paris & the north",
+        "east": "Eastern France",
+        "west": "Western France",
+        "southAndCorsica": "Southern France & Corsica"
+      },
+      "classificationLabel": "Classification",
+      "exampleTitle": "A useful expression",
+      "originalScriptLabel": "Phrase as written",
+      "pronunciationLabel": "Pronunciation guide",
+      "englishLabel": "English translation",
+      "standardLabel": "Equivalent in standard French",
+      "meaningLabel": "Meaning",
+      "usageLabel": "Where it is used",
+      "listen": "Hear the phrase",
+      "note": "French is the national official language. Regional languages have their own histories and are not all dialects of French. Classification and everyday use can vary by community and speaker.",
+      "audioNote": "These recordings illustrate the expressions; pronunciation may vary across local communities.",
+      "audioError": "This audio recording could not be played. Please try again.",
+      "items": {
+        "parisianFrench": {
+          "name": "Parisian French",
+          "area": "Paris & Île-de-France",
+          "classification": "Regional variety of French",
+          "description": "Parisian French is a regional way of speaking French, shaped by the capital's history and its diverse communities. It is a variety of French, not a separate regional language.",
+          "phrase": "Ça va ?",
+          "reading": "/sa va/",
+          "pronunciationGuide": "Say “sa va,” with two short, even syllables.",
+          "english": "How are you? / Are you okay?",
+          "standard": "Comment ça va ?",
+          "meaning": "A friendly check-in that can also mean “I'm fine” when used as a reply.",
+          "usage": "Common in informal conversation throughout France.",
+          "speechLanguage": "fr-FR"
+        },
+        "norman": {
+          "name": "Norman",
+          "area": "Normandy",
+          "classification": "Langue d'oïl · regional Romance language",
+          "description": "Norman is a historic langue d'oïl of Normandy, with local varieties and a long written tradition. It is distinct from standard French, though French has strongly influenced its use.",
+          "phrase": "Boujou",
+          "reading": "/bu.ʒu/",
+          "pronunciationGuide": "Approximately “boo-zhoo”; the final sound is like the “s” in “measure.”",
+          "english": "Hello",
+          "standard": "Bonjour",
+          "meaning": "A familiar regional greeting.",
+          "usage": "Used as an informal greeting in parts of Normandy; spelling and pronunciation vary locally.",
+          "speechLanguage": "fr-FR"
+        },
+        "picard": {
+          "name": "Picard",
+          "area": "Hauts-de-France",
+          "classification": "Langue d'oïl · regional Romance language",
+          "description": "Picard is a historic langue d'oïl spoken in northern France and neighboring Belgium. Its regional forms are distinct from standard French and continue in cultural and community use.",
+          "phrase": "Ch'est biau",
+          "reading": "/ʃɛ bjo/",
+          "pronunciationGuide": "Approximately “shè byo”; the final vowel glides toward “yo.”",
+          "english": "It's beautiful",
+          "standard": "C'est beau",
+          "meaning": "A short expression of appreciation.",
+          "usage": "A representative phrase from Picard; exact forms differ across the region.",
+          "speechLanguage": "fr-FR"
+        },
+        "alsatian": {
+          "name": "Alsatian",
+          "area": "Alsace",
+          "classification": "Germanic · Alemannic and Franconian varieties",
+          "description": "Alsatian is a broad name for Upper German varieties historically spoken in Alsace. It is linguistically distinct from French, and everyday use varies between generations and communities.",
+          "phrase": "Güete Morge",
+          "reading": "/ˈɡyːtə ˈmɔʁɡə/",
+          "pronunciationGuide": "A close guide is “GUE-te MOR-ge”; sounds differ across Alsatian varieties.",
+          "english": "Good morning",
+          "standard": "Bonjour",
+          "meaning": "A morning greeting.",
+          "usage": "A greeting found in Alsatian-speaking communities; spellings and forms vary.",
+          "speechLanguage": "de-DE"
+        },
+        "breton": {
+          "name": "Breton",
+          "area": "Brittany",
+          "classification": "Celtic · Brittonic language",
+          "description": "Breton is a Celtic language with historical ties to Welsh and Cornish. It is not a dialect of French; its use and revitalization are part of contemporary life in Brittany.",
+          "phrase": "Demat",
+          "reading": "/ˈdeːmat/",
+          "pronunciationGuide": "Approximately “DAY-mat,” with the stress on the first syllable.",
+          "english": "Hello",
+          "standard": "Bonjour",
+          "meaning": "A greeting used at any time of day.",
+          "usage": "Used in Breton-speaking communities and taught in language revitalization settings.",
+          "speechLanguage": "br-FR"
+        },
+        "occitan": {
+          "name": "Occitan",
+          "area": "Southern France",
+          "classification": "Occitan · Gallo-Romance language",
+          "description": "Occitan has several regional varieties across southern France. Local names and forms differ, and Provençal is one of its varieties.",
+          "phrase": "Bonjorn",
+          "reading": "/bunˈdʒuɾn/",
+          "pronunciationGuide": "Approximately “boon-JORN”; the final “n” is lightly pronounced.",
+          "english": "Good day",
+          "standard": "Bonjour",
+          "meaning": "A daytime greeting.",
+          "usage": "A common greeting across Occitan varieties, with local pronunciation differences.",
+          "speechLanguage": "oc-FR"
+        },
+        "corsican": {
+          "name": "Corsican",
+          "area": "Corsica",
+          "classification": "Romance · Italo-Romance language",
+          "description": "Corsican has a close historical relationship with languages of the Italian peninsula. Its local varieties and cultural presence remain an important part of life on the island.",
+          "phrase": "Bonghjornu",
+          "reading": "/bonˈdʒornu/",
+          "pronunciationGuide": "Approximately “bon-JOR-noo,” with a clear final vowel.",
+          "english": "Good morning / good day",
+          "standard": "Bonjour",
+          "meaning": "A polite daytime greeting.",
+          "usage": "Used in Corsican-speaking communities; exact forms vary by local variety.",
+          "speechLanguage": "co-FR"
+        },
+        "provencal": {
+          "name": "Provençal",
+          "area": "Provence",
+          "classification": "Occitan · Provençal variety",
+          "description": "Provençal is a variety of Occitan with its own regional forms and literary history. It is related to Occitan varieties across southern France, not a separate language from Occitan.",
+          "phrase": "Adiéu",
+          "reading": "/aˈdjø/",
+          "pronunciationGuide": "Approximately “ah-DYEU,” with the final sound like the French word “lieu.”",
+          "english": "Hello / goodbye",
+          "standard": "Bonjour / au revoir",
+          "meaning": "A greeting or farewell, depending on context.",
+          "usage": "A familiar greeting in Provençal; local pronunciation and use vary.",
+          "speechLanguage": "oc-FR"
+        }
+      }
+    }
+  },
   "america": {
       "eyebrow": "EXPLORE NORTH AMERICA",
       "title": "America",
@@ -1249,6 +1566,291 @@
             "standard": "Excuse me, let me get past you.",
             "meaning": "A casual way to acknowledge someone while moving by.",
             "usage": "\"Ope\" is a conversational interjection heard among some Midwestern speakers."
+        }
+      }
+    }
+  },
+  "brazil": {
+    "eyebrow": "A COUNTRY OF MANY RHYTHMS",
+    "title": "Brazil",
+    "intro": "From Amazon waterways to Atlantic shores, explore the places, flavors, and voices that shape Brazil.",
+    "facts": {
+      "capital": { "label": "Capital", "value": "Brasília" },
+      "language": { "label": "Official language", "value": "Portuguese" },
+      "region": { "label": "Region", "value": "South America" },
+      "majorCities": {
+        "label": "Major cities",
+        "value": "São Paulo, Rio de Janeiro, Salvador"
+      }
+    },
+    "navigation": {
+      "pageTools": "Brazil page navigation",
+      "home": "Home",
+      "dialects": "Dialects",
+      "landmarkGallery": "Brazil landmarks gallery",
+      "previousLandmark": "Previous landmark",
+      "nextLandmark": "Next landmark",
+      "cuisineGallery": "Brazilian cuisine gallery",
+      "previousCuisine": "Previous dish",
+      "nextCuisine": "Next dish",
+      "festivalGallery": "Brazil festivals gallery",
+      "festivalPagination": "Choose a Brazilian celebration",
+      "showFestival": "Show {{name}}",
+      "previousFestival": "Previous celebration",
+      "nextFestival": "Next celebration",
+      "switchToEnglish": "Switch to English",
+      "switchToPortuguese": "Switch to Portuguese"
+    },
+    "sections": {
+      "landmarks": "PONTOS TURÍSTICOS — LANDMARKS",
+      "cuisine": "CULINÁRIA — CUISINE",
+      "festivals": "FESTAS — CELEBRATIONS"
+    },
+    "description": {
+      "eyebrow": "A CLOSER LOOK",
+      "title": "One country, many regional identities",
+      "copy": "Brazil is the largest country in South America, with landscapes that range from the Amazon rainforest to wetlands, highlands, and a long Atlantic coast. Portuguese is the national official language, while hundreds of Indigenous languages and many immigrant languages are also part of the country's living linguistic landscape. Regional accents, music, food, and community traditions reflect this variety.",
+      "flagAlt": "The green, yellow, and blue flag of Brazil",
+      "dialectLink": "Explore Brazilian Portuguese and regional voices"
+    },
+    "pillars": {
+      "eyebrow": "A LIVING CULTURE",
+      "title": "Pillars of Brazilian culture",
+      "note": "Explore the traditions, places, and creative expressions that shape everyday life across Brazil.",
+      "items": {
+        "cuisine": {
+          "category": "CUISINE",
+          "name": "Regional flavors",
+          "description": "Indigenous, African, European, and immigrant influences meet in dishes that vary from one region and family to another."
+        },
+        "artArchitecture": {
+          "category": "ART & ARCHITECTURE",
+          "name": "Ideas in the landscape",
+          "description": "Colonial centers, modernist landmarks, and contemporary art reveal Brazil's many histories and creative perspectives."
+        },
+        "fashionLanguage": {
+          "category": "LANGUAGE & IDENTITY",
+          "name": "Many ways to speak",
+          "description": "Brazilian Portuguese has varied regional accents, expressions, and rhythms, alongside the country's many Indigenous and immigrant languages."
+        },
+        "festivals": {
+          "category": "MUSIC & CELEBRATIONS",
+          "name": "Culture in the streets",
+          "description": "Carnaval, Festa Junina, music, dance, and local gatherings bring communities together in distinct ways."
+        }
+      }
+    },
+    "landmarks": {
+      "christRedeemer": {
+        "name": "Christ the Redeemer",
+        "subtitle": "CRISTO REDENTOR · RIO'S HILLTOP ICON",
+        "place": "Rio de Janeiro",
+        "alt": "Christ the Redeemer above Rio de Janeiro",
+        "description": "The Art Deco statue stands atop Corcovado Mountain in Tijuca National Park. Completed in 1931, it overlooks the city, its bays, and the surrounding mountains."
+      },
+      "iguazuFalls": {
+        "name": "Iguazu Falls",
+        "subtitle": "CATARATAS DO IGUAÇU · WATERFALLS ON A BORDER",
+        "place": "Foz do Iguaçu, Paraná",
+        "alt": "Iguazu Falls flowing through a green rainforest",
+        "description": "A vast system of waterfalls stretches along the border between Brazil and Argentina. Rainforest trails and viewpoints reveal different parts of the falls and their surrounding national parks."
+      },
+      "amazonTheatre": {
+        "name": "Amazon Theatre",
+        "subtitle": "TEATRO AMAZONAS · MANAUS OPERA HOUSE",
+        "place": "Manaus, Amazonas",
+        "alt": "The ornate interior of the Amazon Theatre in Manaus",
+        "description": "Opened in 1896 during the rubber boom, this opera house is known for its domed roof and richly decorated interior. It remains a landmark for music and performance in the Amazon region."
+      },
+      "brasiliaCathedral": {
+        "name": "Cathedral of Brasília",
+        "subtitle": "CATEDRAL DE BRASÍLIA · MODERNIST LANDMARK",
+        "place": "Brasília, Federal District",
+        "alt": "The modernist Cathedral of Brasília",
+        "description": "Designed by architect Oscar Niemeyer, the cathedral's curved concrete columns create a distinctive crown-like form. The building was completed in 1970 in Brazil's planned capital."
+      },
+      "lencoisMaranhenses": {
+        "name": "Lençóis Maranhenses",
+        "subtitle": "PARQUE NACIONAL · DUNES AND SEASONAL LAGOONS",
+        "place": "Maranhão",
+        "alt": "Pale sand dunes and clear lagoons in Lençóis Maranhenses",
+        "description": "Wind-shaped dunes stretch across a landscape where seasonal rainwater forms clear lagoons. The national park protects a remarkable meeting of coastal, desert-like, and wetland environments."
+      }
+    },
+    "cuisine": {
+      "feijoada": {
+        "name": "Feijoada",
+        "type": "BLACK-BEAN STEW · A SHARED MEAL",
+        "alt": "Black beans, one of feijoada's main ingredients (illustrative photo)",
+        "description": "Feijoada is a slow-cooked black-bean stew, commonly prepared with pork and served with rice, greens, farofa, and orange. Recipes and accompaniments vary between households and regions.",
+        "detail": "Black beans · pork · rice · farofa"
+      },
+      "moqueca": {
+        "name": "Moqueca",
+        "type": "SEAFOOD STEW · REGIONAL VARIATIONS",
+        "alt": "Moqueca simmering in a traditional pot",
+        "description": "This Brazilian fish stew has regional versions. Bahian moqueca is often made with coconut milk and dendê oil, while Espírito Santo has its own style, commonly cooked in a clay pot.",
+        "detail": "Fish · tomatoes · peppers · regional herbs"
+      },
+      "paoDeQueijo": {
+        "name": "Pão de queijo",
+        "type": "MINAS GERAIS · CHEESE BREAD",
+        "alt": "Brazilian pão de queijo balls served on a plate",
+        "description": "These naturally gluten-free cheese rolls are made with cassava starch and cheese. Pão de queijo is closely associated with Minas Gerais and is enjoyed throughout the country.",
+        "detail": "Cassava starch · cheese · crisp outside, chewy inside"
+      },
+      "acaraje": {
+        "name": "Acarajé",
+        "type": "BAHIA · AFRO-BRAZILIAN STREET FOOD",
+        "alt": "Black-eyed pea fritters similar to acarajé (illustrative photo)",
+        "description": "Acarajé is a deep-fried black-eyed pea fritter associated with Bahia and Afro-Brazilian foodways. It is often split and filled with vatapá, caruru, and shrimp, with recipes shaped by community traditions.",
+        "detail": "Black-eyed peas · vatapá · caruru · shrimp"
+      },
+      "brigadeiro": {
+        "name": "Brigadeiro",
+        "type": "CHOCOLATE SWEET · PARTY FAVORITE",
+        "alt": "Chocolate brigadeiro truffles with sprinkles and coconut",
+        "description": "Made by cooking condensed milk with cocoa and butter, brigadeiros are rolled into small sweets and often coated in chocolate sprinkles. They are a familiar treat at birthdays and celebrations.",
+        "detail": "Condensed milk · cocoa · butter · sprinkles"
+      }
+    },
+    "festivals": {
+      "items": {
+        "carnaval": {
+          "name": "Carnaval in Recife",
+          "place": "Recife, Pernambuco · before Lent",
+          "alt": "A performer in a colorful costume at Recife Carnaval",
+          "description": "Recife's Carnaval fills streets with frevo, maracatu, blocos, and giant puppets. The celebrations draw on local traditions and take many forms across neighborhoods and the wider state of Pernambuco."
+        },
+        "festaJunina": {
+          "name": "Festa Junina",
+          "place": "June · celebrated across Brazil",
+          "alt": "Musicians performing during São João in Caruaru, a Festa Junina celebration",
+          "description": "June festivals honor popular Catholic saints and bring communities together for quadrilha dances, forró, bonfires, games, and foods made with corn. Each region adds its own customs and celebrations."
+        },
+        "reveillon": {
+          "name": "Réveillon in Rio",
+          "place": "Copacabana and beaches across Rio de Janeiro · December 31",
+          "alt": "Daytime view of Ipanema and Leblon beaches, where Rio's Réveillon celebrations take place",
+          "description": "New Year's Eve gatherings bring large crowds to Rio's beaches. Many people wear white, share offerings or flowers, and welcome the new year together; customs vary between communities and individuals."
+        },
+        "carnavalSaoPaulo": {
+          "name": "Street Carnival in São Paulo",
+          "place": "Avenida Paulista, São Paulo · Carnival season",
+          "alt": "Costumed performers parade along Avenida Paulista in São Paulo",
+          "description": "Street parades and blocos are part of São Paulo's Carnival season. The city's celebrations take many forms; this image shows costumed artists performing on Avenida Paulista."
+        },
+        "independenceDay": {
+          "name": "Independence Day",
+          "place": "September 7 · celebrated across Brazil",
+          "alt": "A person carrying a Brazilian flag during a September 7 event in Belo Horizonte",
+          "description": "Brazil's September 7 holiday marks the country's 1822 declaration of independence. Official ceremonies, school events, and local gatherings take place across the country, with traditions differing by community."
+        }
+      }
+    },
+    "dialects": {
+      "eyebrow": "REGIONAL VOICES",
+      "title": "Portuguese across Brazil",
+      "intro": "Explore a few broad regional varieties and expressions. Brazilian Portuguese is not uniform: pronunciation and vocabulary vary within every region and between speakers.",
+      "listLabel": "Regional varieties of Brazilian Portuguese",
+      "listTitle": "Browse regional speech",
+      "regions": {
+        "north": "Northern Brazil",
+        "northeast": "Northeastern Brazil",
+        "southeast": "Southeastern Brazil",
+        "south": "Southern Brazil"
+      },
+      "classificationLabel": "Classification",
+      "exampleTitle": "An expression you might hear",
+      "originalScriptLabel": "Portuguese expression",
+      "pronunciationLabel": "Pronunciation note",
+      "englishLabel": "English translation",
+      "standardLabel": "A more widely used equivalent",
+      "meaningLabel": "Meaning",
+      "usageLabel": "Usage",
+      "listen": "Play phrase in Brazilian Portuguese",
+      "stop": "Stop phrase playback",
+      "note": "These are informal examples, not rules for everyone in a region. Portuguese is Brazil's national official language; Indigenous and immigrant languages are also part of the country's linguistic landscape.",
+      "audioNote": "Uses your browser's Portuguese voice; voice availability and pronunciation vary by browser.",
+      "audioError": "Speech audio is unavailable in this browser. Try a browser with speech synthesis support.",
+      "items": {
+        "amazonian": {
+          "name": "Amazonian Portuguese",
+          "area": "Amazonas and neighboring northern states",
+          "classification": "Regional variety of Brazilian Portuguese",
+          "description": "Northern Brazilian speech includes diverse local accents shaped by migration, river communities, and contact with Indigenous languages. It is not a single uniform variety.",
+          "phrase": "Égua, que calor!",
+          "reading": "EH-gwah, keh kah-LOR",
+          "pronunciationGuide": "A rough guide for the phrase; sounds and intonation vary across communities.",
+          "english": "Wow, it's so hot!",
+          "standard": "Nossa, que calor!",
+          "meaning": "A surprised reaction to the heat.",
+          "usage": "Égua is a familiar interjection in some northern communities; its meaning depends on context."
+        },
+        "northeastern": {
+          "name": "Northeastern Portuguese",
+          "area": "Northeastern Brazil",
+          "classification": "A broad family of regional varieties",
+          "description": "The Northeast contains many accents and local expressions rather than one way of speaking. Vocabulary and pronunciation differ from state to state and between urban and rural communities.",
+          "phrase": "Vamos simbora!",
+          "reading": "VAH-mos seem-BOH-rah",
+          "pronunciationGuide": "A practical reading guide; regional rhythm and vowel sounds vary.",
+          "english": "Let's get going!",
+          "standard": "Vamos embora!",
+          "meaning": "An informal invitation to leave or set off.",
+          "usage": "Simbora is a colloquial form heard in parts of Brazil, including the Northeast."
+        },
+        "baiano": {
+          "name": "Baiano Portuguese",
+          "area": "Bahia",
+          "classification": "Regional variety of Brazilian Portuguese",
+          "description": "Speech in Bahia varies across the state's coast, interior, and cities. Local vocabulary, rhythm, and intonation reflect a rich mix of histories and communities.",
+          "phrase": "Oxente, que dia bonito!",
+          "reading": "oh-SHEN-chee, keh JEE-ah boh-NEE-too",
+          "pronunciationGuide": "A broad guide only; pronunciation changes by speaker and locality.",
+          "english": "Well, what a beautiful day!",
+          "standard": "Nossa, que dia bonito!",
+          "meaning": "An expressive reaction to a lovely day.",
+          "usage": "Oxente is a well-known interjection in parts of the Northeast, with meanings shaped by context."
+        },
+        "carioca": {
+          "name": "Carioca Portuguese",
+          "area": "Rio de Janeiro city and nearby communities",
+          "classification": "Urban regional variety of Brazilian Portuguese",
+          "description": "Carioca speech is associated with Rio de Janeiro city, but speakers use a range of accents. One widely noticed feature in some varieties is a 'sh' sound for s in certain positions.",
+          "phrase": "A gente vai pegar o ônibus.",
+          "reading": "ah ZHEN-chee vai peh-GAR oo OH-nee-boos",
+          "pronunciationGuide": "The guide is approximate; the characteristic s sound depends on its position and the speaker.",
+          "english": "We're going to catch the bus.",
+          "standard": "Nós vamos pegar o ônibus.",
+          "meaning": "A casual way to say that a group is going to take the bus.",
+          "usage": "A gente is common informal speech across Brazil, not only in Rio."
+        },
+        "caipira": {
+          "name": "Caipira Portuguese",
+          "area": "Rural areas of the Southeast and Central-West",
+          "classification": "A group of inland regional varieties",
+          "description": "Caipira refers to diverse inland speech varieties, especially associated with parts of São Paulo and neighboring states. There is no single caipira accent, and pronunciation differs considerably.",
+          "phrase": "Ocê vai pra roça hoje?",
+          "reading": "oh-SEH vai prah HOH-sah OH-zhee",
+          "pronunciationGuide": "This spelling represents one informal expression; it is not a standard orthography for the varieties.",
+          "english": "Are you going to the farm today?",
+          "standard": "Você vai para a fazenda hoje?",
+          "meaning": "A casual question about going to the countryside.",
+          "usage": "Forms such as ocê and pra are informal and do not represent every inland speaker."
+        },
+        "gaucho": {
+          "name": "Southern Portuguese",
+          "area": "Rio Grande do Sul and neighboring southern states",
+          "classification": "Regional varieties of Brazilian Portuguese",
+          "description": "Southern Brazilian speech includes many accents influenced by local histories, border contact, and migration. The region is diverse, so no single example represents all southern speakers.",
+          "phrase": "Bah, que frio hoje!",
+          "reading": "bah, keh FREE-oh OH-zhee",
+          "pronunciationGuide": "A broad reading guide; local vowel sounds and intonation vary.",
+          "english": "Wow, it's cold today!",
+          "standard": "Nossa, que frio hoje!",
+          "meaning": "An emphatic reaction to a cold day.",
+          "usage": "Bah is a familiar interjection in parts of southern Brazil and can express many reactions."
         }
       }
     }

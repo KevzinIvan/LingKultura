@@ -1,0 +1,326 @@
+{
+  "common": {
+    "backToExplore": "Retour à l’exploration",
+    "languageLabel": "Langue",
+    "atAGlance": "En bref"
+  },
+  "france": {
+    "eyebrow": "UN VOYAGE À TRAVERS LA FRANCE",
+    "title": "France",
+    "intro": "Des côtes de l’Atlantique aux sommets des Alpes, découvrez les lieux, les saveurs et les voix qui font la diversité de la France.",
+    "scroll": "Faites défiler pour découvrir",
+    "facts": {
+      "capital": { "label": "Capitale", "value": "Paris" },
+      "language": { "label": "Langue officielle", "value": "Français" },
+      "region": { "label": "Région", "value": "Europe de l’Ouest" },
+      "majorCities": {
+        "label": "Grandes villes",
+        "value": "Paris, Lyon, Marseille"
+      }
+    },
+    "navigation": {
+      "pageTools": "Navigation de la page France",
+      "home": "Accueil",
+      "dialects": "Dialectes",
+      "landmarkGallery": "Galerie des monuments français",
+      "previousLandmark": "Monument précédent",
+      "nextLandmark": "Monument suivant",
+      "cuisineGallery": "Galerie de la cuisine française",
+      "previousCuisine": "Plat précédent",
+      "nextCuisine": "Plat suivant",
+      "festivalGallery": "Galerie des festivals français",
+      "festivalPagination": "Choisir un festival français",
+      "showFestival": "Afficher {{name}}",
+      "previousFestival": "Festival précédent",
+      "nextFestival": "Festival suivant",
+      "switchToEnglish": "Passer en anglais",
+      "switchToFrench": "Passer en français"
+    },
+    "sections": {
+      "landmarks": "POINTS DE REPÈRE — LANDMARKS",
+      "cuisine": "CUISINE",
+      "festivals": "FÊTES — FESTIVALS"
+    },
+    "description": {
+      "eyebrow": "UN REGARD PLUS ATTENTIF",
+      "title": "Un pays, de nombreuses identités locales",
+      "copy": "Les paysages et l’histoire de la France changent des côtes atlantiques aux Alpes et à la Méditerranée. Le français est la langue officielle nationale, tandis que des langues et variétés régionales comme le breton, l’occitan, le normand, le picard, l’alsacien et le corse portent leurs propres histoires. Le provençal est une variété de l’occitan. La cuisine, l’architecture et les fêtes donnent aussi à chaque région son caractère.",
+      "flagAlt": "Le drapeau bleu, blanc et rouge de la France",
+      "dialectLink": "Découvrir les langues régionales et les accents"
+    },
+    "pillars": {
+      "eyebrow": "UNE CULTURE VIVANTE",
+      "title": "Les piliers de la culture française",
+      "note": "Découvrez les traditions, les lieux et les expressions créatives qui façonnent la vie quotidienne en France.",
+      "items": {
+        "cuisine": {
+          "category": "CUISINE",
+          "name": "Gastronomie et convivialité",
+          "description": "Les produits régionaux, les marchés de quartier et les repas partagés font de la cuisine un élément précieux du quotidien."
+        },
+        "artArchitecture": {
+          "category": "ART ET ARCHITECTURE",
+          "name": "Un patrimoine pluriel",
+          "description": "Des cathédrales gothiques aux musées modernes, les bâtiments et les collections de France racontent des siècles d’idées et de changements."
+        },
+        "fashionLanguage": {
+          "category": "MODE ET LANGUES",
+          "name": "Style et expression",
+          "description": "La mode, la littérature et la richesse des voix locales contribuent à l’évolution de l’identité culturelle française."
+        },
+        "festivals": {
+          "category": "FESTIVALS",
+          "name": "La culture dans l’espace public",
+          "description": "La musique, le cinéma et les fêtes locales rassemblent le public sur les places, dans les rues et dans les lieux culturels."
+        }
+      }
+    },
+    "landmarks": {
+      "eiffelTower": {
+        "name": "Tour Eiffel",
+        "subtitle": "TOUR EIFFEL · ICÔNE DE PARIS",
+        "place": "Paris",
+        "alt": "La tour Eiffel qui domine Paris",
+        "description": "Construite pour l’Exposition universelle de 1889, la tour Eiffel est devenue l’un des monuments les plus connus de Paris et un symbole de l’ingénierie moderne."
+      },
+      "louvre": {
+        "name": "Musée du Louvre",
+        "subtitle": "MUSÉE DU LOUVRE · ANCIEN PALAIS ROYAL",
+        "place": "Paris",
+        "alt": "Le musée du Louvre à Paris",
+        "description": "Ancien palais royal, le Louvre est aujourd’hui un grand musée dont les collections couvrent de nombreuses époques et cultures. Sa pyramide de verre, inaugurée en 1989, marque l’entrée principale."
+      },
+      "montSaintMichel": {
+        "name": "Mont-Saint-Michel",
+        "subtitle": "ABBAYE DU MONT · ÎLOT DE NORMANDIE",
+        "place": "Normandie",
+        "alt": "L’abbaye du Mont-Saint-Michel au-dessus de sa baie",
+        "description": "Cette île soumise aux marées est couronnée d’une abbaye médiévale. Les marées spectaculaires de la baie et les ruelles sinueuses du village en font un site unique du patrimoine normand."
+      },
+      "versailles": {
+        "name": "Château de Versailles",
+        "subtitle": "CHÂTEAU DE VERSAILLES · DOMAINE ROYAL",
+        "place": "Versailles, Île-de-France",
+        "alt": "Le château de Versailles et ses jardins à la française",
+        "description": "Agrandis sous Louis XIV, le château et ses jardins sont devenus un centre du pouvoir royal. Versailles est aujourd’hui un musée et un site inscrit au patrimoine mondial de l’UNESCO."
+      },
+      "notreDame": {
+        "name": "Cathédrale Notre-Dame de Paris",
+        "subtitle": "CATHÉDRALE NOTRE-DAME DE PARIS · CHEF-D’ŒUVRE GOTHIQUE",
+        "place": "Île de la Cité, Paris",
+        "alt": "La cathédrale Notre-Dame sur l’Île de la Cité à Paris",
+        "description": "Cette cathédrale médiévale de l’Île de la Cité est un grand chef-d’œuvre de l’architecture gothique. Après l’incendie de 2019, les travaux de restauration ont permis sa réouverture en décembre 2024."
+      }
+    },
+    "cuisine": {
+      "croissant": {
+        "name": "Croissant",
+        "type": "VIENNOISERIE · GRAND CLASSIQUE",
+        "alt": "Un croissant doré aux couches feuilletées",
+        "description": "Ses couches feuilletées et beurrées font du croissant un incontournable des boulangeries françaises. Il se déguste souvent au petit-déjeuner, nature ou avec un café.",
+        "detail": "Pâte feuilletée · souvent servie au petit-déjeuner"
+      },
+      "baguette": {
+        "name": "Baguette",
+        "type": "PAIN QUOTIDIEN · INCONTOURNABLE",
+        "alt": "Une baguette fraîche à la croûte dorée",
+        "description": "Avec sa croûte croustillante et sa mie légère, la baguette fait partie du quotidien, de la visite à la boulangerie au pain partagé à table.",
+        "detail": "Croûte croustillante · de nombreuses variantes locales"
+      },
+      "ratatouille": {
+        "name": "Ratatouille",
+        "type": "SPÉCIALITÉ PROVENÇALE · PLAT DE LÉGUMES",
+        "alt": "Une portion colorée de ratatouille aux légumes",
+        "description": "Ce plat provençal réunit des légumes comme les tomates, les aubergines, les courgettes et les poivrons, avec de l’huile d’olive et des herbes. Les recettes et les préparations varient.",
+        "detail": "Tomates · aubergines · courgettes · herbes"
+      },
+      "cremeBrulee": {
+        "name": "Crème brûlée",
+        "type": "DESSERT CLASSIQUE · CRÈME CARAMÉLISÉE",
+        "alt": "Une crème brûlée à la fine couche de sucre caramélisé",
+        "description": "Cette crème cuite au four est recouverte d’une fine couche de sucre caramélisé, que l’on casse à la cuillère juste avant de la déguster.",
+        "detail": "Crème à la vanille · fine couche de caramel croquant"
+      },
+      "macarons": {
+        "name": "Macarons",
+        "type": "PÂTISSERIE PARISIENNE · DOUCEUR À L’AMANDE",
+        "alt": "Des macarons français colorés alignés",
+        "description": "Deux coques légères à la meringue et à l’amande renferment une ganache, une crème au beurre ou une confiture. On trouve ces douceurs colorées dans les pâtisseries de toute la France.",
+        "detail": "Meringue à l’amande · ganache ou crème au beurre"
+      }
+    },
+    "festivals": {
+      "items": {
+        "bastilleDay": {
+          "name": "Fête nationale française",
+          "place": "14 juillet · célébrée dans tout le pays",
+          "alt": "Une foule célébrant sous le drapeau tricolore français",
+          "description": "La fête nationale est marquée par des cérémonies, des rassemblements, des concerts et des feux d’artifice. Paris accueille un grand défilé militaire, tandis que les villes et les quartiers organisent leurs propres festivités."
+        },
+        "niceCarnival": {
+          "name": "Carnaval de Nice",
+          "place": "Nice · hiver",
+          "alt": "Un défilé de carnaval coloré à Nice",
+          "description": "L’un des grands rendez-vous hivernaux de la Riviera, le Carnaval de Nice anime la ville avec ses défilés, ses chars élaborés et ses célébrations fleuries."
+        },
+        "cannesFilmFestival": {
+          "name": "Festival de Cannes",
+          "place": "Cannes · mai",
+          "alt": "Le tapis rouge préparé pour une première au Festival de Cannes",
+          "description": "Créé en 1946, ce festival international du cinéma accueille chaque mois de mai des cinéastes et des spectateurs sur la Côte d’Azur pour des avant-premières, des projections et des récompenses."
+        },
+        "feteDeLaMusique": {
+          "name": "Fête de la Musique",
+          "place": "21 juin · célébrée dans tout le pays",
+          "alt": "Des musiciens jouant lors d’un festival en plein air en France",
+          "description": "Organisée au solstice d’été, cette fête musicale fait résonner les rues et les espaces publics au rythme de concerts gratuits, amateurs et professionnels. Elle a été créée en France en 1982."
+        },
+        "beaujolaisNouveau": {
+          "name": "Beaujolais Nouveau",
+          "place": "Beaujolais · troisième jeudi de novembre",
+          "alt": "Des personnes trinquant avec des verres de vin rouge",
+          "description": "Cette sortie annuelle célèbre le premier vin des vendanges du Beaujolais. Des dégustations et des rassemblements ont lieu dans la région et ailleurs, généralement le troisième jeudi de novembre."
+        }
+      }
+    },
+    "dialects": {
+      "eyebrow": "VOIX RÉGIONALES",
+      "title": "Langues et façons de parler",
+      "intro": "Découvrez quelques langues historiques et variétés régionales présentes en France. Le terme « dialecte » ne les décrit pas toutes : plusieurs sont des langues à part entière, avec leur propre histoire.",
+      "listLabel": "Langues et variétés de France",
+      "listTitle": "Parcourir les voix régionales",
+      "regions": {
+        "parisAndNorth": "Paris et le nord",
+        "east": "Est de la France",
+        "west": "Ouest de la France",
+        "southAndCorsica": "Sud de la France et Corse"
+      },
+      "classificationLabel": "Classification",
+      "exampleTitle": "Une expression utile",
+      "originalScriptLabel": "Expression écrite",
+      "pronunciationLabel": "Guide de prononciation",
+      "englishLabel": "Traduction anglaise",
+      "standardLabel": "Équivalent en français standard",
+      "meaningLabel": "Sens",
+      "usageLabel": "Région d’usage",
+      "listen": "Écouter l’expression",
+      "note": "Le français est la langue officielle nationale. Les langues régionales ont leur propre histoire et ne sont pas toutes des dialectes du français. Leur classification et leur usage quotidien peuvent varier selon les communautés et les personnes.",
+      "audioNote": "Ces enregistrements illustrent ces expressions ; la prononciation peut varier selon les communautés locales.",
+      "audioError": "Cet enregistrement audio n’a pas pu être lu. Veuillez réessayer.",
+      "items": {
+        "parisianFrench": {
+          "name": "Français parisien",
+          "area": "Paris et Île-de-France",
+          "classification": "Variété régionale du français",
+          "description": "Le français parisien est une manière régionale de parler français, façonnée par l’histoire de la capitale et la diversité de ses habitants. C’est une variété du français, et non une langue régionale distincte.",
+          "phrase": "Ça va ?",
+          "reading": "/sa va/",
+          "pronunciationGuide": "Dites « sa va », en deux syllabes courtes et régulières.",
+          "english": "How are you? / Are you okay?",
+          "standard": "Comment ça va ?",
+          "meaning": "Une question amicale qui peut aussi signifier « je vais bien » en réponse.",
+          "usage": "Courant dans les conversations informelles partout en France.",
+          "speechLanguage": "fr-FR"
+        },
+        "norman": {
+          "name": "Normand",
+          "area": "Normandie",
+          "classification": "Langue d’oïl · langue romane régionale",
+          "description": "Le normand est une langue d’oïl historique de Normandie, avec des variétés locales et une longue tradition écrite. Il est distinct du français standard, même si le français a fortement influencé son usage.",
+          "phrase": "Boujou",
+          "reading": "/bu.ʒu/",
+          "pronunciationGuide": "Approximativement « bou-jou » ; le son final ressemble au « j » de « journal ».",
+          "english": "Hello",
+          "standard": "Bonjour",
+          "meaning": "Une salutation régionale familière.",
+          "usage": "Salutation informelle dans certaines parties de la Normandie ; l’orthographe et la prononciation varient localement.",
+          "speechLanguage": "fr-FR"
+        },
+        "picard": {
+          "name": "Picard",
+          "area": "Hauts-de-France",
+          "classification": "Langue d’oïl · langue romane régionale",
+          "description": "Le picard est une langue d’oïl historique parlée dans le nord de la France et en Belgique voisine. Ses formes régionales sont distinctes du français standard et restent présentes dans la vie culturelle et communautaire.",
+          "phrase": "Ch'est biau",
+          "reading": "/ʃɛ bjo/",
+          "pronunciationGuide": "Approximativement « chè byo » ; la dernière voyelle glisse vers « yo ».",
+          "english": "It's beautiful",
+          "standard": "C’est beau",
+          "meaning": "Une courte expression d’appréciation.",
+          "usage": "Expression représentative du picard ; les formes exactes varient selon la région.",
+          "speechLanguage": "fr-FR"
+        },
+        "alsatian": {
+          "name": "Alsacien",
+          "area": "Alsace",
+          "classification": "Germanique · variétés alémaniques et franciques",
+          "description": "L’alsacien désigne un ensemble de variétés du haut-allemand historiquement parlées en Alsace. Il est linguistiquement distinct du français et son usage quotidien varie selon les générations et les communautés.",
+          "phrase": "Güete Morge",
+          "reading": "/ˈɡyːtə ˈmɔʁɡə/",
+          "pronunciationGuide": "Approximativement « gueu-te mor-gue » ; les sons varient selon les variétés alsaciennes.",
+          "english": "Good morning",
+          "standard": "Bonjour",
+          "meaning": "Une salutation du matin.",
+          "usage": "Salutation utilisée dans les communautés parlant alsacien ; l’orthographe et les formes varient.",
+          "speechLanguage": "de-DE"
+        },
+        "breton": {
+          "name": "Breton",
+          "area": "Bretagne",
+          "classification": "Celtique · langue brittonique",
+          "description": "Le breton est une langue celtique historiquement apparentée au gallois et au cornique. Ce n’est pas un dialecte du français ; son usage et sa revitalisation font partie de la vie contemporaine en Bretagne.",
+          "phrase": "Demat",
+          "reading": "/ˈdeːmat/",
+          "pronunciationGuide": "Approximativement « dé-mat », avec l’accent sur la première syllabe.",
+          "english": "Hello",
+          "standard": "Bonjour",
+          "meaning": "Une salutation utilisable à tout moment de la journée.",
+          "usage": "Employé dans les communautés bretonnantes et les initiatives de revitalisation linguistique.",
+          "speechLanguage": "br-FR"
+        },
+        "occitan": {
+          "name": "Occitan",
+          "area": "Sud de la France",
+          "classification": "Occitan · langue gallo-romane",
+          "description": "L’occitan comprend plusieurs variétés régionales dans le sud de la France. Les noms et les formes locales diffèrent ; le provençal est l’une de ses variétés.",
+          "phrase": "Bonjorn",
+          "reading": "/bunˈdʒuɾn/",
+          "pronunciationGuide": "Approximativement « boune-djorn » ; le « n » final se prononce légèrement.",
+          "english": "Good day",
+          "standard": "Bonjour",
+          "meaning": "Une salutation de journée.",
+          "usage": "Salutation courante dans les variétés occitanes, avec des différences de prononciation locales.",
+          "speechLanguage": "oc-FR"
+        },
+        "corsican": {
+          "name": "Corse",
+          "area": "Corse",
+          "classification": "Roman · langue italo-romane",
+          "description": "Le corse entretient des liens historiques étroits avec les langues de la péninsule italienne. Ses variétés locales et sa présence culturelle restent importantes dans la vie de l’île.",
+          "phrase": "Bonghjornu",
+          "reading": "/bonˈdʒornu/",
+          "pronunciationGuide": "Approximativement « bon-djor-nou », avec une voyelle finale bien distincte.",
+          "english": "Good morning / good day",
+          "standard": "Bonjour",
+          "meaning": "Une salutation polie utilisée dans la journée.",
+          "usage": "Employé dans les communautés corsophones ; les formes exactes varient selon les régions.",
+          "speechLanguage": "co-FR"
+        },
+        "provencal": {
+          "name": "Provençal",
+          "area": "Provence",
+          "classification": "Occitan · variété provençale",
+          "description": "Le provençal est une variété de l’occitan qui possède ses propres formes régionales et une histoire littéraire. Il est apparenté aux autres variétés occitanes du sud de la France, et non une langue distincte de l’occitan.",
+          "phrase": "Adiéu",
+          "reading": "/aˈdjø/",
+          "pronunciationGuide": "Approximativement « a-diéu », avec une finale proche du mot français « lieu ».",
+          "english": "Hello / goodbye",
+          "standard": "Bonjour / au revoir",
+          "meaning": "Une salutation ou un adieu selon le contexte.",
+          "usage": "Salutation familière en provençal ; la prononciation et l’usage varient localement.",
+          "speechLanguage": "oc-FR"
+        }
+      }
+    }
+  }
+}

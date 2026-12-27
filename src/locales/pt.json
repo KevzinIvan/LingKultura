@@ -1,0 +1,292 @@
+{
+  "common": {
+    "backToExplore": "Voltar à exploração",
+    "languageLabel": "Selecionar idioma",
+    "atAGlance": "Em resumo"
+  },
+  "brazil": {
+    "eyebrow": "UM PAÍS DE MUITOS RITMOS",
+    "title": "Brasil",
+    "intro": "Dos rios amazônicos ao litoral atlântico, conheça os lugares, sabores e vozes que dão forma ao Brasil.",
+    "facts": {
+      "capital": { "label": "Capital", "value": "Brasília" },
+      "language": { "label": "Idioma oficial", "value": "Português" },
+      "region": { "label": "Região", "value": "América do Sul" },
+      "majorCities": {
+        "label": "Grandes cidades",
+        "value": "São Paulo, Rio de Janeiro, Salvador"
+      }
+    },
+    "navigation": {
+      "pageTools": "Navegação da página do Brasil",
+      "home": "Início",
+      "dialects": "Sotaques",
+      "landmarkGallery": "Galeria de pontos turísticos do Brasil",
+      "previousLandmark": "Ponto turístico anterior",
+      "nextLandmark": "Próximo ponto turístico",
+      "cuisineGallery": "Galeria da culinária brasileira",
+      "previousCuisine": "Prato anterior",
+      "nextCuisine": "Próximo prato",
+      "festivalGallery": "Galeria de festas brasileiras",
+      "festivalPagination": "Escolher uma festa brasileira",
+      "showFestival": "Mostrar {{name}}",
+      "previousFestival": "Festa anterior",
+      "nextFestival": "Próxima festa",
+      "switchToEnglish": "Mudar para inglês",
+      "switchToPortuguese": "Mudar para português"
+    },
+    "sections": {
+      "landmarks": "PONTOS TURÍSTICOS",
+      "cuisine": "CULINÁRIA",
+      "festivals": "FESTAS E CELEBRAÇÕES"
+    },
+    "description": {
+      "eyebrow": "UM OLHAR MAIS DE PERTO",
+      "title": "Um país, muitas identidades regionais",
+      "copy": "O Brasil é o maior país da América do Sul, com paisagens que vão da floresta amazônica ao Pantanal, aos planaltos e a um extenso litoral atlântico. O português é o idioma oficial nacional, enquanto centenas de línguas indígenas e muitas línguas de imigração também fazem parte do cenário linguístico vivo do país. Sotaques, músicas, comidas e tradições comunitárias refletem essa diversidade.",
+      "flagAlt": "A bandeira verde, amarela e azul do Brasil",
+      "dialectLink": "Conheça o português brasileiro e as vozes regionais"
+    },
+    "pillars": {
+      "eyebrow": "UMA CULTURA VIVA",
+      "title": "Pilares da cultura brasileira",
+      "note": "Conheça tradições, lugares e expressões criativas que fazem parte do cotidiano brasileiro.",
+      "items": {
+        "cuisine": {
+          "category": "CULINÁRIA",
+          "name": "Sabores regionais",
+          "description": "Influências indígenas, africanas, europeias e de imigração se encontram em pratos que variam entre regiões e famílias."
+        },
+        "artArchitecture": {
+          "category": "ARTE E ARQUITETURA",
+          "name": "Ideias na paisagem",
+          "description": "Centros históricos, marcos modernistas e arte contemporânea revelam as muitas histórias e perspectivas criativas do Brasil."
+        },
+        "fashionLanguage": {
+          "category": "LÍNGUA E IDENTIDADE",
+          "name": "Muitas formas de falar",
+          "description": "O português brasileiro tem sotaques, expressões e ritmos regionais variados, ao lado das muitas línguas indígenas e de imigração."
+        },
+        "festivals": {
+          "category": "MÚSICA E CELEBRAÇÕES",
+          "name": "Cultura nas ruas",
+          "description": "Carnaval, Festa Junina, música, dança e encontros locais reúnem comunidades de maneiras próprias."
+        }
+      }
+    },
+    "landmarks": {
+      "christRedeemer": {
+        "name": "Cristo Redentor",
+        "subtitle": "CRISTO REDENTOR · ÍCONE NO ALTO DO RIO",
+        "place": "Rio de Janeiro",
+        "alt": "Cristo Redentor acima do Rio de Janeiro",
+        "description": "A estátua art déco fica no alto do Corcovado, dentro do Parque Nacional da Tijuca. Concluída em 1931, ela contempla a cidade, suas baías e as montanhas ao redor."
+      },
+      "iguazuFalls": {
+        "name": "Cataratas do Iguaçu",
+        "subtitle": "CATARATAS DO IGUAÇU · QUEDAS NA FRONTEIRA",
+        "place": "Foz do Iguaçu, Paraná",
+        "alt": "Cataratas do Iguaçu em meio à floresta verde",
+        "description": "Um vasto conjunto de quedas d'água se estende pela fronteira entre Brasil e Argentina. Trilhas e mirantes na floresta revelam diferentes partes das cataratas e dos parques nacionais ao redor."
+      },
+      "amazonTheatre": {
+        "name": "Teatro Amazonas",
+        "subtitle": "TEATRO AMAZONAS · CASA DE ÓPERA DE MANAUS",
+        "place": "Manaus, Amazonas",
+        "alt": "Interior ornamentado do Teatro Amazonas em Manaus",
+        "description": "Inaugurada em 1896 durante o ciclo da borracha, esta casa de ópera é conhecida por sua cúpula e pelo interior ricamente decorado. O teatro continua sendo um marco da música e das artes cênicas na Amazônia."
+      },
+      "brasiliaCathedral": {
+        "name": "Catedral de Brasília",
+        "subtitle": "CATEDRAL DE BRASÍLIA · MARCO MODERNISTA",
+        "place": "Brasília, Distrito Federal",
+        "alt": "A Catedral de Brasília em estilo modernista",
+        "description": "Projetada pelo arquiteto Oscar Niemeyer, a catedral tem colunas curvas de concreto que formam uma silhueta semelhante a uma coroa. O edifício foi concluído em 1970, na capital planejada do Brasil."
+      },
+      "lencoisMaranhenses": {
+        "name": "Lençóis Maranhenses",
+        "subtitle": "PARQUE NACIONAL · DUNAS E LAGOAS SAZONAIS",
+        "place": "Maranhão",
+        "alt": "Dunas claras e lagoas de água transparente nos Lençóis Maranhenses",
+        "description": "Dunas moldadas pelo vento se espalham por uma paisagem onde as chuvas sazonais formam lagoas de águas claras. O parque nacional protege um encontro singular de ambientes costeiros, dunas e áreas úmidas."
+      }
+    },
+    "cuisine": {
+      "feijoada": {
+        "name": "Feijoada",
+        "type": "ENSOPADO DE FEIJÃO-PRETO · REFEIÇÃO COMPARTILHADA",
+        "alt": "Feijão-preto, um dos principais ingredientes da feijoada (imagem ilustrativa)",
+        "description": "A feijoada é um ensopado de feijão-preto cozido lentamente, muitas vezes preparado com carne suína e servido com arroz, couve, farofa e laranja. Receitas e acompanhamentos variam entre famílias e regiões.",
+        "detail": "Feijão-preto · carne suína · arroz · farofa"
+      },
+      "moqueca": {
+        "name": "Moqueca",
+        "type": "ENSOPADO DE PEIXE · VARIAÇÕES REGIONAIS",
+        "alt": "Moqueca cozinhando em uma panela tradicional",
+        "description": "Este ensopado brasileiro de peixe tem versões regionais. A moqueca baiana costuma levar leite de coco e azeite de dendê, enquanto a capixaba tem estilo próprio e geralmente é preparada em panela de barro.",
+        "detail": "Peixe · tomate · pimentão · temperos regionais"
+      },
+      "paoDeQueijo": {
+        "name": "Pão de queijo",
+        "type": "MINAS GERAIS · PÃO COM QUEIJO",
+        "alt": "Pãezinhos de pão de queijo servidos em um prato",
+        "description": "Esses pãezinhos de queijo, naturalmente sem glúten, são feitos com polvilho e queijo. O pão de queijo é associado a Minas Gerais e apreciado em todo o país.",
+        "detail": "Polvilho · queijo · crocante por fora e macio por dentro"
+      },
+      "acaraje": {
+        "name": "Acarajé",
+        "type": "BAHIA · COMIDA DE RUA AFRO-BRASILEIRA",
+        "alt": "Bolinho de feijão-fradinho semelhante ao acarajé (imagem ilustrativa)",
+        "description": "O acarajé é um bolinho frito de feijão-fradinho associado à Bahia e às tradições afro-brasileiras. Costuma ser aberto e recheado com vatapá, caruru e camarão, com receitas ligadas às tradições de cada comunidade.",
+        "detail": "Feijão-fradinho · vatapá · caruru · camarão"
+      },
+      "brigadeiro": {
+        "name": "Brigadeiro",
+        "type": "DOCE DE CHOCOLATE · FAVORITO DE FESTAS",
+        "alt": "Brigadeiros de chocolate com confeitos e coco",
+        "description": "Feito ao cozinhar leite condensado com cacau e manteiga, o brigadeiro é enrolado em pequenas porções e muitas vezes coberto com granulado. É um doce muito presente em aniversários e comemorações.",
+        "detail": "Leite condensado · cacau · manteiga · granulado"
+      }
+    },
+    "festivals": {
+      "items": {
+        "carnaval": {
+          "name": "Carnaval de Recife",
+          "place": "Recife, Pernambuco · antes da Quaresma",
+          "alt": "Artista com fantasia colorida no Carnaval de Recife",
+          "description": "O Carnaval do Recife ocupa as ruas com frevo, maracatu, blocos e bonecos gigantes. A festa se inspira em tradições locais e assume formas diferentes nos bairros e em todo o estado de Pernambuco."
+        },
+        "festaJunina": {
+          "name": "Festa Junina",
+          "place": "Junho · celebrada em todo o Brasil",
+          "alt": "Músicos se apresentando durante o São João de Caruaru, uma festa junina",
+          "description": "As festas de junho homenageiam santos populares e reúnem comunidades com quadrilha, forró, fogueiras, brincadeiras e comidas à base de milho. Cada região acrescenta seus costumes e celebrações."
+        },
+        "reveillon": {
+          "name": "Réveillon no Rio",
+          "place": "Copacabana e praias do Rio de Janeiro · 31 de dezembro",
+          "alt": "Vista diurna das praias de Ipanema e Leblon, onde ocorrem as festas de Réveillon do Rio",
+          "description": "Os encontros de Ano-Novo reúnem grandes multidões nas praias do Rio. Muitas pessoas vestem branco, fazem oferendas ou levam flores e recebem o novo ano juntas; os costumes variam entre comunidades e pessoas."
+        },
+        "carnavalSaoPaulo": {
+          "name": "Carnaval de rua em São Paulo",
+          "place": "Avenida Paulista, São Paulo · época do Carnaval",
+          "alt": "Artistas fantasiados desfilando pela Avenida Paulista, em São Paulo",
+          "description": "Desfiles de rua e blocos fazem parte do Carnaval paulistano. As celebrações da cidade têm muitas formas; esta imagem mostra artistas fantasiados se apresentando na Avenida Paulista."
+        },
+        "independenceDay": {
+          "name": "Dia da Independência",
+          "place": "7 de setembro · celebrado em todo o Brasil",
+          "alt": "Pessoa levando uma bandeira brasileira durante um evento de 7 de setembro em Belo Horizonte",
+          "description": "O feriado de 7 de setembro marca a declaração de independência do Brasil, em 1822. Cerimônias oficiais, eventos escolares e encontros locais acontecem pelo país, com tradições diferentes em cada comunidade."
+        }
+      }
+    },
+    "dialects": {
+      "eyebrow": "VOZES REGIONAIS",
+      "title": "O português pelo Brasil",
+      "intro": "Conheça algumas variedades regionais e expressões. O português brasileiro não é uniforme: pronúncia e vocabulário variam dentro de cada região e entre falantes.",
+      "listLabel": "Variedades regionais do português brasileiro",
+      "listTitle": "Explore as falas regionais",
+      "regions": {
+        "north": "Norte do Brasil",
+        "northeast": "Nordeste do Brasil",
+        "southeast": "Sudeste do Brasil",
+        "south": "Sul do Brasil"
+      },
+      "classificationLabel": "Classificação",
+      "exampleTitle": "Uma expressão que você pode ouvir",
+      "originalScriptLabel": "Expressão em português",
+      "pronunciationLabel": "Nota de pronúncia",
+      "englishLabel": "Tradução para o inglês",
+      "standardLabel": "Uma forma mais difundida",
+      "meaningLabel": "Significado",
+      "usageLabel": "Uso",
+      "listen": "Reproduzir expressão em português brasileiro",
+      "stop": "Parar a reprodução",
+      "note": "Estes são exemplos informais, não regras para todos em uma região. O português é o idioma oficial nacional do Brasil; línguas indígenas e de imigração também fazem parte do cenário linguístico do país.",
+      "audioNote": "Usa a voz em português disponível no navegador; a disponibilidade e a pronúncia podem variar.",
+      "audioError": "O áudio de fala não está disponível neste navegador. Tente um navegador compatível com síntese de voz.",
+      "items": {
+        "amazonian": {
+          "name": "Português amazônico",
+          "area": "Amazonas e estados vizinhos do Norte",
+          "classification": "Variedade regional do português brasileiro",
+          "description": "As falas do Norte incluem sotaques locais diversos, influenciados por migrações, comunidades ribeirinhas e contato com línguas indígenas. Não formam uma única variedade uniforme.",
+          "phrase": "Égua, que calor!",
+          "reading": "É-gua, que ca-lor",
+          "pronunciationGuide": "Uma orientação aproximada; sons e entonação variam entre comunidades.",
+          "english": "Nossa, que calor!",
+          "standard": "Nossa, que calor!",
+          "meaning": "Uma reação de surpresa ao calor.",
+          "usage": "Égua é uma interjeição familiar em algumas comunidades do Norte; o sentido depende do contexto."
+        },
+        "northeastern": {
+          "name": "Português nordestino",
+          "area": "Nordeste do Brasil",
+          "classification": "Conjunto amplo de variedades regionais",
+          "description": "O Nordeste reúne muitos sotaques e expressões locais, não apenas uma forma de falar. Vocabulário e pronúncia variam entre estados e entre comunidades urbanas e rurais.",
+          "phrase": "Vamos simbora!",
+          "reading": "Va-mos sim-bo-ra",
+          "pronunciationGuide": "Uma leitura prática; o ritmo e os sons das vogais variam regionalmente.",
+          "english": "Vamos embora!",
+          "standard": "Vamos embora!",
+          "meaning": "Um convite informal para partir ou seguir caminho.",
+          "usage": "Simbora é uma forma coloquial ouvida em partes do Brasil, inclusive no Nordeste."
+        },
+        "baiano": {
+          "name": "Português baiano",
+          "area": "Bahia",
+          "classification": "Variedade regional do português brasileiro",
+          "description": "A fala na Bahia varia entre o litoral, o interior e as cidades. Vocabulário, ritmo e entonação locais refletem uma rica mistura de histórias e comunidades.",
+          "phrase": "Oxente, que dia bonito!",
+          "reading": "O-xen-te, que di-a bo-ni-to",
+          "pronunciationGuide": "Uma orientação geral; a pronúncia muda conforme o falante e a localidade.",
+          "english": "Ora, que dia bonito!",
+          "standard": "Nossa, que dia bonito!",
+          "meaning": "Uma reação expressiva a um dia agradável.",
+          "usage": "Oxente é uma interjeição conhecida em partes do Nordeste, com sentidos moldados pelo contexto."
+        },
+        "carioca": {
+          "name": "Português carioca",
+          "area": "Cidade do Rio de Janeiro e comunidades próximas",
+          "classification": "Variedade urbana regional do português brasileiro",
+          "description": "O falar carioca está associado à cidade do Rio de Janeiro, mas os falantes têm sotaques variados. Uma característica percebida em algumas variedades é o som de 'ch' para o s em certas posições.",
+          "phrase": "A gente vai pegar o ônibus.",
+          "reading": "A gen-tchi vai pe-gar o ô-ni-bus",
+          "pronunciationGuide": "A leitura é aproximada; o som característico do s depende da posição e do falante.",
+          "english": "Nós vamos pegar o ônibus.",
+          "standard": "Nós vamos pegar o ônibus.",
+          "meaning": "Uma forma informal de dizer que um grupo vai pegar o ônibus.",
+          "usage": "A gente é comum na fala informal de todo o Brasil, não apenas no Rio."
+        },
+        "caipira": {
+          "name": "Português caipira",
+          "area": "Áreas rurais do Sudeste e do Centro-Oeste",
+          "classification": "Conjunto de variedades regionais do interior",
+          "description": "Caipira se refere a variedades diversas do interior, especialmente associadas a partes de São Paulo e estados vizinhos. Não existe um único sotaque caipira, e a pronúncia varia bastante.",
+          "phrase": "Ocê vai pra roça hoje?",
+          "reading": "O-cê vai pra ró-ça ho-je",
+          "pronunciationGuide": "Esta escrita representa uma expressão informal; não é uma ortografia padrão para essas variedades.",
+          "english": "Você vai para a fazenda hoje?",
+          "standard": "Você vai para a fazenda hoje?",
+          "meaning": "Uma pergunta informal sobre ir para o campo.",
+          "usage": "Formas como ocê e pra são informais e não representam todos os falantes do interior."
+        },
+        "gaucho": {
+          "name": "Português do Sul",
+          "area": "Rio Grande do Sul e estados vizinhos",
+          "classification": "Variedades regionais do português brasileiro",
+          "description": "As falas do Sul do Brasil incluem muitos sotaques, influenciados por histórias locais, contato de fronteira e migrações. A região é diversa, e nenhum exemplo representa todos os falantes.",
+          "phrase": "Bah, que frio hoje!",
+          "reading": "Bah, que fri-o ho-je",
+          "pronunciationGuide": "Uma leitura geral; sons das vogais e entonação variam localmente.",
+          "english": "Nossa, que frio hoje!",
+          "standard": "Nossa, que frio hoje!",
+          "meaning": "Uma reação enfática a um dia frio.",
+          "usage": "Bah é uma interjeição familiar em partes do Sul e pode expressar diferentes reações."
+        }
+      }
+    }
+  }
+}

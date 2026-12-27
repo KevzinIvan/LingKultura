@@ -1,0 +1,328 @@
+.brazil-dialects {
+  color: var(--brazil-ink);
+}
+
+.brazil-dialects-heading {
+  max-width: 760px;
+  margin: 0 auto 44px;
+  text-align: center;
+}
+
+.brazil-dialects-heading > .brazil-section-label {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.brazil-dialects-heading h2 {
+  margin: 14px 0;
+  font-size: clamp(36px, 5vw, 64px);
+  letter-spacing: -2px;
+}
+
+.brazil-dialects-heading > p:last-child {
+  font-size: 20px;
+  line-height: 1.65;
+}
+
+.brazil-dialects-layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.85fr) minmax(0, 1.15fr);
+  align-items: start;
+  gap: clamp(24px, 4vw, 56px);
+}
+
+.brazil-dialect-list,
+.brazil-dialect-detail {
+  min-width: 0;
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid rgba(23, 25, 29, 0.12);
+  border-radius: 12px;
+}
+
+.brazil-dialect-list > h3 {
+  margin: 0 0 24px;
+  color: var(--brazil-green);
+  font-size: 24px;
+}
+
+.brazil-dialect-group + .brazil-dialect-group {
+  margin-top: 20px;
+}
+
+.brazil-dialect-group h4 {
+  margin: 0 0 8px;
+  color: var(--brazil-muted);
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.brazil-dialect-option {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 10px;
+  border: 0;
+  border-bottom: 1px solid rgba(23, 25, 29, 0.1);
+  background: transparent;
+  color: var(--brazil-ink);
+  text-align: left;
+  cursor: pointer;
+}
+
+.brazil-dialect-option > span:first-child {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.brazil-dialect-option > span:last-child {
+  color: var(--brazil-muted);
+  font-size: 13px;
+}
+
+.brazil-dialect-option[aria-pressed="true"] {
+  border-radius: 6px;
+  background: #f3f3f1;
+  color: var(--brazil-green);
+}
+
+.brazil-dialect-option:focus-visible,
+.brazil-dialect-audio:focus-visible {
+  outline: 2px solid var(--brazil-green);
+}
+
+.brazil-dialect-option:focus-visible {
+  outline-offset: 2px;
+}
+
+.brazil-dialect-audio:focus-visible {
+  outline-offset: 3px;
+}
+
+.brazil-dialect-area {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 12px;
+  color: var(--brazil-green);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.brazil-dialect-detail > h3 {
+  margin: 0;
+  color: var(--brazil-green);
+  font-size: clamp(32px, 4vw, 48px);
+  letter-spacing: -1px;
+}
+
+.brazil-dialect-family {
+  margin: 8px 0 0;
+  color: var(--brazil-green);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.brazil-dialect-description {
+  margin: 14px 0 24px;
+  color: var(--brazil-muted);
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.brazil-dialect-example {
+  padding: 20px;
+  border-radius: 10px;
+  background: #f3f3f1;
+}
+
+.brazil-dialect-example > h4 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 18px;
+  color: var(--brazil-green);
+  font-size: 15px;
+}
+
+.brazil-dialect-phrase {
+  margin: 0;
+  color: var(--brazil-green);
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.brazil-dialect-reading {
+  margin: 6px 0 0;
+  color: var(--brazil-muted);
+  font-size: 15px;
+  font-style: italic;
+}
+
+.brazil-dialect-pronunciation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 6px 0 20px;
+}
+
+.brazil-dialect-pronunciation-guide,
+.brazil-dialect-usage {
+  margin-top: 16px;
+}
+
+.brazil-dialect-pronunciation-guide > span,
+.brazil-dialect-usage > span {
+  color: var(--brazil-muted);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.brazil-dialect-pronunciation-guide > p,
+.brazil-dialect-usage > p {
+  margin: 5px 0 0;
+  color: var(--brazil-ink);
+  font-size: 14px;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
+.brazil-dialect-audio {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid rgba(23, 25, 29, 0.16);
+  border-radius: 50%;
+  background: #e6e6e3;
+  color: var(--brazil-green);
+  cursor: pointer;
+}
+
+.brazil-dialect-audio svg {
+  width: 17px;
+  height: 17px;
+}
+
+.brazil-dialect-audio:disabled {
+  border-color: rgba(23, 25, 29, 0.14);
+  color: #92999d;
+  cursor: not-allowed;
+}
+
+.brazil-dialect-audio:not(:disabled):hover {
+  border-color: var(--brazil-green);
+  background: var(--brazil-green);
+  color: #fff;
+}
+
+.brazil-dialect-translation,
+.brazil-dialect-standard {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(23, 25, 29, 0.12);
+}
+
+.brazil-dialect-translation > span,
+.brazil-dialect-standard > span {
+  color: var(--brazil-muted);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.brazil-dialect-translation > p {
+  margin: 6px 0 0;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.brazil-dialect-standard > p {
+  margin: 6px 0 0;
+  color: var(--brazil-ink);
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.brazil-dialect-meaning {
+  margin: 14px 0 0;
+  color: var(--brazil-muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.brazil-dialect-note {
+  margin: 18px 0 0;
+  color: var(--brazil-muted);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.brazil-dialect-audio-note {
+  margin: 12px 0 0;
+  color: var(--brazil-muted);
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+@media (max-width: 800px) {
+  .brazil-dialects-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .brazil-dialect-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .brazil-dialect-list > h3 {
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+  }
+
+  .brazil-dialect-group + .brazil-dialect-group {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 700px) {
+  .brazil-dialects-heading {
+    margin-bottom: 28px;
+  }
+
+  .brazil-dialects-heading > p:last-child {
+    font-size: 17px;
+  }
+
+  .brazil-dialect-list {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .brazil-dialect-list > h3 {
+    grid-column: auto;
+  }
+
+  .brazil-dialect-option {
+    align-items: flex-start;
+  }
+
+  .brazil-dialect-option > span:last-child {
+    text-align: right;
+  }
+
+  .brazil-dialect-detail {
+    padding: 20px;
+  }
+
+  .brazil-dialect-example {
+    padding: 16px;
+  }
+}

@@ -1,0 +1,75 @@
+.france-navbar {
+  position: absolute;
+  z-index: 20;
+  inset: 0;
+  pointer-events: none;
+}
+
+.france-navbar .france-back-link,
+.france-navbar .france-language-switch,
+.france-navbar .france-tool-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #fff;
+  font-size: 14px;
+  text-decoration: none;
+  pointer-events: auto;
+}
+
+.france-navbar .france-back-link {
+  position: absolute;
+  top: 32px;
+  left: max(24px, 5%);
+}
+
+.france-navbar .france-quick-nav {
+  position: absolute;
+  top: 32px;
+  right: max(24px, 5%);
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  pointer-events: auto;
+}
+
+.france-navbar .france-language-switch {
+  gap: 8px;
+}
+
+.france-navbar svg {
+  flex-shrink: 0;
+  font-size: 16px;
+}
+
+.france-navbar .france-language-switch button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.france-navbar .france-language-switch button[aria-pressed="true"],
+.france-navbar .france-tool-link[aria-current="page"] {
+  color: var(--france-blue-soft);
+  font-weight: 700;
+}
+
+.france-navbar .france-back-link:hover,
+.france-navbar .france-language-switch button:hover,
+.france-navbar .france-tool-link:hover {
+  color: var(--france-blue-soft);
+}
+
+.france-navbar :focus-visible {
+  outline: 2px solid var(--france-cream);
+  outline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+  .france-navbar {
+    display: none;
+  }
+}

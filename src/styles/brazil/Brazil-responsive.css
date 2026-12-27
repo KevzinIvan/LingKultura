@@ -1,0 +1,147 @@
+@media (max-width: 900px) {
+  .brazil-description {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding: 28px;
+    border-radius: 20px;
+    font-size: 18px;
+  }
+
+  .brazil-description-copy h2 {
+    font-size: 32px;
+  }
+
+  .brazil-flag-figure {
+    width: 100%;
+    max-width: 360px;
+    transform: none;
+  }
+
+  .brazil-pillar-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .brazil-summary {
+    min-height: 100svh;
+  }
+
+  .brazil-summary-inner {
+    width: min(100% - 32px, 1120px);
+    padding: 72px 0 24px;
+  }
+
+  .brazil-navbar {
+    display: none;
+  }
+
+  .brazil-intro {
+    padding-bottom: 32px;
+  }
+
+  .brazil-intro h1 {
+    font-size: clamp(64px, 20vw, 92px);
+  }
+
+  .brazil-lead {
+    font-size: 17px;
+  }
+
+  .brazil-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .brazil-facts > div {
+    min-height: 92px;
+    padding: 16px 10px;
+  }
+
+  .brazil-facts > div:nth-child(2) {
+    border-right: 0;
+  }
+
+  .brazil-facts > div:nth-child(-n + 2) {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.19);
+  }
+
+  .brazil-content {
+    width: min(100% - 32px, 90%);
+    padding: 56px 0 80px;
+  }
+
+  .brazil-content > hr {
+    margin: 80px 0 48px;
+  }
+
+  .brazil-story-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding-top: 56px;
+  }
+
+  .brazil-story-gallery-first .brazil-story-gallery {
+    order: -1;
+  }
+
+  .brazil-story-copy h2 {
+    font-size: clamp(36px, 12vw, 52px);
+  }
+
+  .brazil-story-gallery {
+    width: 100%;
+    height: 520px;
+  }
+
+  .brazil-story-section,
+  .brazil-pillars,
+  .brazil-festivals {
+    padding-top: 56px;
+  }
+
+  .brazil-pillars-heading {
+    margin-bottom: 24px;
+  }
+
+  .brazil-pillars-heading > p:last-child {
+    font-size: 16px;
+  }
+
+  .brazil-pillar-grid {
+    gap: 12px;
+  }
+
+  .brazil-pillar-card {
+    padding: 18px 14px;
+  }
+
+  .brazil-pillar-category {
+    margin-top: 16px;
+    font-size: 12px;
+  }
+
+  .brazil-pillar-card h3 {
+    font-size: 20px;
+  }
+
+  .brazil-pillar-description {
+    font-size: 16px;
+  }
+
+  .brazil-story-description,
+  .brazil-festival-description {
+    font-size: 18px;
+  }
+
+  .brazil-festival-track {
+    height: clamp(300px, 80vw, 420px);
+  }
+
+  .brazil-festival-copy {
+    margin-top: 24px;
+  }
+
+  .brazil-festival-copy h2 {
+    font-size: clamp(36px, 12vw, 52px);
+  }
+}

@@ -1,0 +1,328 @@
+.france-dialects {
+  color: var(--france-ink);
+}
+
+.france-dialects-heading {
+  max-width: 760px;
+  margin: 0 auto 44px;
+  text-align: center;
+}
+
+.france-dialects-heading > .france-section-label {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.france-dialects-heading h2 {
+  margin: 14px 0;
+  font-size: clamp(36px, 5vw, 64px);
+  letter-spacing: -2px;
+}
+
+.france-dialects-heading > p:last-child {
+  font-size: 20px;
+  line-height: 1.65;
+}
+
+.france-dialects-layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.85fr) minmax(0, 1.15fr);
+  align-items: start;
+  gap: clamp(24px, 4vw, 56px);
+}
+
+.france-dialect-list,
+.france-dialect-detail {
+  min-width: 0;
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid rgba(23, 25, 29, 0.12);
+  border-radius: 12px;
+}
+
+.france-dialect-list > h3 {
+  margin: 0 0 24px;
+  color: var(--france-blue);
+  font-size: 24px;
+}
+
+.france-dialect-group + .france-dialect-group {
+  margin-top: 20px;
+}
+
+.france-dialect-group h4 {
+  margin: 0 0 8px;
+  color: var(--france-muted);
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.france-dialect-option {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 10px;
+  border: 0;
+  border-bottom: 1px solid rgba(23, 25, 29, 0.1);
+  background: transparent;
+  color: var(--france-ink);
+  text-align: left;
+  cursor: pointer;
+}
+
+.france-dialect-option > span:first-child {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.france-dialect-option > span:last-child {
+  color: var(--france-muted);
+  font-size: 13px;
+}
+
+.france-dialect-option[aria-pressed="true"] {
+  border-radius: 6px;
+  background: #f3f3f1;
+  color: var(--france-blue);
+}
+
+.france-dialect-option:focus-visible,
+.france-dialect-audio:focus-visible {
+  outline: 2px solid var(--france-blue);
+}
+
+.france-dialect-option:focus-visible {
+  outline-offset: 2px;
+}
+
+.france-dialect-audio:focus-visible {
+  outline-offset: 3px;
+}
+
+.france-dialect-area {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 12px;
+  color: var(--france-blue);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.france-dialect-detail > h3 {
+  margin: 0;
+  color: var(--france-blue);
+  font-size: clamp(32px, 4vw, 48px);
+  letter-spacing: -1px;
+}
+
+.france-dialect-family {
+  margin: 8px 0 0;
+  color: var(--france-blue);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.france-dialect-description {
+  margin: 14px 0 24px;
+  color: var(--france-muted);
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.france-dialect-example {
+  padding: 20px;
+  border-radius: 10px;
+  background: #f3f3f1;
+}
+
+.france-dialect-example > h4 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 18px;
+  color: var(--france-blue);
+  font-size: 15px;
+}
+
+.france-dialect-phrase {
+  margin: 0;
+  color: var(--france-blue);
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.france-dialect-reading {
+  margin: 6px 0 0;
+  color: var(--france-muted);
+  font-size: 15px;
+  font-style: italic;
+}
+
+.france-dialect-pronunciation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 6px 0 20px;
+}
+
+.france-dialect-pronunciation-guide,
+.france-dialect-usage {
+  margin-top: 16px;
+}
+
+.france-dialect-pronunciation-guide > span,
+.france-dialect-usage > span {
+  color: var(--france-muted);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.france-dialect-pronunciation-guide > p,
+.france-dialect-usage > p {
+  margin: 5px 0 0;
+  color: var(--france-ink);
+  font-size: 14px;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
+.france-dialect-audio {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid rgba(23, 25, 29, 0.16);
+  border-radius: 50%;
+  background: #e6e6e3;
+  color: var(--france-blue);
+  cursor: pointer;
+}
+
+.france-dialect-audio svg {
+  width: 17px;
+  height: 17px;
+}
+
+.france-dialect-audio:disabled {
+  border-color: rgba(23, 25, 29, 0.14);
+  color: #92999d;
+  cursor: not-allowed;
+}
+
+.france-dialect-audio:not(:disabled):hover {
+  border-color: var(--france-blue);
+  background: var(--france-blue);
+  color: #fff;
+}
+
+.france-dialect-translation,
+.france-dialect-standard {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(23, 25, 29, 0.12);
+}
+
+.france-dialect-translation > span,
+.france-dialect-standard > span {
+  color: var(--france-muted);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.france-dialect-translation > p {
+  margin: 6px 0 0;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.france-dialect-standard > p {
+  margin: 6px 0 0;
+  color: var(--france-ink);
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.france-dialect-meaning {
+  margin: 14px 0 0;
+  color: var(--france-muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.france-dialect-note {
+  margin: 18px 0 0;
+  color: var(--france-muted);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.france-dialect-audio-note {
+  margin: 12px 0 0;
+  color: var(--france-muted);
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+@media (max-width: 800px) {
+  .france-dialects-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .france-dialect-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .france-dialect-list > h3 {
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+  }
+
+  .france-dialect-group + .france-dialect-group {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 700px) {
+  .france-dialects-heading {
+    margin-bottom: 28px;
+  }
+
+  .france-dialects-heading > p:last-child {
+    font-size: 17px;
+  }
+
+  .france-dialect-list {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .france-dialect-list > h3 {
+    grid-column: auto;
+  }
+
+  .france-dialect-option {
+    align-items: flex-start;
+  }
+
+  .france-dialect-option > span:last-child {
+    text-align: right;
+  }
+
+  .france-dialect-detail {
+    padding: 20px;
+  }
+
+  .france-dialect-example {
+    padding: 16px;
+  }
+}

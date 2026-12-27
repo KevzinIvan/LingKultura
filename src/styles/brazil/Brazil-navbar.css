@@ -1,0 +1,75 @@
+.brazil-navbar {
+  position: absolute;
+  z-index: 20;
+  inset: 0;
+  pointer-events: none;
+}
+
+.brazil-navbar .brazil-back-link,
+.brazil-navbar .brazil-language-switch,
+.brazil-navbar .brazil-tool-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #fff;
+  font-size: 14px;
+  text-decoration: none;
+  pointer-events: auto;
+}
+
+.brazil-navbar .brazil-back-link {
+  position: absolute;
+  top: 32px;
+  left: max(24px, 5%);
+}
+
+.brazil-navbar .brazil-quick-nav {
+  position: absolute;
+  top: 32px;
+  right: max(24px, 5%);
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  pointer-events: auto;
+}
+
+.brazil-navbar .brazil-language-switch {
+  gap: 8px;
+}
+
+.brazil-navbar svg {
+  flex-shrink: 0;
+  font-size: 16px;
+}
+
+.brazil-navbar .brazil-language-switch button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.brazil-navbar .brazil-language-switch button[aria-pressed="true"],
+.brazil-navbar .brazil-tool-link[aria-current="page"] {
+  color: var(--brazil-yellow-soft);
+  font-weight: 700;
+}
+
+.brazil-navbar .brazil-back-link:hover,
+.brazil-navbar .brazil-language-switch button:hover,
+.brazil-navbar .brazil-tool-link:hover {
+  color: var(--brazil-yellow-soft);
+}
+
+.brazil-navbar :focus-visible {
+  outline: 2px solid var(--brazil-cream);
+  outline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+  .brazil-navbar {
+    display: none;
+  }
+}

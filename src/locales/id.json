@@ -503,6 +503,232 @@
         }
       }
   },
+  "france": {
+    "eyebrow": "MENJELAJAHI PRANCIS",
+    "title": "Prancis",
+    "intro": "Dari pesisir Atlantik hingga puncak Alpen, kenali tempat, cita rasa, dan ragam tutur yang membuat Prancis begitu beragam.",
+    "scroll": "Gulir untuk menjelajah",
+    "facts": {
+      "capital": { "label": "Ibu kota", "value": "Paris" },
+      "language": { "label": "Bahasa resmi", "value": "Bahasa Prancis" },
+      "region": { "label": "Kawasan", "value": "Eropa Barat" },
+      "majorCities": { "label": "Kota besar", "value": "Paris, Lyon, Marseille" }
+    },
+    "navigation": {
+      "pageTools": "Navigasi halaman Prancis",
+      "home": "Beranda",
+      "dialects": "Bahasa & dialek",
+      "landmarkGallery": "Galeri landmark Prancis",
+      "previousLandmark": "Landmark sebelumnya",
+      "nextLandmark": "Landmark berikutnya",
+      "cuisineGallery": "Galeri kuliner Prancis",
+      "previousCuisine": "Hidangan sebelumnya",
+      "nextCuisine": "Hidangan berikutnya",
+      "festivalGallery": "Galeri festival Prancis",
+      "festivalPagination": "Pilih festival Prancis",
+      "showFestival": "Tampilkan {{name}}",
+      "previousFestival": "Festival sebelumnya",
+      "nextFestival": "Festival berikutnya"
+    },
+    "sections": {
+      "landmarks": "Monuments — Landmark",
+      "cuisine": "Cuisine — Kuliner",
+      "festivals": "Fêtes — Festival"
+    },
+    "description": {
+      "eyebrow": "MENGENAL LEBIH DEKAT",
+      "title": "Satu negeri, beragam identitas lokal",
+      "copy": "Bentang alam dan sejarah Prancis berubah dari pesisir Atlantik menuju Alpen dan Laut Tengah. Bahasa Prancis adalah bahasa resmi nasional, sementara bahasa daerah seperti Breton, Occitan, Alsatian, Korsika, dan Basque memiliki sejarah lokal tersendiri. Kuliner, arsitektur, dan festival turut membentuk karakter setiap wilayah.",
+      "flagAlt": "Bendera Prancis berwarna biru, putih, dan merah",
+      "dialectLink": "Jelajahi bahasa daerah dan ragam tutur"
+    },
+    "seasons": {
+      "eyebrow": "LES SAISONS EN FRANCE · MUSIM DI PRANCIS",
+      "title": "Empat musim, beragam bentang alam",
+      "note": "Iklim Atlantik, Mediterania, kontinental, dan Alpen membuat tiap musim terasa berbeda di berbagai wilayah Prancis.",
+      "items": {
+        "spring": {
+          "period": "MARET – MEI",
+          "name": "Musim semi",
+          "description": "Taman dan kebun bermekaran, teras kafe kembali dibuka, dan pasar dipenuhi hasil bumi musiman."
+        },
+        "summer": {
+          "period": "JUNI – AGUSTUS",
+          "name": "Musim panas",
+          "description": "Hari-hari cerah yang panjang menghadirkan ladang lavender di Provence, pantai Mediterania yang ramai, dan festival luar ruang."
+        },
+        "autumn": {
+          "period": "SEPTEMBER – NOVEMBER",
+          "name": "Musim gugur",
+          "description": "Kebun anggur berubah keemasan, masa panen anggur dimulai, dan cuaca sejuk membawa hasil bumi daerah ke meja makan."
+        },
+        "winter": {
+          "period": "DESEMBER – FEBRUARI",
+          "name": "Musim dingin",
+          "description": "Salju menyelimuti Alpen, pasar musim dingin menerangi kota bersejarah, dan hidangan daerah yang hangat menemani musim."
+        }
+      }
+    },
+    "landmarks": {
+      "eiffelTower": {
+        "name": "Menara Eiffel",
+        "subtitle": "TOUR EIFFEL · IKON PARIS",
+        "place": "Paris",
+        "alt": "Menara Eiffel menjulang di atas kota Paris",
+        "description": "Dibangun untuk Pameran Dunia 1889, Menara Eiffel menjadi salah satu landmark Paris yang paling dikenal sekaligus simbol rekayasa modern."
+      },
+      "louvre": {
+        "name": "Museum Louvre",
+        "subtitle": "MUSÉE DU LOUVRE · BEKAS ISTANA KERAJAAN",
+        "place": "Paris",
+        "alt": "Museum Louvre di Paris",
+        "description": "Bekas istana kerajaan ini kini menjadi museum besar dengan koleksi dari berbagai zaman dan kebudayaan. Piramida kacanya, yang dibangun pada 1989, menandai pintu masuk utama museum."
+      },
+      "montSaintMichel": {
+        "name": "Mont-Saint-Michel",
+        "subtitle": "ABBAYE DU MONT · PULAU PASANG-SURUT NORMANDIA",
+        "place": "Normandia",
+        "alt": "Biara Mont-Saint-Michel di atas teluk pasang-surut",
+        "description": "Pulau pasang-surut ini memiliki biara abad pertengahan di puncaknya. Pasang-surut teluk yang dramatis dan jalan desa yang berliku menjadikannya bagian istimewa dari warisan Normandia."
+      },
+      "versailles": {
+        "name": "Istana Versailles",
+        "subtitle": "CHÂTEAU DE VERSAILLES · KEDIAMAN KERAJAAN",
+        "place": "Versailles, Île-de-France",
+        "alt": "Istana Versailles beserta taman geometrisnya",
+        "description": "Diperluas pada masa Louis XIV, istana dan tamannya menjadi pusat kekuasaan kerajaan. Kini Versailles merupakan museum sekaligus Situs Warisan Dunia UNESCO."
+      },
+      "notreDame": {
+        "name": "Katedral Notre-Dame de Paris",
+        "subtitle": "CATHÉDRALE NOTRE-DAME DE PARIS · MAHAKARYA GOTIK",
+        "place": "Île de la Cité, Paris",
+        "alt": "Katedral Notre-Dame menjulang di atas Île de la Cité, Paris",
+        "description": "Katedral abad pertengahan di Île de la Cité ini merupakan mahakarya arsitektur Gotik. Setelah kebakaran pada 2019, proses restorasi membawanya kembali dibuka pada Desember 2024."
+      }
+    },
+    "cuisine": {
+      "detailLabel": "SEKILAS",
+      "croissant": {
+        "name": "Croissant",
+        "type": "VIENNOISERIE · KLASIK TOKO ROTI",
+        "alt": "Croissant keemasan dengan lapisan pastri yang renyah",
+        "description": "Lapisan pastri bermenteganya yang renyah membuat croissant mudah ditemui di toko roti Prancis. Hidangan ini sering dinikmati saat sarapan, polos atau bersama kopi.",
+        "detail": "Pastri berlapis · sering disajikan saat sarapan"
+      },
+      "baguette": {
+        "name": "Baguette",
+        "type": "PAIN QUOTIDIEN · ROTI SEHARI-HARI",
+        "alt": "Baguette segar dengan kulit roti keemasan",
+        "description": "Dengan kulit yang renyah dan bagian dalam yang ringan, baguette menjadi bagian dari keseharian, mulai dari mampir ke toko roti hingga menemani makan bersama.",
+        "detail": "Roti berkulit renyah · memiliki banyak gaya lokal"
+      },
+      "ratatouille": {
+        "name": "Ratatouille",
+        "type": "SPÉCIALITÉ PROVENÇALE · HIDANGAN SAYUR",
+        "alt": "Seporsi ratatouille warna-warni dengan beragam sayuran",
+        "description": "Hidangan dari Provence ini memadukan sayuran seperti tomat, terung, zukini, dan paprika dengan minyak zaitun serta herba. Resep dan cara memasaknya beragam.",
+        "detail": "Tomat · terung · zukini · herba"
+      },
+      "crepe": {
+        "name": "Crêpe & galette",
+        "type": "CRÊPES & GALETTES · KHAS BRETAGNE",
+        "alt": "Crêpe yang baru dibuat di kedai kaki lima Paris",
+        "description": "Crêpe tipis dapat disajikan manis maupun gurih. Di Bretagne, galette dari tepung soba merupakan hidangan gurih khas yang sering diisi telur, keju, atau ham.",
+        "detail": "Crêpe dari gandum · galette dari soba"
+      },
+      "macarons": {
+        "name": "Macaron",
+        "type": "PÂTISSERIE PARISIENNE · PASTRI ALMOND",
+        "alt": "Macaron warna-warni Prancis tersusun berjajar",
+        "description": "Dua keping meringue almond yang ringan mengapit ganache, krim mentega, atau selai. Pastri berwarna-warni ini tersedia di toko patiseri di seluruh Prancis, dengan rasa yang beragam.",
+        "detail": "Meringue almond · isian ganache atau krim mentega"
+      }
+    },
+    "festivals": {
+      "items": {
+        "bastilleDay": {
+          "name": "Hari Nasional Prancis",
+          "place": "14 Juli · dirayakan secara nasional",
+          "alt": "Kerumunan merayakan di bawah bendera tiga warna Prancis",
+          "description": "Hari Nasional Prancis dirayakan dengan upacara, kegiatan publik, konser, dan kembang api. Paris menggelar parade militer besar, sementara kota dan lingkungan lainnya memiliki perayaan masing-masing."
+        },
+        "feteDeLaMusique": {
+          "name": "Fête de la Musique",
+          "place": "21 Juni · dirayakan secara nasional",
+          "alt": "Musisi tampil di festival musik luar ruang di Prancis",
+          "description": "Digelar saat titik balik matahari musim panas, perayaan musik ini menghadirkan pertunjukan gratis oleh musisi amatir dan profesional di jalan serta ruang publik. Acara ini dimulai di Prancis pada 1982."
+        },
+        "niceCarnival": {
+          "name": "Karnaval Nice",
+          "place": "Nice · musim dingin",
+          "alt": "Parade karnaval yang meriah di Nice",
+          "description": "Salah satu acara musim dingin paling dikenal di Riviera ini menghadirkan parade, kendaraan hias yang rumit, dan perayaan bertema bunga di kota Nice."
+        },
+        "christmasMarkets": {
+          "name": "Pasar Natal Alsace",
+          "place": "Alsace · November–Desember",
+          "alt": "Lampu perayaan dan rumah tradisional di pasar Natal Alsace",
+          "description": "Di Strasbourg, Colmar, dan kota-kota Alsace lainnya, pasar musiman memenuhi jalan bersejarah dengan kerajinan, dekorasi, dan makanan daerah selama liburan musim dingin."
+        },
+        "lyonNationalDay": {
+          "name": "Kembang Api 14 Juli di Lyon",
+          "place": "14 Juli · Lyon, di tepi sungai Rhône",
+          "alt": "Kembang api merah muda di langit Lyon saat perayaan 14 Juli",
+          "description": "Kembang api 14 Juli di Lyon mengundang kerumunan ke tepian sungai Rhône untuk berkumpul di bawah langit malam. Pertunjukan ini menjadi salah satu wujud perayaan Hari Nasional Prancis di tingkat lokal."
+        }
+      }
+    },
+    "dialects": {
+      "eyebrow": "RAGAM SUARA DAERAH",
+      "title": "Bahasa dan ragam tutur",
+      "intro": "Kenali beberapa bahasa bersejarah dan ragam daerah di Prancis. Istilah “dialek” tidak mencakup semuanya: sejumlah bahasa memiliki sejarahnya sendiri dan bukan turunan dari bahasa Prancis.",
+      "listLabel": "Bahasa dan ragam tutur di Prancis",
+      "listTitle": "Jelajahi suara daerah",
+      "groups": {
+        "regionalLanguages": "Bahasa daerah bersejarah",
+        "frenchVarieties": "Ragam bahasa Prancis"
+      },
+      "note": "Bahasa Prancis adalah bahasa resmi nasional. Contoh ini tidak mencakup semuanya; nama, penggunaan, dan pengakuan suatu bahasa dapat berbeda antarkomunitas maupun penutur.",
+      "items": {
+        "breton": {
+          "name": "Breton",
+          "area": "Bretagne",
+          "family": "Keltik · cabang Britonik",
+          "description": "Breton adalah bahasa Keltik yang memiliki hubungan sejarah dengan bahasa Welsh dan Cornish. Breton bukan dialek bahasa Prancis; penggunaannya dan upaya pelestariannya tetap menjadi bagian dari kehidupan di Bretagne."
+        },
+        "occitan": {
+          "name": "Occitan",
+          "area": "Prancis selatan",
+          "family": "Bahasa Roman",
+          "description": "Occitan merujuk pada bahasa dengan beberapa ragam daerah di Prancis selatan, termasuk Provençal. Nama lokal, bentuk tutur, dan penggunaannya dalam keseharian berbeda-beda di setiap kawasan."
+        },
+        "alsatian": {
+          "name": "Alsatian",
+          "area": "Alsace",
+          "family": "Jermanik · ragam Alemannik dan Franka",
+          "description": "Alsatian adalah sebutan luas bagi ragam bahasa Jerman Hulu yang secara historis dituturkan di Alsace. Bahasa ini berbeda secara linguistik dari bahasa Prancis; penggunaannya dalam keseharian bervariasi antargenerasi dan komunitas."
+        },
+        "corsican": {
+          "name": "Bahasa Korsika",
+          "area": "Korsika",
+          "family": "Roman · Italo-Roman",
+          "description": "Bahasa Korsika memiliki hubungan sejarah erat dengan bahasa-bahasa di Semenanjung Italia. Ragam lokal dan kehadiran budayanya tetap menjadi bagian penting dari kehidupan di pulau tersebut."
+        },
+        "basque": {
+          "name": "Basque",
+          "area": "Wilayah Basque Prancis",
+          "family": "Bahasa isolat",
+          "description": "Bahasa Basque, atau Euskara, dituturkan di kedua sisi perbatasan Prancis dan Spanyol. Bahasa ini tidak berkerabat dengan bahasa Roman di sekitarnya dan memiliki beberapa ragam daerah."
+        },
+        "regionalFrench": {
+          "name": "Bahasa Prancis daerah",
+          "area": "Seluruh Prancis",
+          "family": "Bahasa Prancis · aksen dan kosakata daerah",
+          "description": "Pelafalan, kosakata, dan ungkapan bahasa Prancis berbeda menurut tempat dan penuturnya. Ragam daerah ini hidup berdampingan dengan bahasa-bahasa bersejarah lainnya."
+        }
+      }
+    }
+  },
   "america": {
         "eyebrow": "JELAJAHI AMERIKA UTARA",
         "title": "Amerika",
