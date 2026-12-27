@@ -6,7 +6,7 @@ export const CATEGORY_META = {
 }
 
 export const missions = [
-  // ================= LANGUAGE (5) =================
+  // ================= LANGUAGE (7) =================
   {
     id: 'lang-japan-dialects',
     category: 'language',
@@ -278,8 +278,120 @@ export const missions = [
       ],
     },
   },
+  {
+    id: 'lang-france-expressions',
+    category: 'language',
+    difficulty: 'easy',
+    minutes: 12,
+    points: 120,
+    featured: false,
+    stamp: {
+      code: 'LANG-FR',
+      region: 'FRANCE',
+      color: '#c4f36a',
+      icon: 'message',
+      name: { en: 'French Expressions', id: 'Ungkapan Bahasa Prancis' },
+    },
+    resource: {
+      path: '/country/france/dialects',
+      label: {
+        en: 'French Regional Expressions Guide',
+        id: 'Panduan Ungkapan Daerah Prancis',
+      },
+    },
+    title: {
+      en: 'Language & Expressions: Everyday French',
+      id: 'Bahasa & Ungkapan: Bahasa Prancis Sehari-hari',
+    },
+    summary: {
+      en: 'Practice everyday French greetings and discover how regional languages and expressions add to France’s linguistic diversity.',
+      id: 'Latih sapaan sehari-hari dalam bahasa Prancis dan kenali keragaman bahasa serta ungkapan daerah di Prancis.',
+    },
+    objectives: {
+      en: [
+        'Understand common French greetings and polite expressions.',
+        'Recognize that regional languages are part of France’s linguistic heritage.',
+        'Compare a regional expression with standard French.',
+      ],
+      id: [
+        'Memahami sapaan dan ungkapan sopan yang umum dalam bahasa Prancis.',
+        'Mengenali bahasa daerah sebagai bagian dari warisan linguistik Prancis.',
+        'Membandingkan ungkapan daerah dengan bahasa Prancis standar.',
+      ],
+    },
+    steps: {
+      en: [
+        'Open the French Regional Expressions guide below.',
+        'Listen to examples from Parisian French and at least one region.',
+        'Read each phrase and compare its meaning with standard French.',
+        'Complete the quiz below to earn this badge.',
+      ],
+      id: [
+        'Buka Panduan Ungkapan Daerah Prancis melalui tautan di bawah.',
+        'Dengarkan contoh bahasa Prancis Paris dan minimal satu wilayah lain.',
+        'Baca setiap ungkapan dan bandingkan artinya dengan bahasa Prancis standar.',
+        'Kerjakan kuis di bawah untuk mendapatkan lencana ini.',
+      ],
+    },
+  },
+  {
+    id: 'lang-brazil-expressions',
+    category: 'language',
+    difficulty: 'easy',
+    minutes: 12,
+    points: 120,
+    featured: false,
+    stamp: {
+      code: 'LANG-BR',
+      region: 'BRAZIL',
+      color: '#c4f36a',
+      icon: 'message',
+      name: { en: 'Brazilian Portuguese', id: 'Bahasa Portugis Brasil' },
+    },
+    resource: {
+      path: '/country/brazil/dialects',
+      label: {
+        en: 'Brazilian Portuguese Expressions Guide',
+        id: 'Panduan Ungkapan Portugis Brasil',
+      },
+    },
+    title: {
+      en: 'Language & Expressions: Portuguese in Brazil',
+      id: 'Bahasa & Ungkapan: Bahasa Portugis di Brasil',
+    },
+    summary: {
+      en: 'Explore greetings and regional expressions in Brazilian Portuguese, from the Amazon to the southern states.',
+      id: 'Jelajahi sapaan dan ungkapan daerah dalam bahasa Portugis Brasil, dari wilayah Amazon hingga negara bagian di selatan.',
+    },
+    objectives: {
+      en: [
+        'Understand common Brazilian Portuguese greetings and expressions.',
+        'Recognize examples of regional speech across Brazil.',
+        'Compare a local phrase with its meaning in English or Indonesian.',
+      ],
+      id: [
+        'Memahami sapaan dan ungkapan umum dalam bahasa Portugis Brasil.',
+        'Mengenali contoh ragam tutur dari berbagai wilayah Brasil.',
+        'Membandingkan ungkapan setempat dengan artinya dalam bahasa Indonesia atau Inggris.',
+      ],
+    },
+    steps: {
+      en: [
+        'Open the Brazilian Portuguese Expressions guide below.',
+        'Choose examples from at least two regions and listen to them.',
+        'Read their meanings and pronunciation guides.',
+        'Complete the quiz below to earn this badge.',
+      ],
+      id: [
+        'Buka Panduan Ungkapan Portugis Brasil melalui tautan di bawah.',
+        'Pilih contoh dari minimal dua wilayah dan dengarkan ungkapannya.',
+        'Baca arti dan panduan pelafalannya.',
+        'Kerjakan kuis di bawah untuk mendapatkan lencana ini.',
+      ],
+    },
+  },
 
-  // ================= CULTURE (5) =================
+  // ================= CULTURE (7) =================
   {
     id: 'cult-japan-seasons',
     category: 'culture',
@@ -547,6 +659,118 @@ export const missions = [
         'Buka Panduan Budaya Indonesia melalui tautan di bawah.',
         'Jelajahi minimal satu landmark, satu hidangan, dan satu pertunjukan budaya.',
         'Catat tempat dan konteks budaya dari tiap contoh.',
+        'Kerjakan kuis di bawah untuk mendapatkan lencana ini.',
+      ],
+    },
+  },
+  {
+    id: 'cult-france-heritage',
+    category: 'culture',
+    difficulty: 'medium',
+    minutes: 18,
+    points: 140,
+    featured: false,
+    stamp: {
+      code: 'CULT-FR',
+      region: 'FRANCE',
+      color: '#ff9d66',
+      icon: 'compass',
+      name: { en: 'French Heritage', id: 'Warisan Prancis' },
+    },
+    resource: {
+      path: '/country/france',
+      label: {
+        en: 'France Culture Guide',
+        id: 'Panduan Budaya Prancis',
+      },
+    },
+    title: {
+      en: 'Culture & Heritage: Discover France',
+      id: 'Budaya & Warisan: Mengenal Prancis',
+    },
+    summary: {
+      en: 'Explore French landmarks, regional cuisine, and celebrations that reflect the country’s varied local identities.',
+      id: 'Jelajahi landmark, kuliner daerah, dan perayaan Prancis yang mencerminkan beragam identitas lokal.',
+    },
+    objectives: {
+      en: [
+        'Connect a landmark with its place and historical context.',
+        'Recognize how regional food traditions reflect local culture.',
+        'Explore celebrations and heritage beyond Paris.',
+      ],
+      id: [
+        'Menghubungkan landmark dengan lokasi dan konteks sejarahnya.',
+        'Mengenali cara tradisi kuliner daerah mencerminkan budaya setempat.',
+        'Menjelajahi perayaan dan warisan budaya di luar Paris.',
+      ],
+    },
+    steps: {
+      en: [
+        'Open the France Culture Guide below.',
+        'Explore a landmark, a regional dish, and a local celebration.',
+        'Note what each example reveals about French history or regional life.',
+        'Complete the quiz below to earn this badge.',
+      ],
+      id: [
+        'Buka Panduan Budaya Prancis melalui tautan di bawah.',
+        'Jelajahi sebuah landmark, hidangan daerah, dan perayaan setempat.',
+        'Catat hal yang ditunjukkan tiap contoh tentang sejarah atau kehidupan daerah Prancis.',
+        'Kerjakan kuis di bawah untuk mendapatkan lencana ini.',
+      ],
+    },
+  },
+  {
+    id: 'cult-brazil-heritage',
+    category: 'culture',
+    difficulty: 'medium',
+    minutes: 18,
+    points: 140,
+    featured: false,
+    stamp: {
+      code: 'CULT-BR',
+      region: 'BRAZIL',
+      color: '#ff9d66',
+      icon: 'compass',
+      name: { en: 'Brazilian Heritage', id: 'Warisan Budaya Brasil' },
+    },
+    resource: {
+      path: '/country/brazil',
+      label: {
+        en: 'Brazil Culture Guide',
+        id: 'Panduan Budaya Brasil',
+      },
+    },
+    title: {
+      en: 'Culture & Heritage: Explore Brazil',
+      id: 'Budaya & Warisan: Menjelajahi Brasil',
+    },
+    summary: {
+      en: 'Discover Brazil’s diverse cultural heritage through its landmarks, regional cuisine, music, and celebrations.',
+      id: 'Kenali keragaman warisan budaya Brasil melalui landmark, kuliner daerah, musik, dan perayaannya.',
+    },
+    objectives: {
+      en: [
+        'Identify how Brazil’s geography and communities shape regional culture.',
+        'Connect a traditional dish or music style with its cultural context.',
+        'Recognize the diversity of Brazilian celebrations and heritage.',
+      ],
+      id: [
+        'Mengenali pengaruh geografi dan komunitas terhadap budaya daerah Brasil.',
+        'Menghubungkan hidangan tradisional atau gaya musik dengan konteks budayanya.',
+        'Memahami keragaman perayaan dan warisan budaya Brasil.',
+      ],
+    },
+    steps: {
+      en: [
+        'Open the Brazil Culture Guide below.',
+        'Explore a landmark, a regional dish, and a music or festival tradition.',
+        'Read how each example connects to Brazil’s regional communities.',
+        'Complete the quiz below to earn this badge.',
+      ],
+      id: [
+        'Buka Panduan Budaya Brasil melalui tautan di bawah.',
+        'Jelajahi sebuah landmark, hidangan daerah, serta tradisi musik atau festival.',
+        'Baca hubungan tiap contoh dengan komunitas daerah di Brasil.',
         'Kerjakan kuis di bawah untuk mendapatkan lencana ini.',
       ],
     },

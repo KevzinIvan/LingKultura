@@ -10,27 +10,37 @@ const dialectGroups = [
   { id: "south", dialects: ["gaucho"] },
 ];
 
+const dialectAudioFiles = {
+  amazonian: "Amazonian.mp3",
+  northeastern: "Northeastern.mp3",
+  baiano: "Baiano.mp3",
+  carioca: "Carioca.mp3",
+  caipira: "Caipira.mp3",
+  gaucho: "Southern.mp3",
+};
+
 function BrazilDialects() {
   const [selectedDialect, setSelectedDialect] = useState("amazonian");
   const [isPlaying, setIsPlaying] = useState(false);
   const [audioError, setAudioError] = useState(false);
-  const utteranceRef = useRef(null);
+  const audioRef = useRef(null);
   const { t } = useTranslation();
   const selected = `brazil.dialects.items.${selectedDialect}`;
 
   const stopPhrase = () => {
-    utteranceRef.current = null;
-    if (typeof window !== "undefined" && "speechSynthesis" in window) {
-      window.speechSynthesis.cancel();
+    if (audioRef.current) {
+      audioRef.current.pause();
+      audioRef.current.currentTime = 0;
+      audioRef.current = null;
     }
     setIsPlaying(false);
   };
 
   useEffect(
     () => () => {
-      utteranceRef.current = null;
-      if (typeof window !== "undefined" && "speechSynthesis" in window) {
-        window.speechSynthesis.cancel();
+      if (audioRef.current) {
+        audioRef.current.pause();
+        audioRef.current = null;
       }
     },
     [],
@@ -50,35 +60,36 @@ function BrazilDialects() {
     }
 
     setAudioError(false);
-    if (
-      typeof window === "undefined" ||
-      !("speechSynthesis" in window) ||
-      !("SpeechSynthesisUtterance" in window)
-    ) {
-      setAudioError(true);
-      return;
-    }
-
     stopPhrase();
-    const utterance = new SpeechSynthesisUtterance(t(`${selected}.phrase`));
-    utterance.lang = "pt-BR";
-    utterance.onend = () => {
-      if (utteranceRef.current === utterance) {
-        utteranceRef.current = null;
+    const audioFile = dialectAudioFiles[selectedDialect];
+    const audio = new Audio(
+      `${import.meta.env.BASE_URL}audio/brazil-dialects/${encodeURIComponent(audioFile)}`,
+    );
+    audioRef.current = audio;
+
+    audio.addEventListener("ended", () => {
+      if (audioRef.current === audio) {
+        audioRef.current = null;
         setIsPlaying(false);
       }
-    };
-    utterance.onerror = () => {
-      if (utteranceRef.current === utterance) {
-        utteranceRef.current = null;
+    });
+
+    audio.addEventListener("error", () => {
+      if (audioRef.current === audio) {
+        audioRef.current = null;
         setIsPlaying(false);
         setAudioError(true);
       }
-    };
+    });
 
-    utteranceRef.current = utterance;
     setIsPlaying(true);
-    window.speechSynthesis.speak(utterance);
+    audio.play().catch(() => {
+      if (audioRef.current === audio) {
+        audioRef.current = null;
+        setIsPlaying(false);
+        setAudioError(true);
+      }
+    });
   };
 
   return (

@@ -875,6 +875,274 @@ export const missionQuizzes = {
     },
   ],
 
+  'lang-france-expressions': [
+    {
+      id: 'q1',
+      prompt: {
+        en: 'What is “Ça va ?” commonly used to ask in informal French?',
+        id: 'Apa yang biasanya ditanyakan dengan “Ça va ?” dalam percakapan informal bahasa Prancis?',
+      },
+      options: {
+        en: ['How are you?', 'Where is the station?', 'What time is it?', 'Would you like some water?'],
+        id: ['Apa kabar?', 'Di mana stasiunnya?', 'Pukul berapa sekarang?', 'Apakah kamu ingin minum air?'],
+      },
+      answer: 0,
+      explanation: {
+        en: '“Ça va ?” is a friendly informal check-in used throughout France.',
+        id: '“Ça va ?” adalah sapaan informal yang ramah dan digunakan di berbagai wilayah Prancis.',
+      },
+    },
+    {
+      id: 'q2',
+      prompt: {
+        en: 'Which regional language is spoken in Brittany and has Celtic roots?',
+        id: 'Bahasa daerah mana yang dituturkan di Bretagne dan berakar dari rumpun Keltik?',
+      },
+      options: {
+        en: ['Breton', 'Alsatian', 'Occitan', 'Norman'],
+        id: ['Breton', 'Alsatian', 'Occitan', 'Norman'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Breton is a Celtic language with historical ties to Welsh and Cornish.',
+        id: 'Breton adalah bahasa Keltik yang memiliki hubungan sejarah dengan bahasa Welsh dan Cornish.',
+      },
+    },
+    {
+      id: 'q3',
+      prompt: {
+        en: 'What does the Norman greeting “Boujou” mean?',
+        id: 'Apa arti sapaan Norman “Boujou”?',
+      },
+      options: {
+        en: ['Hello', 'Thank you', 'See you tomorrow', 'I am hungry'],
+        id: ['Halo', 'Terima kasih', 'Sampai jumpa besok', 'Saya lapar'],
+      },
+      answer: 0,
+      explanation: {
+        en: '“Boujou” is a familiar regional greeting used in parts of Normandy.',
+        id: '“Boujou” adalah sapaan akrab daerah yang digunakan di sebagian wilayah Normandia.',
+      },
+    },
+    {
+      id: 'q4',
+      prompt: {
+        en: 'How should France’s regional languages be understood in relation to French?',
+        id: 'Bagaimana bahasa daerah di Prancis sebaiknya dipahami dalam kaitannya dengan bahasa Prancis?',
+      },
+      options: {
+        en: ['Some are distinct languages with their own histories, not simply French dialects.', 'They are all formal versions of standard French.', 'They are spoken only outside France.', 'They all use the same vocabulary and pronunciation.'],
+        id: ['Sebagian merupakan bahasa tersendiri dengan sejarah masing-masing, bukan sekadar dialek bahasa Prancis.', 'Semuanya adalah bentuk formal bahasa Prancis baku.', 'Semuanya hanya dituturkan di luar Prancis.', 'Semuanya menggunakan kosakata dan pelafalan yang sama.'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Languages such as Breton, Occitan, and Alsatian have distinct histories and are not all dialects of French.',
+        id: 'Bahasa seperti Breton, Occitan, dan Alsatian memiliki sejarah tersendiri dan tidak semuanya merupakan dialek bahasa Prancis.',
+      },
+    },
+  ],
+
+  'lang-brazil-expressions': [
+    {
+      id: 'q1',
+      prompt: {
+        en: 'Which language is Brazil’s national official language?',
+        id: 'Apa bahasa resmi nasional Brasil?',
+      },
+      options: {
+        en: ['Portuguese', 'Spanish', 'French', 'Italian'],
+        id: ['Bahasa Portugis', 'Bahasa Spanyol', 'Bahasa Prancis', 'Bahasa Italia'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Portuguese is Brazil’s national official language, alongside many Indigenous and immigrant languages.',
+        id: 'Bahasa Portugis adalah bahasa resmi nasional Brasil, bersama keberadaan banyak bahasa masyarakat adat dan bahasa imigran.',
+      },
+    },
+    {
+      id: 'q2',
+      prompt: {
+        en: 'What does the everyday greeting “Oi, tudo bem?” mean?',
+        id: 'Apa arti sapaan sehari-hari “Oi, tudo bem?”?',
+      },
+      options: {
+        en: ['Hi, how are you?', 'Good night, see you later.', 'Please come inside.', 'I would like some coffee.'],
+        id: ['Hai, apa kabar?', 'Selamat malam, sampai jumpa.', 'Silakan masuk.', 'Saya ingin minum kopi.'],
+      },
+      answer: 0,
+      explanation: {
+        en: '“Oi” means “hi,” and “tudo bem?” is a common way to ask how someone is doing.',
+        id: '“Oi” berarti “hai”, sedangkan “tudo bem?” adalah cara umum menanyakan kabar seseorang.',
+      },
+    },
+    {
+      id: 'q3',
+      prompt: {
+        en: 'In the Bahia example “Oxente, que dia bonito!”, what does “Oxente” express?',
+        id: 'Dalam contoh dari Bahia “Oxente, que dia bonito!”, apa fungsi ungkapan “Oxente”?',
+      },
+      options: {
+        en: ['An expressive reaction or surprise', 'A formal farewell', 'A name for a local dish', 'A direction to the beach'],
+        id: ['Reaksi ekspresif atau keterkejutan', 'Ungkapan perpisahan formal', 'Nama hidangan setempat', 'Petunjuk arah ke pantai'],
+      },
+      answer: 0,
+      explanation: {
+        en: '“Oxente” is a familiar interjection in parts of the Northeast; its meaning depends on context.',
+        id: '“Oxente” adalah seruan akrab di sebagian wilayah Timur Laut; maknanya bergantung pada konteks.',
+      },
+    },
+    {
+      id: 'q4',
+      prompt: {
+        en: 'What does the Brazil regional voices guide emphasize?',
+        id: 'Apa yang ditekankan panduan ragam tutur daerah Brasil?',
+      },
+      options: {
+        en: ['Accents and expressions vary across regions and speakers.', 'Every person in a region speaks in exactly the same way.', 'Regional expressions are used only in formal writing.', 'Brazil has no Indigenous or immigrant languages.'],
+        id: ['Aksen dan ungkapan berbeda menurut wilayah dan penuturnya.', 'Semua orang di suatu wilayah berbicara dengan cara yang persis sama.', 'Ungkapan daerah hanya digunakan dalam tulisan formal.', 'Brasil tidak memiliki bahasa masyarakat adat atau bahasa imigran.'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Brazilian Portuguese has varied regional accents and expressions, and examples do not represent every speaker.',
+        id: 'Bahasa Portugis Brasil memiliki aksen dan ungkapan daerah yang beragam; contoh tidak mewakili semua penutur.',
+      },
+    },
+  ],
+
+  'cult-france-heritage': [
+    {
+      id: 'q1',
+      prompt: {
+        en: 'What was the Eiffel Tower built for?',
+        id: 'Untuk acara apa Menara Eiffel dibangun?',
+      },
+      options: {
+        en: ['The 1889 Exposition Universelle', 'The 1900 Olympic Games', 'The French Revolution of 1789', 'The opening of the Louvre'],
+        id: ['Exposition Universelle tahun 1889', 'Olimpiade tahun 1900', 'Revolusi Prancis tahun 1789', 'Pembukaan Museum Louvre'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'The Eiffel Tower was built for the 1889 Exposition Universelle in Paris.',
+        id: 'Menara Eiffel dibangun untuk Exposition Universelle tahun 1889 di Paris.',
+      },
+    },
+    {
+      id: 'q2',
+      prompt: {
+        en: 'On what date is France’s National Day celebrated?',
+        id: 'Pada tanggal berapa Hari Nasional Prancis dirayakan?',
+      },
+      options: {
+        en: ['14 July', '1 May', '11 November', '21 June'],
+        id: ['14 Juli', '1 Mei', '11 November', '21 Juni'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'France’s National Day is celebrated on 14 July with gatherings and events across the country.',
+        id: 'Hari Nasional Prancis dirayakan pada 14 Juli dengan berbagai acara dan pertemuan di seluruh negeri.',
+      },
+    },
+    {
+      id: 'q3',
+      prompt: {
+        en: 'Which region is ratatouille associated with?',
+        id: 'Wilayah mana yang dikenal dengan hidangan ratatouille?',
+      },
+      options: {
+        en: ['Provence', 'Brittany', 'Normandy', 'Alsace'],
+        id: ['Provence', 'Bretagne', 'Normandia', 'Alsace'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Ratatouille is a Provençal vegetable dish, though recipes vary.',
+        id: 'Ratatouille adalah hidangan sayuran khas Provençal, meskipun resepnya beragam.',
+      },
+    },
+    {
+      id: 'q4',
+      prompt: {
+        en: 'Where does the well-known winter Nice Carnival take place?',
+        id: 'Di mana Nice Carnival yang terkenal sebagai perayaan musim dingin berlangsung?',
+      },
+      options: {
+        en: ['Nice on the French Riviera', 'Lyon in the Alps', 'Lille on the Belgian border', 'Bordeaux on the Atlantic coast'],
+        id: ['Nice di French Riviera', 'Lyon di kawasan Alpen', 'Lille di perbatasan Belgia', 'Bordeaux di pesisir Atlantik'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Nice Carnival brings parades and celebrations to the city of Nice on the Riviera.',
+        id: 'Nice Carnival menghadirkan parade dan perayaan di kota Nice, kawasan Riviera.',
+      },
+    },
+  ],
+
+  'cult-brazil-heritage': [
+    {
+      id: 'q1',
+      prompt: {
+        en: 'Which city is home to the Amazon Theatre?',
+        id: 'Di kota mana Amazon Theatre berada?',
+      },
+      options: {
+        en: ['Manaus', 'Rio de Janeiro', 'Brasília', 'Recife'],
+        id: ['Manaus', 'Rio de Janeiro', 'Brasília', 'Recife'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'The Amazon Theatre opened in 1896 in Manaus during the rubber boom.',
+        id: 'Amazon Theatre dibuka pada tahun 1896 di Manaus, pada masa kejayaan karet.',
+      },
+    },
+    {
+      id: 'q2',
+      prompt: {
+        en: 'What is a main ingredient in feijoada?',
+        id: 'Apa bahan utama dalam feijoada?',
+      },
+      options: {
+        en: ['Black beans', 'Rice noodles', 'Cassava leaves', 'Cornmeal'],
+        id: ['Kacang hitam', 'Mi beras', 'Daun singkong', 'Tepung jagung'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Feijoada is a slow-cooked black-bean stew, commonly served with rice and other sides.',
+        id: 'Feijoada adalah semur kacang hitam yang dimasak perlahan dan biasanya disajikan dengan nasi serta pelengkap lainnya.',
+      },
+    },
+    {
+      id: 'q3',
+      prompt: {
+        en: 'Which traditions are featured in Recife’s Carnaval?',
+        id: 'Tradisi apa yang ditampilkan dalam Carnaval di Recife?',
+      },
+      options: {
+        en: ['Frevo, maracatu, blocos, and giant puppets', 'Ice sculptures and alpine skiing', 'Dragon boats and lantern processions', 'Opera and masked court balls'],
+        id: ['Frevo, maracatu, blocos, dan boneka raksasa', 'Patung es dan ski Alpen', 'Perahu naga dan prosesi lampion', 'Opera dan pesta topeng kerajaan'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Recife’s celebrations include frevo, maracatu, blocos, and giant puppets rooted in local traditions.',
+        id: 'Perayaan di Recife mencakup frevo, maracatu, blocos, dan boneka raksasa yang berakar pada tradisi setempat.',
+      },
+    },
+    {
+      id: 'q4',
+      prompt: {
+        en: 'What often features in Brazil’s Festa Junina celebrations?',
+        id: 'Apa yang sering menjadi bagian dari perayaan Festa Junina di Brasil?',
+      },
+      options: {
+        en: ['Quadrilha dances, forró, bonfires, and corn-based foods', 'Cherry-blossom viewing and tea ceremonies', 'A parade marking the 1889 exposition', 'A winter carnival with flower floats'],
+        id: ['Tari quadrilha, forró, api unggun, dan makanan berbahan jagung', 'Melihat bunga sakura dan upacara minum teh', 'Parade untuk memperingati pameran tahun 1889', 'Karnaval musim dingin dengan kendaraan hias bunga'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Festa Junina brings communities together in June for dances, music, bonfires, games, and foods made with corn.',
+        id: 'Festa Junina mempertemukan komunitas pada bulan Juni melalui tarian, musik, api unggun, permainan, dan makanan berbahan jagung.',
+      },
+    },
+  ],
+
   // ================= LEADERSHIP =================
   'lead-join-team': [
     {

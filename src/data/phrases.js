@@ -94,4 +94,42 @@ export const dailyPhrases = [
     region: 'Global',
     accent: '#c4f36a',
   },
+  {
+    id: 'phrase-fr-1',
+    language: 'French',
+    languageId: 'Bahasa Prancis',
+    code: 'FR',
+    audio: 'audio/france-dialects/Ça-va.mp3',
+    phrase: 'Ça va ?',
+    pronunciation: '/sa va/',
+    meaning: {
+      en: 'How are you? / Are you okay?',
+      id: 'Apa kabar? / Apakah kamu baik-baik saja?',
+    },
+    usage: {
+      en: 'A friendly, informal check-in used in everyday conversation.',
+      id: 'Sapaan informal dan ramah untuk menanyakan kabar dalam percakapan sehari-hari.',
+    },
+    region: 'France',
+    accent: '#58a6ff',
+  },
+  {
+    id: 'phrase-br-1',
+    language: 'Brazilian Portuguese',
+    languageId: 'Bahasa Portugis Brasil',
+    code: 'BR',
+    audio: 'audio/Phrases-card/brazil.mp3',
+    phrase: 'Oi, tudo bem?',
+    pronunciation: 'Oy, TOO-doo beng?',
+    meaning: {
+      en: 'Hi, how are you?',
+      id: 'Hai, apa kabar?',
+    },
+    usage: {
+      en: 'A common friendly greeting in everyday Brazilian Portuguese.',
+      id: 'Sapaan ramah yang umum digunakan dalam bahasa Portugis Brasil sehari-hari.',
+    },
+    region: 'Brazil',
+    accent: '#59d398',
+  },
 ]

@@ -1771,8 +1771,8 @@
       "listen": "Play phrase in Brazilian Portuguese",
       "stop": "Stop phrase playback",
       "note": "These are informal examples, not rules for everyone in a region. Portuguese is Brazil's national official language; Indigenous and immigrant languages are also part of the country's linguistic landscape.",
-      "audioNote": "Uses your browser's Portuguese voice; voice availability and pronunciation vary by browser.",
-      "audioError": "Speech audio is unavailable in this browser. Try a browser with speech synthesis support.",
+      "audioNote": "These recordings illustrate regional expressions; pronunciation may vary across local communities.",
+      "audioError": "This audio recording could not be played. Please try again.",
       "items": {
         "amazonian": {
           "name": "Amazonian Portuguese",
