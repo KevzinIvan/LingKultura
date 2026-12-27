@@ -73,6 +73,19 @@ function FranceStoryCarousel({
               </span>
             </p>
           ) : null}
+          {item.recipe ? (
+            <div className="france-story-recipe">
+              <FiBookOpen aria-hidden="true" />
+              <div>
+                <p className="france-story-recipe-label">
+                  {t("common.shortRecipe")}
+                </p>
+                <p className="france-story-recipe-text">
+                  <FranceTermHighlight>{item.recipe}</FranceTermHighlight>
+                </p>
+              </div>
+            </div>
+          ) : null}
           {item.detail ? (
             <div className="france-story-note">
               <FiBookOpen aria-hidden="true" />

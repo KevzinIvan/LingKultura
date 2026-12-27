@@ -25,7 +25,7 @@ function FranceCuisine() {
     subtitle: t(`france.cuisine.${id}.type`),
     alt: t(`france.cuisine.${id}.alt`),
     description: t(`france.cuisine.${id}.description`),
-    detail: t(`france.cuisine.${id}.detail`),
+    recipe: t(`france.cuisine.${id}.recipe`),
   }));
 
   return (

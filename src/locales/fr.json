@@ -2,7 +2,8 @@
   "common": {
     "backToExplore": "Retour à l’exploration",
     "languageLabel": "Langue",
-    "atAGlance": "En bref"
+    "atAGlance": "En bref",
+    "shortRecipe": "Recette rapide"
   },
   "france": {
     "eyebrow": "UN VOYAGE À TRAVERS LA FRANCE",
@@ -118,35 +119,40 @@
         "type": "VIENNOISERIE · GRAND CLASSIQUE",
         "alt": "Un croissant doré aux couches feuilletées",
         "description": "Ses couches feuilletées et beurrées font du croissant un incontournable des boulangeries françaises. Il se déguste souvent au petit-déjeuner, nature ou avec un café.",
-        "detail": "Pâte feuilletée · souvent servie au petit-déjeuner"
+        "detail": "Pâte feuilletée · souvent servie au petit-déjeuner",
+        "recipe": "Pliez le beurre dans une pâte levée en plusieurs tours, façonnez des croissants, laissez lever puis faites cuire jusqu’à ce qu’ils soient dorés."
       },
       "baguette": {
         "name": "Baguette",
         "type": "PAIN QUOTIDIEN · INCONTOURNABLE",
         "alt": "Une baguette fraîche à la croûte dorée",
         "description": "Avec sa croûte croustillante et sa mie légère, la baguette fait partie du quotidien, de la visite à la boulangerie au pain partagé à table.",
-        "detail": "Croûte croustillante · de nombreuses variantes locales"
+        "detail": "Croûte croustillante · de nombreuses variantes locales",
+        "recipe": "Mélangez farine, eau, levure et sel, laissez lever, formez de longs pains, incisez-les et faites-les cuire à la vapeur jusqu’à obtenir une croûte dorée."
       },
       "ratatouille": {
         "name": "Ratatouille",
         "type": "SPÉCIALITÉ PROVENÇALE · PLAT DE LÉGUMES",
         "alt": "Une portion colorée de ratatouille aux légumes",
         "description": "Ce plat provençal réunit des légumes comme les tomates, les aubergines, les courgettes et les poivrons, avec de l’huile d’olive et des herbes. Les recettes et les préparations varient.",
-        "detail": "Tomates · aubergines · courgettes · herbes"
+        "detail": "Tomates · aubergines · courgettes · herbes",
+        "recipe": "Faites mijoter aubergines, courgettes, poivrons et oignon avec ail, tomates, huile d’olive et herbes jusqu’à ce que les légumes soient tendres."
       },
       "cremeBrulee": {
         "name": "Crème brûlée",
         "type": "DESSERT CLASSIQUE · CRÈME CARAMÉLISÉE",
         "alt": "Une crème brûlée à la fine couche de sucre caramélisé",
         "description": "Cette crème cuite au four est recouverte d’une fine couche de sucre caramélisé, que l’on casse à la cuillère juste avant de la déguster.",
-        "detail": "Crème à la vanille · fine couche de caramel croquant"
+        "detail": "Crème à la vanille · fine couche de caramel croquant",
+        "recipe": "Faites cuire une crème à la vanille au bain-marie, laissez-la refroidir, puis saupoudrez de sucre et caramélisez juste avant de servir."
       },
       "macarons": {
         "name": "Macarons",
         "type": "PÂTISSERIE PARISIENNE · DOUCEUR À L’AMANDE",
         "alt": "Des macarons français colorés alignés",
         "description": "Deux coques légères à la meringue et à l’amande renferment une ganache, une crème au beurre ou une confiture. On trouve ces douceurs colorées dans les pâtisseries de toute la France.",
-        "detail": "Meringue à l’amande · ganache ou crème au beurre"
+        "detail": "Meringue à l’amande · ganache ou crème au beurre",
+        "recipe": "Garnissez des coques de meringue à l’amande avec de la ganache, de la crème au beurre ou de la confiture."
       }
     },
     "festivals": {

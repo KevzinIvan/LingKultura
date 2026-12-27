@@ -32,7 +32,7 @@ function getInitialLanguage() {
   return "id";
 }
 
-const resources = {
+export const resources = {
   en: { translation: { ...en, explorer: explorerEn } },
   fr: { translation: { ...fr, explorer: explorerEn } },
   pt: { translation: { ...pt, explorer: explorerEn } },

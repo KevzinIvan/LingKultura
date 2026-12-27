@@ -16,21 +16,18 @@ import '../styles/About.css'
 const teamCreators = [
   {
     name: 'Muhammad Rafi Faizain',
-    role: 'Captain & Web Developer',
-    description:
-      'Leads the team and builds the web experience, bringing ideas to life in the interface.',
+    role: 'explorer.about.team.captain.role',
+    description: 'explorer.about.team.captain.description',
   },
   {
     name: 'Kevin Ivander Belva Carlen',
-    role: 'Frontend & UI/UX',
-    description:
-      'Shapes the interface and focuses on making LingKultura clear and enjoyable to use.',
+    role: 'explorer.about.team.frontend.role',
+    description: 'explorer.about.team.frontend.description',
   },
   {
     name: 'Aufa Atqol Atqiya',
-    role: 'Visual Asset Research',
-    description:
-      'Finds and curates imagery for each country to help bring every discovery to life.',
+    role: 'explorer.about.team.visualAssets.role',
+    description: 'explorer.about.team.visualAssets.description',
   },
 ]
 
@@ -126,8 +123,8 @@ function About() {
               <article className="about-team-card" key={member.name}>
                 <div className="about-team-avatar" aria-hidden="true" />
                 <h3>{member.name}</h3>
-                <p className="about-team-role">{member.role}</p>
-                <p className="about-team-description">{member.description}</p>
+                <p className="about-team-role">{t(member.role)}</p>
+                <p className="about-team-description">{t(member.description)}</p>
               </article>
             ))}
           </div>

@@ -1,6 +1,7 @@
 
 import Globe from 'react-globe.gl'
 import { useEffect, useRef } from 'react'
+import { useTranslation } from 'react-i18next'
 import continents from '../data/continents'
 
 const countries = [
@@ -109,6 +110,7 @@ function GlobeView({
   onContinentClick,
   onCountryClick,
 }) {
+  const { t } = useTranslation()
   const globeEl = useRef(null)
   const markers = selectedContinent
     ? countries.filter((country) => country.continent === selectedContinent)
@@ -218,7 +220,9 @@ function GlobeView({
         dot.style.boxShadow = '0 0 8px rgba(196, 243, 106, 0.7)'
 
         const name = document.createElement('span')
-        name.textContent = item.name
+        name.textContent = selectedContinent
+          ? item.name
+          : t(`explorer.explore.continents.${item.name}`)
 
         content.append(dot, name)
         marker.append(content)

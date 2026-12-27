@@ -25,7 +25,7 @@ function BrazilCuisine() {
     subtitle: t(`brazil.cuisine.${id}.type`),
     alt: t(`brazil.cuisine.${id}.alt`),
     description: t(`brazil.cuisine.${id}.description`),
-    detail: t(`brazil.cuisine.${id}.detail`),
+    recipe: t(`brazil.cuisine.${id}.recipe`),
   }));
 
   return (

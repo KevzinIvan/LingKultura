@@ -542,6 +542,39 @@
   text-transform: uppercase;
 }
 
+.brazil-story-recipe {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 24px;
+  padding: 16px;
+  border-radius: 8px;
+  background: #f0ece5;
+  color: var(--brazil-muted);
+}
+
+.brazil-story-recipe > svg {
+  flex: 0 0 auto;
+  margin-top: 3px;
+  color: var(--brazil-green);
+  font-size: 20px;
+}
+
+.brazil-story-recipe-label {
+  margin: 0 0 6px;
+  color: var(--brazil-green);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.brazil-story-recipe-text {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.65;
+}
+
 .brazil-story-gallery {
   position: relative;
   justify-self: start;

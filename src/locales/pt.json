@@ -2,7 +2,8 @@
   "common": {
     "backToExplore": "Voltar à exploração",
     "languageLabel": "Selecionar idioma",
-    "atAGlance": "Em resumo"
+    "atAGlance": "Em resumo",
+    "shortRecipe": "Receita rápida"
   },
   "brazil": {
     "eyebrow": "UM PAÍS DE MUITOS RITMOS",
@@ -117,35 +118,40 @@
         "type": "ENSOPADO DE FEIJÃO-PRETO · REFEIÇÃO COMPARTILHADA",
         "alt": "Feijão-preto, um dos principais ingredientes da feijoada (imagem ilustrativa)",
         "description": "A feijoada é um ensopado de feijão-preto cozido lentamente, muitas vezes preparado com carne suína e servido com arroz, couve, farofa e laranja. Receitas e acompanhamentos variam entre famílias e regiões.",
-        "detail": "Feijão-preto · carne suína · arroz · farofa"
+        "detail": "Feijão-preto · carne suína · arroz · farofa",
+        "recipe": "Cozinhe o feijão-preto com cortes de carne suína e temperos até ficar macio. Sirva com arroz, couve e farofa."
       },
       "moqueca": {
         "name": "Moqueca",
         "type": "ENSOPADO DE PEIXE · VARIAÇÕES REGIONAIS",
         "alt": "Moqueca cozinhando em uma panela tradicional",
         "description": "Este ensopado brasileiro de peixe tem versões regionais. A moqueca baiana costuma levar leite de coco e azeite de dendê, enquanto a capixaba tem estilo próprio e geralmente é preparada em panela de barro.",
-        "detail": "Peixe · tomate · pimentão · temperos regionais"
+        "detail": "Peixe · tomate · pimentão · temperos regionais",
+        "recipe": "Cozinhe o peixe com tomate, pimentão, cebola, leite de coco e ervas; acrescente azeite de dendê na versão baiana e sirva com arroz."
       },
       "paoDeQueijo": {
         "name": "Pão de queijo",
         "type": "MINAS GERAIS · PÃO COM QUEIJO",
         "alt": "Pãezinhos de pão de queijo servidos em um prato",
         "description": "Esses pãezinhos de queijo, naturalmente sem glúten, são feitos com polvilho e queijo. O pão de queijo é associado a Minas Gerais e apreciado em todo o país.",
-        "detail": "Polvilho · queijo · crocante por fora e macio por dentro"
+        "detail": "Polvilho · queijo · crocante por fora e macio por dentro",
+        "recipe": "Misture polvilho, queijo, ovos, leite e óleo, faça bolinhas e asse até crescerem e dourarem."
       },
       "acaraje": {
         "name": "Acarajé",
         "type": "BAHIA · COMIDA DE RUA AFRO-BRASILEIRA",
         "alt": "Bolinho de feijão-fradinho semelhante ao acarajé (imagem ilustrativa)",
         "description": "O acarajé é um bolinho frito de feijão-fradinho associado à Bahia e às tradições afro-brasileiras. Costuma ser aberto e recheado com vatapá, caruru e camarão, com receitas ligadas às tradições de cada comunidade.",
-        "detail": "Feijão-fradinho · vatapá · caruru · camarão"
+        "detail": "Feijão-fradinho · vatapá · caruru · camarão",
+        "recipe": "Bata o feijão-fradinho demolhado com cebola, modele os bolinhos e frite no azeite de dendê. Abra e recheie com vatapá, caruru e camarão."
       },
       "brigadeiro": {
         "name": "Brigadeiro",
         "type": "DOCE DE CHOCOLATE · FAVORITO DE FESTAS",
         "alt": "Brigadeiros de chocolate com confeitos e coco",
         "description": "Feito ao cozinhar leite condensado com cacau e manteiga, o brigadeiro é enrolado em pequenas porções e muitas vezes coberto com granulado. É um doce muito presente em aniversários e comemorações.",
-        "detail": "Leite condensado · cacau · manteiga · granulado"
+        "detail": "Leite condensado · cacau · manteiga · granulado",
+        "recipe": "Cozinhe leite condensado, cacau e manteiga em fogo baixo até engrossar. Deixe esfriar, faça bolinhas e passe no granulado."
       }
     },
     "festivals": {

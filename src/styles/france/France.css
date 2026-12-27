@@ -521,6 +521,39 @@
   text-transform: uppercase;
 }
 
+.france-story-recipe {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 24px;
+  padding: 16px;
+  border-radius: 8px;
+  background: #f0ece5;
+  color: var(--france-muted);
+}
+
+.france-story-recipe > svg {
+  flex: 0 0 auto;
+  margin-top: 3px;
+  color: var(--france-blue);
+  font-size: 20px;
+}
+
+.france-story-recipe-label {
+  margin: 0 0 6px;
+  color: var(--france-blue);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.france-story-recipe-text {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.65;
+}
+
 .france-story-gallery {
   position: relative;
   justify-self: start;

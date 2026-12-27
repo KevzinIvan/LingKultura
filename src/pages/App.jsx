@@ -3,6 +3,7 @@ import { lazy, Suspense } from 'react'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import { ExplorerProvider } from '../context/ExplorerContext'
 import ProfileModal from '../components/ProfileModal'
+import CountryLanguageProvider from '../components/CountryLanguageProvider'
 import '../styles/App.css'
 
 const Home = lazy(() => import('./Home'))
@@ -46,38 +47,94 @@ function App() {
             <Route path="/explore" element={<Explore />} />
             <Route path="/about" element={<About />} />
 
-            <Route path="/country/japan" element={<Japan />} />
-            <Route path="/country/france" element={<FranceLayout />}>
+            <Route
+              path="/country/japan"
+              element={
+                <CountryLanguageProvider country="japan">
+                  <Japan />
+                </CountryLanguageProvider>
+              }
+            />
+            <Route
+              path="/country/france"
+              element={
+                <CountryLanguageProvider country="france">
+                  <FranceLayout />
+                </CountryLanguageProvider>
+              }
+            >
               <Route index element={<France />} />
               <Route path="dialects" element={<FranceDialects />} />
             </Route>
 
-            <Route path="/country/brazil" element={<BrazilLayout />}>
+            <Route
+              path="/country/brazil"
+              element={
+                <CountryLanguageProvider country="brazil">
+                  <BrazilLayout />
+                </CountryLanguageProvider>
+              }
+            >
               <Route index element={<Brazil />} />
               <Route path="dialects" element={<BrazilDialects />} />
             </Route>
 
-            <Route path="/country/indonesia" element={<IndonesiaLayout />}>
+            <Route
+              path="/country/indonesia"
+              element={
+                <CountryLanguageProvider country="indonesia">
+                  <IndonesiaLayout />
+                </CountryLanguageProvider>
+              }
+            >
               <Route index element={<Indonesia />} />
               <Route path="dialects" element={<IndonesiaDialects />} />
             </Route>
 
-            <Route path="/country/america" element={<AmericaLayout />}>
+            <Route
+              path="/country/america"
+              element={
+                <CountryLanguageProvider country="america">
+                  <AmericaLayout />
+                </CountryLanguageProvider>
+              }
+            >
               <Route index element={<America />} />
               <Route path="dialects" element={<AmericaDialects />} />
             </Route>
 
-            <Route path="/country/china" element={<ChinaLayout />}>
+            <Route
+              path="/country/china"
+              element={
+                <CountryLanguageProvider country="china">
+                  <ChinaLayout />
+                </CountryLanguageProvider>
+              }
+            >
               <Route index element={<China />} />
               <Route path="dialects" element={<ChinaDialects />} />
             </Route>
 
-            <Route path="/country/korea" element={<KoreaLayout />}>
+            <Route
+              path="/country/korea"
+              element={
+                <CountryLanguageProvider country="korea">
+                  <KoreaLayout />
+                </CountryLanguageProvider>
+              }
+            >
               <Route index element={<Korea />} />
               <Route path="dialects" element={<KoreaDialects />} />
             </Route>
 
-            <Route path="/dialects" element={<JapanDialects />} />
+            <Route
+              path="/dialects"
+              element={
+                <CountryLanguageProvider country="japan">
+                  <JapanDialects />
+                </CountryLanguageProvider>
+              }
+            />
           </Routes>
         </Suspense>
       </BrowserRouter>

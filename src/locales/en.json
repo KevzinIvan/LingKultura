@@ -1119,35 +1119,40 @@
         "type": "VIENNOISERIE · A BAKERY CLASSIC",
         "alt": "A golden croissant with crisp, flaky layers",
         "description": "Its buttery, laminated layers make the croissant a familiar sight in French bakeries. It is often enjoyed at breakfast, plain or alongside coffee.",
-        "detail": "Flaky pastry · commonly served at breakfast"
+        "detail": "Flaky pastry · commonly served at breakfast",
+        "recipe": "Fold butter into yeasted dough in repeated layers, shape into crescents, let rise, and bake until golden."
       },
       "baguette": {
         "name": "Baguette",
         "type": "PAIN QUOTIDIEN · EVERYDAY BREAD",
         "alt": "A fresh baguette with a golden crust",
         "description": "With its crisp crust and airy crumb, the baguette is part of everyday food culture, from a quick bakery stop to bread shared at the table.",
-        "detail": "Crusty loaf · baked in many local styles"
+        "detail": "Crusty loaf · baked in many local styles",
+        "recipe": "Mix flour, water, yeast, and salt into a dough, let it rise, shape into long loaves, score, and bake with steam until crusty."
       },
       "ratatouille": {
         "name": "Ratatouille",
         "type": "SPÉCIALITÉ PROVENÇALE · VEGETABLE DISH",
         "alt": "A colorful serving of ratatouille with vegetables",
         "description": "This Provençal dish brings together vegetables such as tomatoes, eggplant, zucchini, and peppers with olive oil and herbs. Recipes and ways of cooking it vary.",
-        "detail": "Tomatoes · eggplant · zucchini · herbs"
+        "detail": "Tomatoes · eggplant · zucchini · herbs",
+        "recipe": "Cook eggplant, zucchini, peppers, and onion with garlic, tomatoes, olive oil, and herbs until tender."
       },
       "cremeBrulee": {
         "name": "Crème brûlée",
         "type": "CLASSIC DESSERT · CARAMELIZED CUSTARD",
         "alt": "Crème brûlée with a crisp caramelized sugar top",
         "description": "This baked custard is finished with a thin layer of caramelized sugar, cracked with a spoon just before eating.",
-        "detail": "Vanilla custard · crisp caramelized sugar"
+        "detail": "Vanilla custard · crisp caramelized sugar",
+        "recipe": "Bake vanilla custard in ramekins in a water bath, chill, then sprinkle sugar on top and caramelize before serving."
       },
       "macarons": {
         "name": "Macarons",
         "type": "PÂTISSERIE PARISIENNE · ALMOND PASTRY",
         "alt": "Colorful French macarons arranged in a row",
         "description": "Two light almond meringue shells sandwich ganache, buttercream, or jam. This colorful pastry appears in patisseries across France, with flavors that vary by maker.",
-        "detail": "Almond meringue · ganache or buttercream filling"
+        "detail": "Almond meringue · ganache or buttercream filling",
+        "recipe": "Sandwich almond meringue shells with ganache, buttercream, or jam; for a simple version, use ready-made shells."
       }
     },
     "festivals": {
@@ -1683,35 +1688,40 @@
         "type": "BLACK-BEAN STEW · A SHARED MEAL",
         "alt": "Black beans, one of feijoada's main ingredients (illustrative photo)",
         "description": "Feijoada is a slow-cooked black-bean stew, commonly prepared with pork and served with rice, greens, farofa, and orange. Recipes and accompaniments vary between households and regions.",
-        "detail": "Black beans · pork · rice · farofa"
+        "detail": "Black beans · pork · rice · farofa",
+        "recipe": "Simmer black beans with your choice of pork and aromatics until tender. Serve with rice, greens, and farofa."
       },
       "moqueca": {
         "name": "Moqueca",
         "type": "SEAFOOD STEW · REGIONAL VARIATIONS",
         "alt": "Moqueca simmering in a traditional pot",
         "description": "This Brazilian fish stew has regional versions. Bahian moqueca is often made with coconut milk and dendê oil, while Espírito Santo has its own style, commonly cooked in a clay pot.",
-        "detail": "Fish · tomatoes · peppers · regional herbs"
+        "detail": "Fish · tomatoes · peppers · regional herbs",
+        "recipe": "Cook fish with tomatoes, peppers, onion, coconut milk, and herbs; add dendê oil for a Bahian-style version and serve with rice."
       },
       "paoDeQueijo": {
         "name": "Pão de queijo",
         "type": "MINAS GERAIS · CHEESE BREAD",
         "alt": "Brazilian pão de queijo balls served on a plate",
         "description": "These naturally gluten-free cheese rolls are made with cassava starch and cheese. Pão de queijo is closely associated with Minas Gerais and is enjoyed throughout the country.",
-        "detail": "Cassava starch · cheese · crisp outside, chewy inside"
+        "detail": "Cassava starch · cheese · crisp outside, chewy inside",
+        "recipe": "Combine polvilho, cheese, eggs, milk, and oil, shape into small balls, and bake until puffed and golden."
       },
       "acaraje": {
         "name": "Acarajé",
         "type": "BAHIA · AFRO-BRAZILIAN STREET FOOD",
         "alt": "Black-eyed pea fritters similar to acarajé (illustrative photo)",
         "description": "Acarajé is a deep-fried black-eyed pea fritter associated with Bahia and Afro-Brazilian foodways. It is often split and filled with vatapá, caruru, and shrimp, with recipes shaped by community traditions.",
-        "detail": "Black-eyed peas · vatapá · caruru · shrimp"
+        "detail": "Black-eyed peas · vatapá · caruru · shrimp",
+        "recipe": "Blend soaked black-eyed peas with onion, shape into fritters, fry in dendê oil, then split and fill with vatapá, caruru, and shrimp."
       },
       "brigadeiro": {
         "name": "Brigadeiro",
         "type": "CHOCOLATE SWEET · PARTY FAVORITE",
         "alt": "Chocolate brigadeiro truffles with sprinkles and coconut",
         "description": "Made by cooking condensed milk with cocoa and butter, brigadeiros are rolled into small sweets and often coated in chocolate sprinkles. They are a familiar treat at birthdays and celebrations.",
-        "detail": "Condensed milk · cocoa · butter · sprinkles"
+        "detail": "Condensed milk · cocoa · butter · sprinkles",
+        "recipe": "Cook condensed milk, cocoa, and butter over low heat until thick. Cool, roll into small balls, and coat with chocolate sprinkles."
       }
     },
     "festivals": {

@@ -11,7 +11,7 @@
     "editProfile": "Ubah profil"
   },
   "footer": {
-    "tagline": "Explore Languages, Embrace Cultures.",
+    "tagline": "Jelajahi Bahasa, Rangkul Budaya.",
     "navLabel": "Jelajahi LingKultura",
     "rights": "© {{year}} LingKultura. Seluruh hak cipta dilindungi.",
     "motto": "Pengetahuan Linguistik, Pemahaman, Bahasa, Tradisi, dan Seni Budaya."
@@ -37,7 +37,7 @@
     "heroEyebrow": "JELAJAHI DUNIA",
     "heroTitleLine1": "Jelajahi Dunia",
     "heroTitleLine2": "Melampaui Kata.",
-    "heroSubtitle": "Explore Languages, Embrace Cultures.",
+    "heroSubtitle": "Jelajahi Bahasa, Rangkul Budaya.",
     "heroCta": "Mulai Menjelajah",
     "startMissions": "Lihat Daftar Misi",
     "openPassport": "Culture Passport",
@@ -55,6 +55,72 @@
     "dailyPhraseSub": "Latih ungkapan sehari-hari dari berbagai bahasa di dunia.",
     "globeTitle": "Atlas Budaya & Bahasa Daerah",
     "globeDesc": "Jelajahi negara, tradisi budaya, kuliner, landmark, dan dialek daerah melalui globe interaktif."
+  },
+  "explore": {
+    "eyebrow": "JELAJAHI DUNIA",
+    "title": "Jelajahi Budaya.",
+    "explore": "Jelajahi",
+    "subtitle": "Pilih sebuah benua untuk melihat negara-negara di globe.",
+    "continentSubtitle": "Pilih sebuah negara di globe untuk mengenal bahasa, tradisi, dan budayanya.",
+    "chooseAnotherContinent": "Pilih benua lain",
+    "selectedCountry": "NEGARA TERPILIH",
+    "language": "Bahasa",
+    "writingSystem": "Sistem tulisan",
+    "region": "Wilayah",
+    "exploreCountry": "Jelajahi {{country}}",
+    "closeCountryPreview": "Tutup pratinjau negara",
+    "continents": {
+      "Asia": "Asia",
+      "Europe": "Eropa",
+      "Africa": "Afrika",
+      "North America": "Amerika Utara",
+      "South America": "Amerika Selatan",
+      "Oceania": "Oseania"
+    },
+    "countryDescriptions": {
+      "japan": "Jepang adalah negara kepulauan di Asia Timur yang terdiri dari ribuan pulau. Tradisi Shinto dan Buddha memengaruhi festival, kuil, dan ritual musimannya, sementara kota-kota seperti Tokyo menampilkan kehidupan modern. Setiap wilayah memiliki makanan dan adat istiadat tersendiri, dari lanskap bersalju Hokkaido hingga budaya subtropis Okinawa.",
+      "korea": "Korea Selatan memadukan istana bersejarah, kuil Buddha, dan kota modern yang dinamis seperti Seoul. Bahasa Korea menjadi bahasa utama, sementara tradisi keluarga, hari raya musiman, dan kebiasaan makan bersama tetap penting. Budaya populernya, termasuk musik, film, dan televisi, juga dikenal di berbagai belahan dunia.",
+      "china": "China memiliki beragam kelompok etnis, bahasa, dan kuliner daerah. Sejarah panjangnya terlihat dalam sastra klasik, seni tradisional, landmark bersejarah, dan festival seperti Tahun Baru Imlek. Adat istiadat dan kehidupan sehari-hari sangat beragam di setiap provinsi, kota, dan komunitas pedesaan.",
+      "indonesia": "Indonesia adalah negara kepulauan dengan lebih dari 17.000 pulau, ratusan bahasa daerah, dan tradisi yang kaya. Batik, musik gamelan, dan tari daerah mencerminkan warisan budayanya yang beragam. Adat istiadat dan kuliner berbeda dari satu pulau ke pulau lain, dipengaruhi sejarah lokal dan beragam budaya.",
+      "france": "Setiap wilayah di Prancis memiliki tradisi, lanskap, dan kuliner khas, dari Brittany dan Normandy hingga Provence dan Alsace. Bahasa Prancis adalah bahasa resmi, berdampingan dengan beberapa bahasa daerah. Negara ini dikenal dengan arsitektur, sastra, seni rupa, pasar lokal, dan budaya kulinernya.",
+      "australia": "Australia adalah negara seluas benua dengan gurun yang luas, hutan hujan tropis, dan garis pantai. Negara ini menjadi rumah bagi beragam budaya Masyarakat Adat dan komunitas multikultural. Seni cadas, tradisi bercerita, dan musik kontemporer mencerminkan warisan yang beragam. Lanskap dan gaya hidup berbeda di setiap negara bagian, dipengaruhi tradisi kuno dan pengaruh global.",
+      "america": "Amerika Serikat memiliki keragaman geografis dan budaya yang luas, dari New England dan Deep South hingga Midwest dan Pacific Northwest. Bahasa Inggris paling banyak digunakan, berdampingan dengan bahasa Spanyol dan ratusan bahasa lainnya. Negara ini dikenal melalui pengaruh globalnya dalam film, musik, dan sastra, taman nasional ikonik, inovasi teknologi, serta kuliner daerah yang beragam.",
+      "morocco": "Maroko memadukan pengaruh Arab, Amazigh (Berber), dan Eropa di berbagai lanskapnya, dari Pegunungan Atlas dan Gurun Sahara hingga pesisir Atlantik dan Mediterania. Bahasa Arab dan Amazigh adalah bahasa resmi, sementara bahasa Prancis banyak digunakan. Negara ini dikenal dengan medina bersejarah, arsitektur yang rumit, pasar tradisional yang ramai, kerajinan, dan kuliner yang kaya.",
+      "brazil": "Brasil membentang di wilayah yang luas, dari hutan hujan Amazon dan lahan basah Pantanal hingga pantai Atlantik dan kota-kota besar yang ramai. Bahasa Portugis adalah bahasa resmi, berdampingan dengan berbagai bahasa masyarakat adat dan pendatang. Negara ini dikenal dengan tradisi musik dan tari seperti samba dan bossa nova, perayaan Karnaval, budaya sepak bola, serta kuliner daerah yang beragam."
+    },
+    "countryLanguages": {
+      "japan": "Bahasa Jepang",
+      "korea": "Bahasa Korea",
+      "china": "Bahasa Mandarin",
+      "indonesia": "Bahasa Indonesia",
+      "france": "Bahasa Prancis",
+      "australia": "Bahasa Inggris (Inggris Australia)",
+      "america": "Bahasa Inggris (Inggris Amerika)",
+      "morocco": "Bahasa Arab, Amazigh (Berber)",
+      "brazil": "Bahasa Portugis"
+    },
+    "countryWritingSystems": {
+      "japan": "Kanji, Hiragana, Katakana",
+      "korea": "Hangul",
+      "china": "Aksara Hanzi",
+      "indonesia": "Alfabet Latin",
+      "france": "Alfabet Latin",
+      "australia": "Alfabet Latin",
+      "america": "Alfabet Latin",
+      "morocco": "Aksara Arab, Tifinagh, Alfabet Latin",
+      "brazil": "Alfabet Latin"
+    },
+    "countryRegions": {
+      "japan": "Asia Timur",
+      "korea": "Asia Timur",
+      "china": "Asia Timur",
+      "indonesia": "Asia Tenggara",
+      "france": "Eropa Barat",
+      "australia": "Oseania",
+      "america": "Amerika Utara",
+      "morocco": "Afrika Utara",
+      "brazil": "Amerika Selatan"
+    }
   },
   "categories": {
     "all": "Semua Kategori",
@@ -129,7 +195,7 @@
   "about": {
     "badge": "Pengalaman budaya interaktif",
     "title": "Apa itu LingKultura?",
-    "subtitle": "LingKultura adalah platform untuk menjelajahi bahasa dan budaya dari seluruh dunia, membantu pengguna menemukan keragaman linguistik, tradisi budaya, dan identitas unik di berbagai negara. Namanya merangkum Linguistic Knowledge, Understanding, Language, Traditions, and Cultural Arts. Explore Languages, Embrace Cultures.",
+    "subtitle": "LingKultura adalah platform untuk menjelajahi bahasa dan budaya dari seluruh dunia, membantu pengguna menemukan keragaman linguistik, tradisi budaya, dan identitas unik di berbagai negara. Nama LingKultura merangkum Pengetahuan Linguistik, Pemahaman, Bahasa, Tradisi, dan Seni Budaya. Jelajahi Bahasa, Rangkul Budaya.",
     "featuresTitle": "Yang dapat kamu temukan",
     "features": {
       "globe": {
@@ -152,6 +218,20 @@
     "mission": "Membuat pembelajaran budaya lebih menarik melalui peta interaktif, informasi yang mudah diakses, dan penemuan bahasa.",
     "teamTitle": "Tim di balik LingKultura",
     "teamSubtitle": "Orang-orang dan gagasan yang menyatukan proyek ini.",
+    "team": {
+      "captain": {
+        "role": "Kapten & Pengembang Web",
+        "description": "Memimpin tim dan membangun pengalaman web, mewujudkan berbagai ide melalui antarmuka."
+      },
+      "frontend": {
+        "role": "Frontend & UI/UX",
+        "description": "Merancang antarmuka agar LingKultura mudah dipahami dan nyaman digunakan."
+      },
+      "visualAssets": {
+        "role": "Riset Aset Visual",
+        "description": "Mencari dan mengkurasi gambar untuk setiap negara agar setiap penjelajahan terasa lebih hidup."
+      }
+    },
     "quote": "“Setiap bahasa memiliki cara unik dalam memandang dunia.”",
     "quoteAttribution": "Proyek LingKultura"
   },

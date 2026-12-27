@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect, useState } from "react";
+import { useTranslation } from "react-i18next";
 import { useNavigate } from "react-router-dom";
 import { FiChevronRight } from "react-icons/fi";
 import Navbar from "../components/Navbar";
@@ -36,9 +37,11 @@ function getExploreGlobeSize() {
 }
 
 function Explore() {
+  const { t } = useTranslation();
   const navigate = useNavigate();
   const [selectedContinent, setSelectedContinent] = useState(null);
   const [selectedCountry, setSelectedCountry] = useState(null);
+  const selectedCountryKey = selectedCountry?.name.toLowerCase();
   const [globeSize, setGlobeSize] = useState(getExploreGlobeSize);
   const selectedCountryImage = selectedCountry
     ? countryImages[selectedCountry.name]
@@ -59,16 +62,16 @@ function Explore() {
         className={`explore-content${selectedCountry ? " has-country-sidebar" : ""}`}
       >
         <div className="explore-heading">
-          <p className="eyebrow">DISCOVER THE WORLD</p>
+          <p className="eyebrow">{t("explorer.explore.eyebrow")}</p>
           <h1>
             {selectedContinent
-              ? `Explore ${selectedContinent}.`
-              : "Explore Cultures."}
+              ? `${t("explorer.explore.explore")} ${t(`explorer.explore.continents.${selectedContinent}`)}.`
+              : t("explorer.explore.title")}
           </h1>
           <p>
             {selectedContinent
-              ? "Select a country on the globe to discover its language, traditions, and culture."
-              : "Choose a continent to see its countries on the globe."}
+              ? t("explorer.explore.continentSubtitle")
+              : t("explorer.explore.subtitle")}
           </p>
           {selectedContinent ? (
             <button
@@ -78,7 +81,7 @@ function Explore() {
                 setSelectedCountry(null);
               }}
             >
-              Choose another continent
+              {t("explorer.explore.chooseAnotherContinent")}
             </button>
           ) : null}
         </div>
@@ -118,23 +121,39 @@ function Explore() {
               )}
 
               <div className="country-popup-content">
-                <p className="eyebrow">SELECTED COUNTRY</p>
+                <p className="eyebrow">{t("explorer.explore.selectedCountry")}</p>
                 <h2>{selectedCountry.name}</h2>
                 <p className="country-description">
-                  {selectedCountry.description}
+                  {t(
+                    `explorer.explore.countryDescriptions.${selectedCountry.name.toLowerCase()}`,
+                    { defaultValue: selectedCountry.description },
+                  )}
                 </p>
                 <dl className="country-facts">
                   <div>
-                    <dt>Language</dt>
-                    <dd>{selectedCountry.language}</dd>
+                    <dt>{t("explorer.explore.language")}</dt>
+                    <dd>
+                      {t(`explorer.explore.countryLanguages.${selectedCountryKey}`, {
+                        defaultValue: selectedCountry.language,
+                      })}
+                    </dd>
                   </div>
                   <div>
-                    <dt>Writing system</dt>
-                    <dd>{selectedCountry.writingSystem}</dd>
+                    <dt>{t("explorer.explore.writingSystem")}</dt>
+                    <dd>
+                      {t(
+                        `explorer.explore.countryWritingSystems.${selectedCountryKey}`,
+                        { defaultValue: selectedCountry.writingSystem },
+                      )}
+                    </dd>
                   </div>
                   <div>
-                    <dt>Region</dt>
-                    <dd>{selectedCountry.region}</dd>
+                    <dt>{t("explorer.explore.region")}</dt>
+                    <dd>
+                      {t(`explorer.explore.countryRegions.${selectedCountryKey}`, {
+                        defaultValue: selectedCountry.region,
+                      })}
+                    </dd>
                   </div>
                 </dl>
 
@@ -145,7 +164,9 @@ function Explore() {
                   }
                 >
                   <span className="country-explore-title">
-                    Explore {selectedCountry.name}
+                    {t("explorer.explore.exploreCountry", {
+                      country: selectedCountry.name,
+                    })}
                   </span>
                   <span className="country-explore-icon" aria-hidden="true">
                     <FiChevronRight size={22} />
@@ -156,7 +177,7 @@ function Explore() {
 
             <button
               className="close-popup"
-              aria-label="Close country preview"
+              aria-label={t("explorer.explore.closeCountryPreview")}
               onClick={() => setSelectedCountry(null)}
             >
               ×

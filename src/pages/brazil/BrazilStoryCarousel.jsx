@@ -73,6 +73,19 @@ function BrazilStoryCarousel({
               </span>
             </p>
           ) : null}
+          {item.recipe ? (
+            <div className="brazil-story-recipe">
+              <FiBookOpen aria-hidden="true" />
+              <div>
+                <p className="brazil-story-recipe-label">
+                  {t("common.shortRecipe")}
+                </p>
+                <p className="brazil-story-recipe-text">
+                  <BrazilTermHighlight>{item.recipe}</BrazilTermHighlight>
+                </p>
+              </div>
+            </div>
+          ) : null}
           {item.detail ? (
             <div className="brazil-story-note">
               <FiBookOpen aria-hidden="true" />
