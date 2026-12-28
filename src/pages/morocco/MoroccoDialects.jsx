@@ -10,16 +10,49 @@ const dialectGroups = [
   { id: "south", dialects: ["tachelhit"] },
 ];
 
+const dialectAudioFiles = {
+  darija: {
+    greeting: "Darija/Darija.mp3",
+    howAreYou: "Darija/Darija1.mp3",
+    thanks: "Darija/Darija2.mp3",
+    goodbye: "Darija/Darija3.mp3",
+  },
+  tamazight: {
+    greeting: "Azul.wav",
+    howAreYou: "MamekTellid.wav",
+    thanks: "Tammirt.wav",
+    goodbye: "artufat.wav",
+  },
+  tarifit: {
+    greeting: "Azul.wav",
+    howAreYou: "MamekTellid.wav",
+    thanks: "Tammirt.wav",
+    goodbye: "artufat.wav",
+  },
+  tachelhit: {
+    greeting: "Azul.wav",
+    howAreYou: "manktgit.wav",
+    thanks: "Tammirt.wav",
+    goodbye: "artufat.wav",
+  },
+};
+
 function MoroccoDialects() {
   const [selectedDialect, setSelectedDialect] = useState("darija");
   const [playingPhrase, setPlayingPhrase] = useState(null);
   const [audioError, setAudioError] = useState(false);
+  const audioRef = useRef(null);
   const speechRef = useRef(null);
   const { t } = useTranslation();
   const selected = `morocco.dialects.items.${selectedDialect}`;
   const examples = t(`${selected}.examples`, { returnObjects: true });
 
   const stopPhrase = () => {
+    if (audioRef.current) {
+      audioRef.current.pause();
+      audioRef.current.currentTime = 0;
+      audioRef.current = null;
+    }
     if (typeof window !== "undefined" && "speechSynthesis" in window) {
       window.speechSynthesis.cancel();
     }
@@ -29,6 +62,10 @@ function MoroccoDialects() {
 
   useEffect(
     () => () => {
+      if (audioRef.current) {
+        audioRef.current.pause();
+        audioRef.current = null;
+      }
       if (typeof window !== "undefined" && "speechSynthesis" in window) {
         window.speechSynthesis.cancel();
       }
@@ -51,6 +88,37 @@ function MoroccoDialects() {
 
     stopPhrase();
     setAudioError(false);
+    const audioFile = dialectAudioFiles[selectedDialect]?.[example.id];
+    if (audioFile) {
+      const audio = new Audio(
+        `${import.meta.env.BASE_URL}audio/marocco-dialects/${audioFile}`,
+      );
+      audioRef.current = audio;
+      audio.addEventListener("ended", () => {
+        if (audioRef.current === audio) {
+          audioRef.current = null;
+          setPlayingPhrase(null);
+        }
+      });
+      audio.addEventListener("error", () => {
+        if (audioRef.current === audio) {
+          audioRef.current = null;
+          setPlayingPhrase(null);
+          setAudioError(true);
+        }
+      });
+
+      setPlayingPhrase(example.id);
+      audio.play().catch(() => {
+        if (audioRef.current === audio) {
+          audioRef.current = null;
+          setPlayingPhrase(null);
+          setAudioError(true);
+        }
+      });
+      return;
+    }
+
     if (
       typeof window === "undefined" ||
       !("speechSynthesis" in window) ||

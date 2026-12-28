@@ -1009,6 +1009,73 @@ export const missionQuizzes = {
     },
   ],
 
+  'lang-morocco-regional-voices': [
+    {
+      id: 'q1',
+      prompt: {
+        en: 'Which two languages are official in Morocco?',
+        id: 'Dua bahasa apa yang menjadi bahasa resmi Maroko?',
+      },
+      options: {
+        en: ['Arabic and Amazigh', 'French and Spanish', 'Darija and English', 'Tamazight and Portuguese'],
+        id: ['Bahasa Arab dan Amazigh', 'Bahasa Prancis dan Spanyol', 'Darija dan bahasa Inggris', 'Tamazight dan bahasa Portugis'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Morocco recognizes Arabic and Amazigh as its official languages.',
+        id: 'Maroko mengakui bahasa Arab dan Amazigh sebagai bahasa resminya.',
+      },
+    },
+    {
+      id: 'q2',
+      prompt: {
+        en: 'What is Darija?',
+        id: 'Apa itu Darija?',
+      },
+      options: {
+        en: ['A Moroccan Arabic variety used in everyday speech', 'A traditional Moroccan cooking pot', 'The name of a mountain range', 'A writing system used only for Amazigh'],
+        id: ['Ragam bahasa Arab Maroko yang digunakan dalam percakapan sehari-hari', 'Nama alat masak tradisional Maroko', 'Nama pegunungan', 'Sistem tulisan yang hanya digunakan untuk bahasa Amazigh'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Darija is a widely used everyday spoken Arabic variety in Morocco, with regional variation.',
+        id: 'Darija adalah ragam bahasa Arab lisan yang banyak digunakan sehari-hari di Maroko, dengan variasi antarwilayah.',
+      },
+    },
+    {
+      id: 'q3',
+      prompt: {
+        en: 'Where is Central Atlas Tamazight spoken?',
+        id: 'Di wilayah mana Tamazight Atlas Tengah dituturkan?',
+      },
+      options: {
+        en: ['Communities across the central Atlas region', 'Only along the Atlantic coast near Casablanca', 'Throughout the Sahara as the only local language', 'Only in northern Rif towns'],
+        id: ['Komunitas-komunitas di wilayah Atlas Tengah', 'Hanya di pesisir Atlantik dekat Casablanca', 'Di seluruh Sahara sebagai satu-satunya bahasa setempat', 'Hanya di kota-kota Rif bagian utara'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Central Atlas Tamazight is spoken in communities across the central Atlas region, with local varieties.',
+        id: 'Tamazight Atlas Tengah dituturkan oleh komunitas di wilayah Atlas Tengah dan memiliki variasi setempat.',
+      },
+    },
+    {
+      id: 'q4',
+      prompt: {
+        en: 'What does the Amazigh greeting “Azul” mean?',
+        id: 'Apa arti sapaan Amazigh “Azul”?',
+      },
+      options: {
+        en: ['Hello', 'Thank you', 'Goodbye', 'How much does it cost?'],
+        id: ['Halo', 'Terima kasih', 'Sampai jumpa', 'Berapa harganya?'],
+      },
+      answer: 0,
+      explanation: {
+        en: '“Azul” is a commonly used greeting in Amazigh-language contexts.',
+        id: '“Azul” adalah sapaan yang umum digunakan dalam konteks bahasa Amazigh.',
+      },
+    },
+  ],
+
   'cult-france-heritage': [
     {
       id: 'q1',
@@ -1139,6 +1206,73 @@ export const missionQuizzes = {
       explanation: {
         en: 'Festa Junina brings communities together in June for dances, music, bonfires, games, and foods made with corn.',
         id: 'Festa Junina mempertemukan komunitas pada bulan Juni melalui tarian, musik, api unggun, permainan, dan makanan berbahan jagung.',
+      },
+    },
+  ],
+
+  'cult-morocco-heritage': [
+    {
+      id: 'q1',
+      prompt: {
+        en: 'Which city is home to the Hassan II Mosque, set beside the Atlantic?',
+        id: 'Di kota mana Masjid Hassan II berada, di tepi Samudra Atlantik?',
+      },
+      options: {
+        en: ['Casablanca', 'Fez', 'Rabat', 'Ouarzazate'],
+        id: ['Casablanca', 'Fez', 'Rabat', 'Ouarzazate'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'The Hassan II Mosque stands beside the Atlantic shoreline in Casablanca.',
+        id: 'Masjid Hassan II berdiri di tepi Samudra Atlantik di Casablanca.',
+      },
+    },
+    {
+      id: 'q2',
+      prompt: {
+        en: 'What is couscous commonly made from?',
+        id: 'Couscous umumnya dibuat dari apa?',
+      },
+      options: {
+        en: ['Steamed durum-wheat semolina', 'Fermented rice and seaweed', 'Ground roasted coffee beans', 'Mashed potatoes and cheese'],
+        id: ['Semolina gandum durum yang dikukus', 'Beras fermentasi dan rumput laut', 'Biji kopi sangrai yang digiling', 'Kentang tumbuk dan keju'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Couscous is made from steamed durum-wheat semolina and is often served with vegetables and broth.',
+        id: 'Couscous dibuat dari semolina gandum durum yang dikukus dan sering disajikan dengan sayuran serta kuah.',
+      },
+    },
+    {
+      id: 'q3',
+      prompt: {
+        en: 'What happens during a Tbourida performance?',
+        id: 'Apa yang dilakukan dalam pertunjukan Tbourida?',
+      },
+      options: {
+        en: ['Riders move together on horseback and fire a synchronized salute', 'Boats race along the Atlantic coast', 'Musicians perform a masked winter dance', 'Storytellers reenact a harvest using puppets'],
+        id: ['Para penunggang kuda bergerak bersama dan melepaskan tembakan salvo yang serempak', 'Perahu berlomba di pesisir Atlantik', 'Musisi menampilkan tari musim dingin bertopeng', 'Pendongeng memeragakan panen menggunakan boneka'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Tbourida, also called fantasia, is an equestrian performance with riders firing a coordinated salute.',
+        id: 'Tbourida, yang juga disebut fantasia, adalah pertunjukan berkuda dengan para penunggang melepaskan salvo terkoordinasi.',
+      },
+    },
+    {
+      id: 'q4',
+      prompt: {
+        en: 'Which city is known for Jemaa el-Fnaa, a square with evening food stalls and performers?',
+        id: 'Kota mana yang terkenal dengan Jemaa el-Fnaa, alun-alun dengan kios makanan dan para pengisi acara pada malam hari?',
+      },
+      options: {
+        en: ['Marrakesh', 'Tangier', 'Agadir', 'Casablanca'],
+        id: ['Marrakesh', 'Tangier', 'Agadir', 'Casablanca'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Jemaa el-Fnaa is the main square in Marrakesh’s medina, known for its evening activity.',
+        id: 'Jemaa el-Fnaa adalah alun-alun utama di medina Marrakesh yang dikenal dengan aktivitas malamnya.',
       },
     },
   ],

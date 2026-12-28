@@ -6,7 +6,7 @@ export const CATEGORY_META = {
 }
 
 export const missions = [
-  // ================= LANGUAGE (7) =================
+  // ================= LANGUAGE (8) =================
   {
     id: 'lang-japan-dialects',
     category: 'language',
@@ -391,7 +391,64 @@ export const missions = [
     },
   },
 
-  // ================= CULTURE (7) =================
+  {
+    id: 'lang-morocco-regional-voices',
+    category: 'language',
+    difficulty: 'easy',
+    minutes: 12,
+    points: 120,
+    featured: false,
+    stamp: {
+      code: 'LANG-MA',
+      region: 'MOROCCO',
+      color: '#c4f36a',
+      icon: 'message',
+      name: { en: 'Moroccan Languages', id: 'Bahasa Maroko' },
+    },
+    resource: {
+      path: '/country/morocco/dialects',
+      label: {
+        en: 'Morocco Languages & Regional Voices Guide',
+        id: 'Panduan Bahasa dan Ragam Tutur Maroko',
+      },
+    },
+    title: {
+      en: 'Language & Expressions: Voices of Morocco',
+      id: 'Bahasa & Ungkapan: Ragam Tutur Maroko',
+    },
+    summary: {
+      en: 'Explore Darija and Amazigh languages, and learn how greetings and regional speech reflect Morocco’s multilingual communities.',
+      id: 'Jelajahi Darija dan bahasa-bahasa Amazigh, serta pelajari bagaimana sapaan dan ragam tutur mencerminkan komunitas multibahasa di Maroko.',
+    },
+    objectives: {
+      en: [
+        'Distinguish Moroccan Arabic (Darija) from Amazigh languages.',
+        'Recognize that Arabic and Amazigh are Morocco’s official languages.',
+        'Connect everyday greetings with their meaning and regional context.',
+      ],
+      id: [
+        'Membedakan bahasa Arab Maroko (Darija) dari bahasa-bahasa Amazigh.',
+        'Mengenali bahasa Arab dan Amazigh sebagai bahasa resmi Maroko.',
+        'Menghubungkan sapaan sehari-hari dengan arti dan konteks wilayahnya.',
+      ],
+    },
+    steps: {
+      en: [
+        'Open the Morocco Languages & Regional Voices guide below.',
+        'Explore the Darija and Central Atlas Tamazight examples.',
+        'Practice a greeting and compare where each language variety is spoken.',
+        'Complete the quiz below to earn this badge.',
+      ],
+      id: [
+        'Buka Panduan Bahasa dan Ragam Tutur Maroko melalui tautan di bawah.',
+        'Jelajahi contoh Darija dan Tamazight Atlas Tengah.',
+        'Latih satu sapaan dan bandingkan wilayah penggunaan tiap ragam bahasa.',
+        'Kerjakan kuis di bawah untuk mendapatkan lencana ini.',
+      ],
+    },
+  },
+
+  // ================= CULTURE (8) =================
   {
     id: 'cult-japan-seasons',
     category: 'culture',
@@ -771,6 +828,62 @@ export const missions = [
         'Buka Panduan Budaya Brasil melalui tautan di bawah.',
         'Jelajahi sebuah landmark, hidangan daerah, serta tradisi musik atau festival.',
         'Baca hubungan tiap contoh dengan komunitas daerah di Brasil.',
+        'Kerjakan kuis di bawah untuk mendapatkan lencana ini.',
+      ],
+    },
+  },
+  {
+    id: 'cult-morocco-heritage',
+    category: 'culture',
+    difficulty: 'medium',
+    minutes: 18,
+    points: 140,
+    featured: false,
+    stamp: {
+      code: 'CULT-MA',
+      region: 'MOROCCO',
+      color: '#ff9d66',
+      icon: 'compass',
+      name: { en: 'Moroccan Heritage', id: 'Warisan Budaya Maroko' },
+    },
+    resource: {
+      path: '/country/morocco',
+      label: {
+        en: 'Morocco Culture Guide',
+        id: 'Panduan Budaya Maroko',
+      },
+    },
+    title: {
+      en: 'Culture & Heritage: Discover Morocco',
+      id: 'Budaya & Warisan: Mengenal Maroko',
+    },
+    summary: {
+      en: 'Explore Moroccan landmarks, shared food traditions, and performances that connect local communities with regional histories.',
+      id: 'Jelajahi landmark, tradisi kuliner bersama, dan pertunjukan Maroko yang menghubungkan masyarakat dengan sejarah daerahnya.',
+    },
+    objectives: {
+      en: [
+        'Connect Moroccan landmarks with their locations and historical settings.',
+        'Recognize how shared meals and regional ingredients feature in food traditions.',
+        'Describe how performances such as Tbourida express cultural heritage.',
+      ],
+      id: [
+        'Menghubungkan landmark Maroko dengan lokasi dan latar sejarahnya.',
+        'Mengenali peran hidangan bersama dan bahan daerah dalam tradisi kuliner.',
+        'Menjelaskan bagaimana pertunjukan seperti Tbourida mengekspresikan warisan budaya.',
+      ],
+    },
+    steps: {
+      en: [
+        'Open the Morocco Culture Guide below.',
+        'Explore a landmark, a food tradition, and a cultural performance.',
+        'Note the place and community context connected to each example.',
+        'Complete the quiz below to earn this badge.',
+      ],
+      id: [
+        'Buka Panduan Budaya Maroko melalui tautan di bawah.',
+        'Jelajahi sebuah landmark, tradisi kuliner, dan pertunjukan budaya.',
+        'Catat lokasi dan konteks komunitas yang terkait dengan tiap contoh.',
         'Kerjakan kuis di bawah untuk mendapatkan lencana ini.',
       ],
     },
