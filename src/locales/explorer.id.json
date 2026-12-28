@@ -22,6 +22,7 @@
     "nameLabel": "Nama",
     "namePlaceholder": "contoh: Alya Pratama",
     "schoolLabel": "Sekolah (opsional)",
+    "schoolDisplayLabel": "Sekolah",
     "schoolPlaceholder": "contoh: SMA Negeri 1 Bogor",
     "locationLabel": "Kota / Negara",
     "locationPlaceholder": "contoh: Bogor, Indonesia",

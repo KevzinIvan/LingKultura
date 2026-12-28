@@ -20,11 +20,10 @@
 
 /* 1. Clean Profile Summary */
 .passport-profile {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
-  justify-content: space-between;
-  gap: 24px;
+  gap: 20px 24px;
   padding: 24px 0;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
@@ -34,6 +33,11 @@
   display: flex;
   align-items: center;
   gap: 16px;
+  min-width: 0;
+}
+
+.passport-profile-info {
+  min-width: 0;
 }
 
 .passport-avatar {
@@ -64,16 +68,45 @@
   color: #9eb0b8;
 }
 
+.passport-profile-details {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
+  gap: 12px;
+  margin: 0;
+}
+
+.passport-profile-details div {
+  min-width: 0;
+  padding: 12px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.passport-profile-details dt {
+  margin-bottom: 5px;
+  color: #8fa3ab;
+  font-size: 12px;
+}
+
+.passport-profile-details dd {
+  color: #dce4e2;
+  font-size: 14px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
 .passport-profile-right {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  gap: 28px;
+  gap: 24px;
+  white-space: nowrap;
 }
 
 .passport-inline-stats {
   display: flex;
-  gap: 28px;
+  gap: 24px;
   margin: 0;
 }
 
@@ -246,18 +279,38 @@
 }
 
 @media (max-width: 680px) {
+  .passport-profile {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .passport-profile-left {
+    grid-row: 1;
+  }
+
+  .passport-profile-details {
+    grid-column: 1;
+    grid-row: 2;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr));
+  }
+
   .passport-cat-list {
     grid-template-columns: 1fr;
     gap: 12px;
   }
 
   .passport-profile-right {
+    grid-column: 1;
+    grid-row: 3;
     width: 100%;
     justify-content: space-between;
   }
 }
 
 @media (max-width: 480px) {
+  .passport-profile-details {
+    grid-template-columns: 1fr;
+  }
+
   .stamps-collection {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }

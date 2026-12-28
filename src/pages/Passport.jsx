@@ -24,6 +24,11 @@ function Passport() {
 
   const profileName = profile.name?.trim() || 'Explorer'
   const profileInitial = Array.from(profile.name?.trim() || '')[0]?.toUpperCase() || 'K'
+  const profileSchool = typeof profile.school === 'string' ? profile.school.trim() : ''
+  const profileLocation = typeof profile.location === 'string' ? profile.location.trim() : ''
+  const profileInterest = MISSION_CATEGORIES.includes(profile.interest)
+    ? t(`explorer.categories.${profile.interest}`)
+    : ''
 
   return (
     <div className="app explorer-shell">
@@ -41,7 +46,7 @@ function Passport() {
             <div className="passport-avatar" aria-hidden="true">
               {profileInitial}
             </div>
-            <div>
+            <div className="passport-profile-info">
               <h2>{profileName}</h2>
               <p className="passport-description">
                 {t('explorer.passport.profileDescriptor')}
@@ -73,6 +78,27 @@ function Passport() {
               {t('explorer.passport.editProfile')}
             </button>
           </div>
+
+          <dl className="passport-profile-details">
+            {profileSchool && (
+              <div>
+                <dt>{t('explorer.profile.schoolDisplayLabel')}</dt>
+                <dd>{profileSchool}</dd>
+              </div>
+            )}
+            {profileLocation && (
+              <div>
+                <dt>{t('explorer.profile.locationLabel')}</dt>
+                <dd>{profileLocation}</dd>
+              </div>
+            )}
+            {profileInterest && (
+              <div>
+                <dt>{t('explorer.profile.roleLabel')}</dt>
+                <dd>{profileInterest}</dd>
+              </div>
+            )}
+          </dl>
         </section>
 
         {/* 2. PROGRESS OVERVIEW */}
