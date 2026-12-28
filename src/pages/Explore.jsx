@@ -12,8 +12,8 @@ import franceImage from "../assets/France.webp";
 import indonesiaImage from "../assets/Indonesia.webp";
 import moroccoImage from "../assets/Morocco.webp";
 import brazilImage from "../assets/Brazil.webp";
-import "../styles/Explore.css";
-import "../styles/CountrySidebar.css";
+import "../styles/explore.css";
+import "../styles/country-sidebar.css";
 
 const GlobeView = lazy(() => import("../components/Globe"));
 

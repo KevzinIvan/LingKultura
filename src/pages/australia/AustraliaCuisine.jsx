@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
-import meatPieImage from "../../assets/Australia/cuisine/meat-pie.webp";
-import pavlovaImage from "../../assets/Australia/cuisine/pavlova.webp";
-import lamingtonImage from "../../assets/Australia/cuisine/lamington.webp";
-import anzacImage from "../../assets/Australia/cuisine/anzac-biscuits.webp";
-import barramundiImage from "../../assets/Australia/cuisine/barramundi.webp";
+import meatPieImage from "../../assets/australia/cuisine/meat-pie.webp";
+import pavlovaImage from "../../assets/australia/cuisine/pavlova.webp";
+import lamingtonImage from "../../assets/australia/cuisine/lamington.webp";
+import anzacImage from "../../assets/australia/cuisine/anzac-biscuits.webp";
+import barramundiImage from "../../assets/australia/cuisine/barramundi.webp";
 import AustraliaStoryCarousel from "./AustraliaStoryCarousel";
 
 const dishes = [

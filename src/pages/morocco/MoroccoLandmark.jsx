@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
-import hassanIIMosqueImage from "../../assets/Morocco/landmarks/hassan-ii-mosque.webp";
-import koutoubiaImage from "../../assets/Morocco/landmarks/koutoubia-mosque.webp";
-import aitBenhaddouImage from "../../assets/Morocco/landmarks/ait-benhaddou.webp";
-import chefchaouenImage from "../../assets/Morocco/landmarks/chefchaouen.webp";
-import merzougaImage from "../../assets/Morocco/landmarks/merzouga-dunes.webp";
+import hassanIIMosqueImage from "../../assets/morocco/landmarks/hassan-ii-mosque.webp";
+import koutoubiaImage from "../../assets/morocco/landmarks/koutoubia-mosque.webp";
+import aitBenhaddouImage from "../../assets/morocco/landmarks/ait-benhaddou.webp";
+import chefchaouenImage from "../../assets/morocco/landmarks/chefchaouen.webp";
+import merzougaImage from "../../assets/morocco/landmarks/merzouga-dunes.webp";
 import MoroccoStoryCarousel from "./MoroccoStoryCarousel";
 
 const landmarks = [

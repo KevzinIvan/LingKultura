@@ -1,7 +1,7 @@
 import { Scrollbar } from "react-scrollbars-custom";
-import "../../styles/indonesia/Indonesia.css";
-import "../../styles/indonesia/Indonesia-scrollbar.css";
-import "../../styles/indonesia/Indonesia-responsive.css";
+import "../../styles/indonesia/indonesia.css";
+import "../../styles/indonesia/indonesia-scrollbar.css";
+import "../../styles/indonesia/indonesia-responsive.css";
 
 const trackYProps = {
   style: {

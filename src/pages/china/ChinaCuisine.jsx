@@ -6,7 +6,7 @@ import wontonSoupImage from "../../assets/china/cuisine/luke-johnson-xqiTvFFee6Y
 import springRollsImage from "../../assets/china/cuisine/tommao-wang-5L-7s-OSjlo-unsplash.webp";
 import dumplingsImage from "../../assets/china/cuisine/yu-o8awPHmAzh8-unsplash.webp";
 import ChinaStoryCarousel from "./ChinaStoryCarousel";
-import "../../styles/china/China-cuisine.css";
+import "../../styles/china/china-cuisine.css";
 
 const cuisine = [
   { id: "dumplings", image: dumplingsImage },

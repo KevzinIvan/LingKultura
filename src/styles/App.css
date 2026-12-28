@@ -1,6 +1,6 @@
-@import './Navbar.css';
-@import './Footer.css';
-@import './Widgets.css';
+@import './navbar.css';
+@import './footer.css';
+@import './widgets.css';
 
 .app {
   min-height: 100vh;

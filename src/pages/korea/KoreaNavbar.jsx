@@ -7,7 +7,7 @@ import {
 } from "react-icons/fi";
 import { MdOutlineTranslate } from "react-icons/md";
 import CountryMobileNavbar from "../../components/CountryMobileNavbar";
-import "../../styles/korea/Korea-navbar.css";
+import "../../styles/korea/korea-navbar.css";
 
 function KoreaNavbar() {
   const { t, i18n } = useTranslation();

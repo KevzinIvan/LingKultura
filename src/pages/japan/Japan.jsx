@@ -5,8 +5,8 @@ import JapanLandmark from "./JapanLandmark";
 import JapanPageScroll from "./JapanPageScroll";
 import JapanSeasons from "./JapanSeasons";
 import JapanSummary from "./JapanSummary";
-import "../../styles/japan/Japan.css";
-import "../../styles/japan/Japan-responsive.css";
+import "../../styles/japan/japan.css";
+import "../../styles/japan/japan-responsive.css";
 
 function Japan() {
   return (

@@ -6,7 +6,7 @@ import terracottaArmyImage from "../../assets/china/landmark/falco-negenman-40GH
 import forbiddenCityImage from "../../assets/china/landmark/tommao-wang-YvbOyhgx1qk-unsplash.webp";
 import shanghaiImage from "../../assets/china/landmark/yeh-xintong-eRaOD5vA3-Q-unsplash.webp";
 import ChinaStoryCarousel from "./ChinaStoryCarousel";
-import "../../styles/china/China-landmarks.css";
+import "../../styles/china/china-landmarks.css";
 
 const landmarks = [
   { id: "greatWall", image: greatWallImage },

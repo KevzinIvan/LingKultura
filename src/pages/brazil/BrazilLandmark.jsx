@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
-import christRedeemerImage from "../../assets/Brazil/landmarks/christ-redeemer.webp";
-import iguazuImage from "../../assets/Brazil/landmarks/iguazu-falls.webp";
-import amazonTheatreImage from "../../assets/Brazil/landmarks/amazon-theatre.webp";
-import brasiliaCathedralImage from "../../assets/Brazil/landmarks/brasilia-cathedral.webp";
-import lencoisImage from "../../assets/Brazil/landmarks/lencois-maranhenses.webp";
+import christRedeemerImage from "../../assets/brazil/landmarks/christ-redeemer.webp";
+import iguazuImage from "../../assets/brazil/landmarks/iguazu-falls.webp";
+import amazonTheatreImage from "../../assets/brazil/landmarks/amazon-theatre.webp";
+import brasiliaCathedralImage from "../../assets/brazil/landmarks/brasilia-cathedral.webp";
+import lencoisImage from "../../assets/brazil/landmarks/lencois-maranhenses.webp";
 import BrazilStoryCarousel from "./BrazilStoryCarousel";
 
 const landmarks = [

@@ -5,11 +5,11 @@ import {
   FiHome,
   FiTriangle,
 } from "react-icons/fi";
-import rajaAmpatImage from "../../assets/Indonesia/Regions/region-raja-ampat.webp";
-import torajaImage from "../../assets/Indonesia/Regions/region-toraja.webp";
-import bromoImage from "../../assets/Indonesia/Regions/region-bromo.webp";
-import tobaImage from "../../assets/Indonesia/Regions/region-toba.webp";
-import "../../styles/indonesia/Indonesia-regions.css";
+import rajaAmpatImage from "../../assets/indonesia/regions/region-raja-ampat.webp";
+import torajaImage from "../../assets/indonesia/regions/region-toraja.webp";
+import bromoImage from "../../assets/indonesia/regions/region-bromo.webp";
+import tobaImage from "../../assets/indonesia/regions/region-toba.webp";
+import "../../styles/indonesia/indonesia-regions.css";
 
 const regions = [
   { id: "sumatra", Icon: FiDroplet, image: tobaImage },

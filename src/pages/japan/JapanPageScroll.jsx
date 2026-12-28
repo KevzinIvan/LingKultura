@@ -1,5 +1,5 @@
 import { Scrollbar } from "react-scrollbars-custom";
-import "../../styles/japan/Japan-scrollbar.css";
+import "../../styles/japan/japan-scrollbar.css";
 
 const trackYProps = {
   style: {

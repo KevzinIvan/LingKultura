@@ -2,11 +2,11 @@ import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
 import useAutoAdvanceCarousel from "../../hooks/useAutoAdvanceCarousel";
-import carnavalImage from "../../assets/Brazil/festivals/carnaval-recife.webp";
-import festaJuninaImage from "../../assets/Brazil/festivals/festa-junina.webp";
-import reveillonImage from "../../assets/Brazil/festivals/reveillon-rio.webp";
-import carnavalSaoPauloImage from "../../assets/Brazil/festivals/carnaval-sao-paulo.webp";
-import independenceDayImage from "../../assets/Brazil/festivals/independence-day.webp";
+import carnavalImage from "../../assets/brazil/festivals/carnaval-recife.webp";
+import festaJuninaImage from "../../assets/brazil/festivals/festa-junina.webp";
+import reveillonImage from "../../assets/brazil/festivals/reveillon-rio.webp";
+import carnavalSaoPauloImage from "../../assets/brazil/festivals/carnaval-sao-paulo.webp";
+import independenceDayImage from "../../assets/brazil/festivals/independence-day.webp";
 import BrazilTermHighlight from "./BrazilTermHighlight";
 
 const festivals = [

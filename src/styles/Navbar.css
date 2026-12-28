@@ -167,3 +167,35 @@
     height: 30px;
   }
 }
+
+@media (max-width: 360px) {
+  .navbar-inner {
+    gap: 8px;
+    padding: 0 10px;
+  }
+
+  .logo {
+    gap: 6px;
+    font-size: 16px;
+    letter-spacing: 0;
+  }
+
+  .logo-mark {
+    width: 26px;
+    height: 26px;
+  }
+
+  .navbar-actions {
+    gap: 6px;
+  }
+
+  .lang-toggle {
+    gap: 1px;
+    padding: 2px 4px;
+  }
+
+  .lang-toggle button {
+    padding: 3px 6px;
+    font-size: 11px;
+  }
+}

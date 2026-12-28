@@ -1,7 +1,7 @@
 import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { FiMapPin, FiMessageCircle, FiVolume2 } from "react-icons/fi";
-import "../../styles/america/America-dialects.css";
+import "../../styles/america/america-dialects.css";
 
 const dialectGroups = [
   { id: "northeast", dialects: ["newEngland", "newYorkCity"] },

@@ -1,10 +1,10 @@
 import { useTranslation } from "react-i18next";
 import { FaLandmark } from "react-icons/fa";
 import { FiBookOpen, FiCoffee, FiMusic } from "react-icons/fi";
-import cuisineImage from "../../assets/Brazil/cuisine/moqueca.webp";
-import architectureImage from "../../assets/Brazil/landmarks/brasilia-cathedral.webp";
-import fashionImage from "../../assets/Brazil/cuisine/pao-de-queijo.webp";
-import celebrationsImage from "../../assets/Brazil/festivals/carnaval-recife.webp";
+import cuisineImage from "../../assets/brazil/cuisine/moqueca.webp";
+import architectureImage from "../../assets/brazil/landmarks/brasilia-cathedral.webp";
+import fashionImage from "../../assets/brazil/cuisine/pao-de-queijo.webp";
+import celebrationsImage from "../../assets/brazil/festivals/carnaval-recife.webp";
 import BrazilTermHighlight from "./BrazilTermHighlight";
 
 const pillars = [

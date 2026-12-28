@@ -7,14 +7,14 @@ import {
   FiChevronLeft,
   FiChevronRight,
 } from "react-icons/fi";
-import nasiGorengImage from "../../assets/Indonesia/Cuisine/food-nasi-goreng.webp";
-import sateImage from "../../assets/Indonesia/Cuisine/food-sate.webp";
-import sotoImage from "../../assets/Indonesia/Cuisine/food-soto.webp";
-import baksoImage from "../../assets/Indonesia/Cuisine/bakso.webp";
-import rendangImage from "../../assets/Indonesia/Cuisine/food-rendang.webp";
-import "../../styles/indonesia/Indonesia-story.css";
-import "../../styles/indonesia/Indonesia-carousel.css";
-import "../../styles/indonesia/Indonesia-cuisine.css";
+import nasiGorengImage from "../../assets/indonesia/cuisine/food-nasi-goreng.webp";
+import sateImage from "../../assets/indonesia/cuisine/food-sate.webp";
+import sotoImage from "../../assets/indonesia/cuisine/food-soto.webp";
+import baksoImage from "../../assets/indonesia/cuisine/bakso.webp";
+import rendangImage from "../../assets/indonesia/cuisine/food-rendang.webp";
+import "../../styles/indonesia/indonesia-story.css";
+import "../../styles/indonesia/indonesia-carousel.css";
+import "../../styles/indonesia/indonesia-cuisine.css";
 
 const dishes = [
   { id: "nasiGoreng", image: nasiGorengImage },

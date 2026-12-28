@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
-import statueImage from "../../assets/America/landmarks/statue-of-liberty.webp";
-import canyonImage from "../../assets/America/landmarks/grand-canyon.webp";
-import bridgeImage from "../../assets/America/landmarks/golden-gate-bridge.webp";
-import yellowstoneImage from "../../assets/America/landmarks/yellowstone.webp";
-import rushmoreImage from "../../assets/America/landmarks/mount-rushmore.webp";
+import statueImage from "../../assets/america/landmarks/statue-of-liberty.webp";
+import canyonImage from "../../assets/america/landmarks/grand-canyon.webp";
+import bridgeImage from "../../assets/america/landmarks/golden-gate-bridge.webp";
+import yellowstoneImage from "../../assets/america/landmarks/yellowstone.webp";
+import rushmoreImage from "../../assets/america/landmarks/mount-rushmore.webp";
 import AmericaStoryCarousel from "./AmericaStoryCarousel";
 
 const landmarks = [

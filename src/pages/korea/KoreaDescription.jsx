@@ -2,7 +2,7 @@ import { useTranslation } from "react-i18next";
 import { FiArrowUpRight } from "react-icons/fi";
 import { NavLink } from "react-router-dom";
 import koreaFlag from "../../assets/korea/korea-flag.svg";
-import "../../styles/korea/KoreaDescription.css";
+import "../../styles/korea/korea-description.css";
 
 function KoreaDescription() {
   const { t } = useTranslation();

@@ -9,7 +9,7 @@ import {
   FiX,
 } from "react-icons/fi";
 import { MdOutlineTranslate } from "react-icons/md";
-import "../styles/CountryMobileNavbar.css";
+import "../styles/country-mobile-navbar.css";
 
 function CountryMobileNavbar({
   accent,

@@ -2,11 +2,11 @@ import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
 import useAutoAdvanceCarousel from "../../hooks/useAutoAdvanceCarousel";
-import tbouridaImage from "../../assets/Morocco/festivals/tbourida.webp";
-import jemaaNightMarketImage from "../../assets/Morocco/festivals/jemaa-night-market.webp";
-import marrakechSquareImage from "../../assets/Morocco/festivals/marrakech-square.webp";
-import essaouiraMarketImage from "../../assets/Morocco/festivals/essaouira-market.webp";
-import marrakechStreetImage from "../../assets/Morocco/festivals/marrakech-street.webp";
+import tbouridaImage from "../../assets/morocco/festivals/tbourida.webp";
+import jemaaNightMarketImage from "../../assets/morocco/festivals/jemaa-night-market.webp";
+import marrakechSquareImage from "../../assets/morocco/festivals/marrakech-square.webp";
+import essaouiraMarketImage from "../../assets/morocco/festivals/essaouira-market.webp";
+import marrakechStreetImage from "../../assets/morocco/festivals/marrakech-street.webp";
 import MoroccoTermHighlight from "./MoroccoTermHighlight";
 
 const festivals = [

@@ -1,8 +1,8 @@
 import { Outlet } from "react-router-dom";
 import AustraliaPageScroll from "./AustraliaPageScroll";
 import AustraliaSummary from "./AustraliaSummary";
-import "../../styles/australia/Australia.css";
-import "../../styles/australia/Australia-dialects.css";
+import "../../styles/australia/australia.css";
+import "../../styles/australia/australia-dialects.css";
 
 function AustraliaLayout() {
   return (

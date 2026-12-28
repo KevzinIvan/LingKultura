@@ -3,7 +3,7 @@ import { FiCheck } from 'react-icons/fi'
 import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
 import { useExplorer } from '../context/ExplorerContext'
-import '../styles/Teams.css'
+import '../styles/teams.css'
 
 function Teams() {
   const { t } = useTranslation()

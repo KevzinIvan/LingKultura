@@ -2,11 +2,11 @@ import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
 import useAutoAdvanceCarousel from "../../hooks/useAutoAdvanceCarousel";
-import bastilleImage from "../../assets/France/festivals/bastille-day.webp";
-import beaujolaisImage from "../../assets/France/festivals/beaujolais-nouveau.webp";
-import cannesImage from "../../assets/France/festivals/cannes-film-festival.webp";
-import musicImage from "../../assets/France/festivals/fete-de-la-musique.webp";
-import niceImage from "../../assets/France/festivals/nice-carnival.webp";
+import bastilleImage from "../../assets/france/festivals/bastille-day.webp";
+import beaujolaisImage from "../../assets/france/festivals/beaujolais-nouveau.webp";
+import cannesImage from "../../assets/france/festivals/cannes-film-festival.webp";
+import musicImage from "../../assets/france/festivals/fete-de-la-musique.webp";
+import niceImage from "../../assets/france/festivals/nice-carnival.webp";
 import FranceTermHighlight from "./FranceTermHighlight";
 
 const festivals = [

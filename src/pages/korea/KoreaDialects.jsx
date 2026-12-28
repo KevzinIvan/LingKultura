@@ -1,7 +1,7 @@
 import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { FiMapPin, FiMessageCircle, FiVolume2 } from "react-icons/fi";
-import "../../styles/korea/Korea-dialects.css";
+import "../../styles/korea/korea-dialects.css";
 
 const dialectGroups = [
   { id: "capital", dialects: ["seoul"] },

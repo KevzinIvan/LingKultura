@@ -6,7 +6,7 @@ import kimchiImage from "../../assets/korea/cuisine/banchan-kimchi.webp";
 import ramyeonImage from "../../assets/korea/cuisine/ramyeon.webp";
 import streetFoodImage from "../../assets/korea/cuisine/street-food.webp";
 import KoreaStoryCarousel from "./KoreaStoryCarousel";
-import "../../styles/korea/Korea-cuisine.css";
+import "../../styles/korea/korea-cuisine.css";
 
 const cuisine = [
   { id: "bibimbap", image: bibimbapImage },

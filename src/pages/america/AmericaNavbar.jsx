@@ -3,7 +3,7 @@ import { NavLink } from "react-router-dom";
 import { FiArrowLeft, FiHome, FiMessageSquare } from "react-icons/fi";
 import { MdOutlineTranslate } from "react-icons/md";
 import CountryMobileNavbar from "../../components/CountryMobileNavbar";
-import "../../styles/america/America-navbar.css";
+import "../../styles/america/america-navbar.css";
 
 function AmericaNavbar() {
   const { t, i18n } = useTranslation();
@@ -59,9 +59,6 @@ function AmericaNavbar() {
         languageLabel={t("common.languageLabel")}
         englishLanguageLabel="EN"
         englishLanguageAriaLabel={t("common.switchToEnglish")}
-        countryLanguageCode="id"
-        countryLanguageLabel="ID"
-        countryLanguageAriaLabel={t("common.switchToIndonesian")}
         pageToolsLabel={t("america.navigation.pageTools")}
       />
     </>

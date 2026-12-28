@@ -3,10 +3,10 @@ import { useTranslation } from "react-i18next";
 import { Outlet } from "react-router-dom";
 import BrazilPageScroll from "./BrazilPageScroll";
 import BrazilSummary from "./BrazilSummary";
-import "../../styles/brazil/Brazil.css";
-import "../../styles/brazil/Brazil-navbar.css";
-import "../../styles/brazil/Brazil-responsive.css";
-import "../../styles/brazil/Brazil-dialects.css";
+import "../../styles/brazil/brazil.css";
+import "../../styles/brazil/brazil-navbar.css";
+import "../../styles/brazil/brazil-responsive.css";
+import "../../styles/brazil/brazil-dialects.css";
 
 function BrazilLayout() {
   const { i18n } = useTranslation();

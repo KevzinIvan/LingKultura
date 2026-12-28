@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
-import baguetteImage from "../../assets/France/cuisine/baguette.webp";
-import croissantImage from "../../assets/France/cuisine/croissant.webp";
-import cremeBruleeImage from "../../assets/France/cuisine/creme-brulee.webp";
-import macaronsImage from "../../assets/France/cuisine/macarons.webp";
-import ratatouilleImage from "../../assets/France/cuisine/ratatouille.webp";
+import baguetteImage from "../../assets/france/cuisine/baguette.webp";
+import croissantImage from "../../assets/france/cuisine/croissant.webp";
+import cremeBruleeImage from "../../assets/france/cuisine/creme-brulee.webp";
+import macaronsImage from "../../assets/france/cuisine/macarons.webp";
+import ratatouilleImage from "../../assets/france/cuisine/ratatouille.webp";
 import FranceStoryCarousel from "./FranceStoryCarousel";
 
 const dishes = [

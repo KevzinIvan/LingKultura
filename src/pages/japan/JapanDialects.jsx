@@ -3,9 +3,9 @@ import { useTranslation } from "react-i18next";
 import { FiMapPin, FiMessageCircle, FiVolume2 } from "react-icons/fi";
 import JapanPageScroll from "./JapanPageScroll";
 import JapanSummary from "./JapanSummary";
-import "../../styles/japan/Japan.css";
-import "../../styles/japan/Japan-responsive.css";
-import "../../styles/japan/Japan-dialects.css";
+import "../../styles/japan/japan.css";
+import "../../styles/japan/japan-responsive.css";
+import "../../styles/japan/japan-dialects.css";
 
 const dialectGroups = [
   { id: "north", dialects: ["hokkaido", "tohoku"] },

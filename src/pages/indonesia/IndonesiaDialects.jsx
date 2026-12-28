@@ -1,7 +1,7 @@
 import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { FiMapPin, FiMessageCircle, FiVolume2 } from "react-icons/fi";
-import "../../styles/indonesia/Indonesia-dialects.css";
+import "../../styles/indonesia/indonesia-dialects.css";
 
 const dialectGroups = [
   { id: "west", dialects: ["sundanese", "minangkabau"] },

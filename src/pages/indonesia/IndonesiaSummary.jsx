@@ -2,8 +2,8 @@ import { useEffect, useRef } from "react";
 import { useTranslation } from "react-i18next";
 import RaindropFX from "raindrop-fx";
 import IndonesiaNavbar from "./IndonesiaNavbar";
-import heroImage from "../../assets/Indonesia/hero-mount-bromo.webp";
-import "../../styles/indonesia/Indonesia-summary.css";
+import heroImage from "../../assets/indonesia/hero-mount-bromo.webp";
+import "../../styles/indonesia/indonesia-summary.css";
 
 const facts = ["capitalCity", "language", "region", "majorIslands"];
 let sharedRainCanvas;

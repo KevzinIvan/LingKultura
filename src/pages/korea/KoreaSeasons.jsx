@@ -5,7 +5,7 @@ import hanbokImage from "../../assets/korea/highlights/hanbok.webp";
 import hanokLivingImage from "../../assets/korea/highlights/hanok-living.webp";
 import hangeulImage from "../../assets/korea/highlights/hangeul.webp";
 import cafeCultureImage from "../../assets/korea/highlights/cafe-culture.webp";
-import "../../styles/korea/Korea-seasons.css";
+import "../../styles/korea/korea-seasons.css";
 
 const highlights = [
   { id: "hanbok", Icon: FiStar, image: hanbokImage },

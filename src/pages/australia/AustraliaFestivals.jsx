@@ -2,11 +2,11 @@ import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
 import useAutoAdvanceCarousel from "../../hooks/useAutoAdvanceCarousel";
-import multiculturalFestivalImage from "../../assets/Australia/festivals/national-multicultural-festival.webp";
-import vividImage from "../../assets/Australia/festivals/vivid-sydney.webp";
-import newYearsImage from "../../assets/Australia/festivals/sydney-new-years-eve.webp";
-import anzacDayImage from "../../assets/Australia/festivals/anzac-day.webp";
-import melbourneCupImage from "../../assets/Australia/festivals/melbourne-cup.webp";
+import multiculturalFestivalImage from "../../assets/australia/festivals/national-multicultural-festival.webp";
+import vividImage from "../../assets/australia/festivals/vivid-sydney.webp";
+import newYearsImage from "../../assets/australia/festivals/sydney-new-years-eve.webp";
+import anzacDayImage from "../../assets/australia/festivals/anzac-day.webp";
+import melbourneCupImage from "../../assets/australia/festivals/melbourne-cup.webp";
 
 const festivals = [
   { id: "nationalMulticulturalFestival", image: multiculturalFestivalImage },

@@ -16,7 +16,7 @@ import {
   QUIZ_QUESTIONS_PER_ATTEMPT,
   getQuizByMissionId,
 } from '../data/missionQuizzes'
-import '../styles/Missions.css'
+import '../styles/missions.css'
 
 function Missions() {
   const { t, i18n } = useTranslation()

@@ -3,7 +3,7 @@ import { NavLink } from "react-router-dom";
 import { FiArrowLeft, FiHome, FiMessageSquare } from "react-icons/fi";
 import { MdOutlineTranslate } from "react-icons/md";
 import CountryMobileNavbar from "../../components/CountryMobileNavbar";
-import "../../styles/indonesia/Indonesia-navbar.css";
+import "../../styles/indonesia/indonesia-navbar.css";
 
 function IndonesiaNavbar() {
   const { t, i18n } = useTranslation();

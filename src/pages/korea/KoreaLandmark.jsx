@@ -6,7 +6,7 @@ import bukchonHanokImage from "../../assets/korea/landmarks/bukchon-hanok.webp";
 import gwanganBridgeImage from "../../assets/korea/landmarks/gwangan-bridge.webp";
 import jejuIslandImage from "../../assets/korea/landmarks/jeju-island.webp";
 import KoreaStoryCarousel from "./KoreaStoryCarousel";
-import "../../styles/korea/Korea-landmarks.css";
+import "../../styles/korea/korea-landmarks.css";
 
 const landmarks = [
   { id: "gyeongbokgung", image: gyeongbokgungImage },

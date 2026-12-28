@@ -10,8 +10,8 @@ import {
 } from 'react-icons/fi'
 import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
-import '../styles/App.css'
-import '../styles/About.css'
+import '../styles/app.css'
+import '../styles/about.css'
 
 const teamCreators = [
   {

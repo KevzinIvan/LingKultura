@@ -7,14 +7,14 @@ import {
   FiChevronRight,
   FiMapPin,
 } from "react-icons/fi";
-import asakusaImage from "../../assets/Japan/Landmarks/Asakusa.webp";
-import glicoManImage from "../../assets/Japan/Landmarks/Glico-Man.webp";
-import kyotoImage from "../../assets/Japan/Landmarks/Kyoto.webp";
-import mountFujiImage from "../../assets/Japan/Landmarks/Mount-Fuji.webp";
-import shibuyaImage from "../../assets/Japan/Landmarks/Shibuya-Crossing.webp";
+import asakusaImage from "../../assets/japan/landmarks/Asakusa.webp";
+import glicoManImage from "../../assets/japan/landmarks/Glico-Man.webp";
+import kyotoImage from "../../assets/japan/landmarks/Kyoto.webp";
+import mountFujiImage from "../../assets/japan/landmarks/Mount-Fuji.webp";
+import shibuyaImage from "../../assets/japan/landmarks/Shibuya-Crossing.webp";
 import JapanTermHighlight from "./JapanTermHighlight";
-import "../../styles/japan/Japan-carousel.css";
-import "../../styles/japan/Japan-landmarks.css";
+import "../../styles/japan/japan-carousel.css";
+import "../../styles/japan/japan-landmarks.css";
 
 const landmarks = [
   { id: "mountFuji", src: mountFujiImage },

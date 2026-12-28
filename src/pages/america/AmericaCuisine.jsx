@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
-import burgerImage from "../../assets/America/cuisine/cheeseburger.webp";
-import pieImage from "../../assets/America/cuisine/apple-pie.webp";
-import barbecueImage from "../../assets/America/cuisine/barbecue-ribs.webp";
-import phillyCheesesteakImage from "../../assets/America/cuisine/philly-cheesesteak.webp";
-import chickenImage from "../../assets/America/cuisine/fried-chicken.webp";
+import burgerImage from "../../assets/america/cuisine/cheeseburger.webp";
+import pieImage from "../../assets/america/cuisine/apple-pie.webp";
+import barbecueImage from "../../assets/america/cuisine/barbecue-ribs.webp";
+import phillyCheesesteakImage from "../../assets/america/cuisine/philly-cheesesteak.webp";
+import chickenImage from "../../assets/america/cuisine/fried-chicken.webp";
 import AmericaStoryCarousel from "./AmericaStoryCarousel";
 
 const dishes = [

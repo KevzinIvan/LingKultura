@@ -7,14 +7,14 @@ import {
   FiChevronLeft,
   FiChevronRight,
 } from "react-icons/fi";
-import dangoImage from "../../assets/Japan/Cuisine/dango.webp";
-import gyudonImage from "../../assets/Japan/Cuisine/gyudon.webp";
-import ramenImage from "../../assets/Japan/Cuisine/ramen.webp";
-import sobaImage from "../../assets/Japan/Cuisine/soba.webp";
-import sushiImage from "../../assets/Japan/Cuisine/sushi.webp";
+import dangoImage from "../../assets/japan/cuisine/dango.webp";
+import gyudonImage from "../../assets/japan/cuisine/gyudon.webp";
+import ramenImage from "../../assets/japan/cuisine/ramen.webp";
+import sobaImage from "../../assets/japan/cuisine/soba.webp";
+import sushiImage from "../../assets/japan/cuisine/sushi.webp";
 import JapanTermHighlight from "./JapanTermHighlight";
-import "../../styles/japan/Japan-carousel.css";
-import "../../styles/japan/Japan-cuisine.css";
+import "../../styles/japan/japan-carousel.css";
+import "../../styles/japan/japan-cuisine.css";
 
 const cuisine = [
   { id: "sushi", src: sushiImage },

@@ -3,10 +3,10 @@ import { useTranslation } from "react-i18next";
 import { Outlet } from "react-router-dom";
 import FrancePageScroll from "./FrancePageScroll";
 import FranceSummary from "./FranceSummary";
-import "../../styles/france/France.css";
-import "../../styles/france/France-navbar.css";
-import "../../styles/france/France-responsive.css";
-import "../../styles/france/France-dialects.css";
+import "../../styles/france/france.css";
+import "../../styles/france/france-navbar.css";
+import "../../styles/france/france-responsive.css";
+import "../../styles/france/france-dialects.css";
 
 function FranceLayout() {
   const { i18n } = useTranslation();

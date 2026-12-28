@@ -3,14 +3,14 @@ import { useTranslation } from "react-i18next";
 import useAutoAdvanceCarousel from "../../hooks/useAutoAdvanceCarousel";
 import useCarouselScrollSync from "../../hooks/useCarouselScrollSync";
 import { FiChevronLeft, FiChevronRight, FiMapPin } from "react-icons/fi";
-import borobudurImage from "../../assets/Indonesia/Landmarks/landmark-borobudur.webp";
-import prambananImage from "../../assets/Indonesia/Landmarks/landmark-prambanan.webp";
-import ulunDanuImage from "../../assets/Indonesia/Landmarks/landmark-ulun-danu.webp";
-import tanahLotImage from "../../assets/Indonesia/Landmarks/tanah-lot.webp";
-import tangkubanPerahuImage from "../../assets/Indonesia/Landmarks/tangkuban-perahu.webp";
-import "../../styles/indonesia/Indonesia-story.css";
-import "../../styles/indonesia/Indonesia-carousel.css";
-import "../../styles/indonesia/Indonesia-landmarks.css";
+import borobudurImage from "../../assets/indonesia/landmarks/landmark-borobudur.webp";
+import prambananImage from "../../assets/indonesia/landmarks/landmark-prambanan.webp";
+import ulunDanuImage from "../../assets/indonesia/landmarks/landmark-ulun-danu.webp";
+import tanahLotImage from "../../assets/indonesia/landmarks/tanah-lot.webp";
+import tangkubanPerahuImage from "../../assets/indonesia/landmarks/tangkuban-perahu.webp";
+import "../../styles/indonesia/indonesia-story.css";
+import "../../styles/indonesia/indonesia-carousel.css";
+import "../../styles/indonesia/indonesia-landmarks.css";
 
 const landmarks = [
   { id: "borobudur", image: borobudurImage },

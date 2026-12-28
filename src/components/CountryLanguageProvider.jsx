@@ -4,8 +4,8 @@ import { I18nextProvider } from "react-i18next";
 import { resources } from "../i18n";
 
 const countryLanguages = {
-  america: ["id"],
-  australia: ["id"],
+  america: [],
+  australia: [],
   brazil: ["pt"],
   china: ["cn"],
   france: ["fr"],

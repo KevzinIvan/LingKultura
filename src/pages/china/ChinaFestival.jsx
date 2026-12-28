@@ -8,7 +8,7 @@ import lanternFestivalImage from "../../assets/china/festivals/lantern-festival.
 import lunarNewYearImage from "../../assets/china/festivals/chinesenewyear.webp";
 import lunarParadeImage from "../../assets/china/festivals/lunar-new-year-parade.webp";
 import ChinaTermHighlight from "./ChinaTermHighlight";
-import "../../styles/china/China-festivals.css";
+import "../../styles/china/china-festivals.css";
 
 const festivals = [
   { id: "lunarNewYear", image: lunarNewYearImage },
@@ -64,7 +64,7 @@ function ChinaFestival() {
           className="china-festival-track"
           ref={carouselRef}
           role="region"
-          aria-label={t("common.festivalGallery")}
+          aria-label={t("common.chinaFestivalGallery")}
         >
           {festivals.map((festival, index) => {
             const position = getSlidePosition(index, activeFestival);

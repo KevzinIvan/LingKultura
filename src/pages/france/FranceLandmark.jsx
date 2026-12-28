@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import franceImage from "../../assets/France.webp";
-import louvreImage from "../../assets/France/landmarks/louvre.webp";
-import notreDameImage from "../../assets/France/landmarks/notre-dame.webp";
-import versaillesImage from "../../assets/France/landmarks/versailles.webp";
-import montSaintMichelImage from "../../assets/France/regions/normandy.webp";
+import louvreImage from "../../assets/france/landmarks/louvre.webp";
+import notreDameImage from "../../assets/france/landmarks/notre-dame.webp";
+import versaillesImage from "../../assets/france/landmarks/versailles.webp";
+import montSaintMichelImage from "../../assets/france/regions/normandy.webp";
 import FranceStoryCarousel from "./FranceStoryCarousel";
 
 const landmarks = [

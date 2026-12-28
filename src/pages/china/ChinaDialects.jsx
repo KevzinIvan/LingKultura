@@ -1,7 +1,7 @@
 import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { FiMapPin, FiMessageCircle, FiVolume2 } from "react-icons/fi";
-import "../../styles/china/China-dialects.css";
+import "../../styles/china/china-dialects.css";
 
 const dialectGroups = [
   { id: "north", dialects: ["beijing", "dongbei"] },

@@ -2,12 +2,12 @@ import { useTranslation } from "react-i18next";
 import { FaRegSnowflake } from "react-icons/fa";
 import { FiSun, FiSunrise } from "react-icons/fi";
 import { TbLeafMaple } from "react-icons/tb";
-import autumnImage from "../../assets/Japan/season/autumn.webp";
-import springImage from "../../assets/Japan/season/spring.webp";
-import summerImage from "../../assets/Japan/season/summer.webp";
-import winterImage from "../../assets/Japan/season/winter.webp";
+import autumnImage from "../../assets/japan/season/autumn.webp";
+import springImage from "../../assets/japan/season/spring.webp";
+import summerImage from "../../assets/japan/season/summer.webp";
+import winterImage from "../../assets/japan/season/winter.webp";
 import JapanTermHighlight from "./JapanTermHighlight";
-import "../../styles/japan/Japan-seasons.css";
+import "../../styles/japan/japan-seasons.css";
 
 const seasons = [
   { id: "spring", Icon: FiSun, image: springImage },

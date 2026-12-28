@@ -1,7 +1,7 @@
 import { useTranslation } from "react-i18next";
 import { FiArrowUpRight } from "react-icons/fi";
 import { NavLink } from "react-router-dom";
-import "../../styles/indonesia/Indonesia-description.css";
+import "../../styles/indonesia/indonesia-description.css";
 
 function IndonesiaDescription() {
   const { t } = useTranslation();

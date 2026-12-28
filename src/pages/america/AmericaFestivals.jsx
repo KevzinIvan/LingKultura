@@ -2,11 +2,11 @@ import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
 import useAutoAdvanceCarousel from "../../hooks/useAutoAdvanceCarousel";
-import mardiGrasImage from "../../assets/America/festivals/mardi-gras.webp";
-import fourthOfJulyImage from "../../assets/America/festivals/fourth-of-july.webp";
-import thanksgivingImage from "../../assets/America/festivals/thanksgiving-parade.webp";
-import burningManImage from "../../assets/America/festivals/burning-man.webp";
-import coachellaImage from "../../assets/America/festivals/coachella.webp";
+import mardiGrasImage from "../../assets/america/festivals/mardi-gras.webp";
+import fourthOfJulyImage from "../../assets/america/festivals/fourth-of-july.webp";
+import thanksgivingImage from "../../assets/america/festivals/thanksgiving-parade.webp";
+import burningManImage from "../../assets/america/festivals/burning-man.webp";
+import coachellaImage from "../../assets/america/festivals/coachella.webp";
 
 const festivals = [
   { id: "mardiGras", image: mardiGrasImage },

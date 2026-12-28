@@ -5,7 +5,7 @@ import teaCultureImage from "../../assets/china/highlights/tea-culture.webp";
 import imperialDynastiesImage from "../../assets/china/highlights/imperial-dynasties.webp";
 import calligraphyInkImage from "../../assets/china/highlights/calligraphy-ink.webp";
 import lanternFolkArtsImage from "../../assets/china/highlights/lantern-folk-arts.webp";
-import "../../styles/china/China-seasons.css";
+import "../../styles/china/china-seasons.css";
 
 const highlights = [
   { id: "tea", Icon: FiCoffee, image: teaCultureImage },

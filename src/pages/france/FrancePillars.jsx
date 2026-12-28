@@ -1,10 +1,10 @@
 import { useTranslation } from "react-i18next";
 import { FaLandmark } from "react-icons/fa";
 import { FiBookOpen, FiCoffee, FiMusic } from "react-icons/fi";
-import cuisineImage from "../../assets/France/cuisine/ratatouille.webp";
-import architectureImage from "../../assets/France/landmarks/louvre.webp";
-import fashionImage from "../../assets/France/highlights/fashion-language.webp";
-import celebrationsImage from "../../assets/France/festivals/fete-de-la-musique.webp";
+import cuisineImage from "../../assets/france/cuisine/ratatouille.webp";
+import architectureImage from "../../assets/france/landmarks/louvre.webp";
+import fashionImage from "../../assets/france/highlights/fashion-language.webp";
+import celebrationsImage from "../../assets/france/festivals/fete-de-la-musique.webp";
 import FranceTermHighlight from "./FranceTermHighlight";
 
 const pillars = [

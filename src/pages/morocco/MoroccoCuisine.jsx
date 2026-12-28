@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
-import tagineImage from "../../assets/Morocco/cuisine/tagine.webp";
-import couscousImage from "../../assets/Morocco/cuisine/couscous.webp";
-import mintTeaImage from "../../assets/Morocco/cuisine/mint-tea-pastries.webp";
-import spiceMarketImage from "../../assets/Morocco/cuisine/spice-market.webp";
-import jemaaFoodTableImage from "../../assets/Morocco/cuisine/jemaa-food-table.webp";
+import tagineImage from "../../assets/morocco/cuisine/tagine.webp";
+import couscousImage from "../../assets/morocco/cuisine/couscous.webp";
+import mintTeaImage from "../../assets/morocco/cuisine/mint-tea-pastries.webp";
+import spiceMarketImage from "../../assets/morocco/cuisine/spice-market.webp";
+import jemaaFoodTableImage from "../../assets/morocco/cuisine/jemaa-food-table.webp";
 import MoroccoStoryCarousel from "./MoroccoStoryCarousel";
 
 const dishes = [

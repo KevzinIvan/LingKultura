@@ -2,13 +2,13 @@ import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
 import useAutoAdvanceCarousel from "../../hooks/useAutoAdvanceCarousel";
-import aomoriImage from "../../assets/Japan/Festival/AomoriNebutaMatsuri.webp";
-import gionImage from "../../assets/Japan/Festival/GionMatsuri.webp";
-import sanjaImage from "../../assets/Japan/Festival/SanjaMatsuri.webp";
-import tenjinImage from "../../assets/Japan/Festival/TenjinMatsuri.webp";
-import sumoImage from "../../assets/Japan/Festival/sumo.webp";
+import aomoriImage from "../../assets/japan/festival/AomoriNebutaMatsuri.webp";
+import gionImage from "../../assets/japan/festival/GionMatsuri.webp";
+import sanjaImage from "../../assets/japan/festival/SanjaMatsuri.webp";
+import tenjinImage from "../../assets/japan/festival/TenjinMatsuri.webp";
+import sumoImage from "../../assets/japan/festival/sumo.webp";
 import JapanTermHighlight from "./JapanTermHighlight";
-import "../../styles/japan/Japan-festivals.css";
+import "../../styles/japan/japan-festivals.css";
 
 const festivals = [
   { id: "aomoriNebuta", src: aomoriImage },

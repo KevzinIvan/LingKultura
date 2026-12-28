@@ -6,8 +6,8 @@ import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import { useExplorer } from "../context/ExplorerContext";
 import { missions } from "../data/missions";
-import "../styles/Home.css";
-import "../styles/HomeSections.css";
+import "../styles/home.css";
+import "../styles/home-sections.css";
 
 const GlobeView = lazy(() => import("../components/Globe"));
 

@@ -14,7 +14,7 @@ import MissionQuiz from '../components/MissionQuiz'
 import StampBadge from '../components/StampBadge'
 import { useExplorer } from '../context/ExplorerContext'
 import { CATEGORY_META, getMissionById } from '../data/missions'
-import '../styles/MissionDetail.css'
+import '../styles/mission-detail.css'
 
 function MissionDetail() {
   const { id } = useParams()

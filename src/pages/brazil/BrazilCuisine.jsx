@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
-import feijoadaImage from "../../assets/Brazil/cuisine/feijoada.webp";
-import moquecaImage from "../../assets/Brazil/cuisine/moqueca.webp";
-import paoDeQueijoImage from "../../assets/Brazil/cuisine/pao-de-queijo.webp";
-import acarajeImage from "../../assets/Brazil/cuisine/acaraje.webp";
-import brigadeiroImage from "../../assets/Brazil/cuisine/brigadeiro.webp";
+import feijoadaImage from "../../assets/brazil/cuisine/feijoada.webp";
+import moquecaImage from "../../assets/brazil/cuisine/moqueca.webp";
+import paoDeQueijoImage from "../../assets/brazil/cuisine/pao-de-queijo.webp";
+import acarajeImage from "../../assets/brazil/cuisine/acaraje.webp";
+import brigadeiroImage from "../../assets/brazil/cuisine/brigadeiro.webp";
 import BrazilStoryCarousel from "./BrazilStoryCarousel";
 
 const dishes = [

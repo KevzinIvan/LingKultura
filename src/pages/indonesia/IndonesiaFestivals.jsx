@@ -2,12 +2,12 @@ import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
 import useAutoAdvanceCarousel from "../../hooks/useAutoAdvanceCarousel";
-import baliProcessionImage from "../../assets/Indonesia/Festival/tradition-bali-procession.webp";
-import hudoqImage from "../../assets/Indonesia/Festival/tradition-hudoq.webp";
-import barongImage from "../../assets/Indonesia/Festival/tradition-barong.webp";
-import kecakImage from "../../assets/Indonesia/Festival/kecak.webp";
-import balineseDanceImage from "../../assets/Indonesia/Festival/balinese-dance.webp";
-import "../../styles/indonesia/Indonesia-festivals.css";
+import baliProcessionImage from "../../assets/indonesia/festival/tradition-bali-procession.webp";
+import hudoqImage from "../../assets/indonesia/festival/tradition-hudoq.webp";
+import barongImage from "../../assets/indonesia/festival/tradition-barong.webp";
+import kecakImage from "../../assets/indonesia/festival/kecak.webp";
+import balineseDanceImage from "../../assets/indonesia/festival/balinese-dance.webp";
+import "../../styles/indonesia/indonesia-festivals.css";
 
 const traditions = [
   { id: "baliProcession", image: baliProcessionImage },

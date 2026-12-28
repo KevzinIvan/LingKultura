@@ -1,8 +1,8 @@
 import { useTranslation } from "react-i18next";
 import { FiArrowUpRight } from "react-icons/fi";
 import { NavLink } from "react-router-dom";
-import japanFlag from "../../assets/Japan/Flag_of_Japan.svg.webp";
-import "../../styles/japan/JapanDescription.css";
+import japanFlag from "../../assets/japan/Flag_of_Japan.svg.webp";
+import "../../styles/japan/japan-description.css";
 
 function JapanDescription() {
   const { t } = useTranslation();

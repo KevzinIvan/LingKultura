@@ -4,7 +4,7 @@ import { FiBookOpen, FiChevronLeft, FiChevronRight, FiMapPin } from "react-icons
 import KoreaTermHighlight from "./KoreaTermHighlight";
 import useAutoAdvanceCarousel from "../../hooks/useAutoAdvanceCarousel";
 import useCarouselScrollSync from "../../hooks/useCarouselScrollSync";
-import "../../styles/korea/Korea-carousel.css";
+import "../../styles/korea/korea-carousel.css";
 
 function KoreaStoryCarousel({
   id,

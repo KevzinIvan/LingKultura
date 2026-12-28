@@ -4,7 +4,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import { ExplorerProvider } from '../context/ExplorerContext'
 import ProfileModal from '../components/ProfileModal'
 import CountryLanguageProvider from '../components/CountryLanguageProvider'
-import '../styles/App.css'
+import '../styles/app.css'
 
 const Home = lazy(() => import('./Home'))
 const Missions = lazy(() => import('./Missions'))

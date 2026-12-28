@@ -4,7 +4,7 @@ import { FiBookOpen, FiChevronLeft, FiChevronRight, FiMapPin } from "react-icons
 import ChinaTermHighlight from "./ChinaTermHighlight";
 import useAutoAdvanceCarousel from "../../hooks/useAutoAdvanceCarousel";
 import useCarouselScrollSync from "../../hooks/useCarouselScrollSync";
-import "../../styles/china/China-carousel.css";
+import "../../styles/china/china-carousel.css";
 
 function ChinaStoryCarousel({
   id,

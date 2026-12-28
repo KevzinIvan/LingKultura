@@ -2,7 +2,7 @@ import { useTranslation } from "react-i18next";
 import { FiArrowUpRight } from "react-icons/fi";
 import { NavLink } from "react-router-dom";
 import chinaFlag from "../../assets/china/china-flag.svg";
-import "../../styles/china/ChinaDescription.css";
+import "../../styles/china/china-description.css";
 
 function ChinaDescription() {
   const { t } = useTranslation();

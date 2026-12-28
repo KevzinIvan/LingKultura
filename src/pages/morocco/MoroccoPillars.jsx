@@ -1,10 +1,10 @@
 import { useTranslation } from "react-i18next";
 import { FaLandmark } from "react-icons/fa";
 import { FiBookOpen, FiCoffee, FiMusic } from "react-icons/fi";
-import cuisineImage from "../../assets/Morocco/cuisine/tagine.webp";
-import architectureImage from "../../assets/Morocco/landmarks/hassan-ii-mosque.webp";
-import fashionImage from "../../assets/Morocco/cuisine/mint-tea-pastries.webp";
-import celebrationsImage from "../../assets/Morocco/festivals/tbourida.webp";
+import cuisineImage from "../../assets/morocco/cuisine/tagine.webp";
+import architectureImage from "../../assets/morocco/landmarks/hassan-ii-mosque.webp";
+import fashionImage from "../../assets/morocco/cuisine/mint-tea-pastries.webp";
+import celebrationsImage from "../../assets/morocco/festivals/tbourida.webp";
 import MoroccoTermHighlight from "./MoroccoTermHighlight";
 
 const pillars = [

@@ -1,7 +1,7 @@
 import { useTranslation } from "react-i18next";
 import { FiArrowUpRight } from "react-icons/fi";
 import { NavLink } from "react-router-dom";
-import australiaFlag from "../../assets/Australia/Flag_of_Australia.webp";
+import australiaFlag from "../../assets/australia/Flag_of_Australia.webp";
 
 function AustraliaDescription() {
   const { t } = useTranslation();

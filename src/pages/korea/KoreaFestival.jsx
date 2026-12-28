@@ -8,7 +8,7 @@ import cherryBlossomImage from "../../assets/korea/festivals/cherry-blossom.webp
 import fireworksImage from "../../assets/korea/festivals/fireworks.webp";
 import palaceHanbokImage from "../../assets/korea/festivals/palace-hanbok.webp";
 import KoreaTermHighlight from "./KoreaTermHighlight";
-import "../../styles/korea/Korea-festivals.css";
+import "../../styles/korea/korea-festivals.css";
 
 const festivals = [
   { id: "lotusLantern", image: lotusLanternImage },
@@ -64,7 +64,7 @@ function KoreaFestival() {
           className="korea-festival-track"
           ref={carouselRef}
           role="region"
-          aria-label={t("common.festivalGallery")}
+          aria-label={t("common.koreaFestivalGallery")}
         >
           {festivals.map((festival, index) => {
             const position = getSlidePosition(index, activeFestival);

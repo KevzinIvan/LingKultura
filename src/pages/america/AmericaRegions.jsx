@@ -1,9 +1,9 @@
 import { useTranslation } from "react-i18next";
 import { FiCompass, FiMapPin, FiMusic, FiSun } from "react-icons/fi";
-import newYorkImage from "../../assets/America/regions/region-new-york.webp";
-import newOrleansImage from "../../assets/America/regions/region-new-orleans.webp";
-import chicagoImage from "../../assets/America/regions/region-chicago.webp";
-import hawaiiImage from "../../assets/America/regions/region-hawaii.webp";
+import newYorkImage from "../../assets/america/regions/region-new-york.webp";
+import newOrleansImage from "../../assets/america/regions/region-new-orleans.webp";
+import chicagoImage from "../../assets/america/regions/region-chicago.webp";
+import hawaiiImage from "../../assets/america/regions/region-hawaii.webp";
 
 const regions = [
   { id: "northeast", Icon: FiMapPin, image: newYorkImage },

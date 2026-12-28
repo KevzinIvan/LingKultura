@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
-import sydneyImage from "../../assets/Australia/landmarks/sydney-opera-house.webp";
-import uluruImage from "../../assets/Australia/landmarks/uluru.webp";
-import reefImage from "../../assets/Australia/landmarks/great-barrier-reef.webp";
-import apostlesImage from "../../assets/Australia/landmarks/twelve-apostles.webp";
-import daintreeImage from "../../assets/Australia/landmarks/daintree-rainforest.webp";
+import sydneyImage from "../../assets/australia/landmarks/sydney-opera-house.webp";
+import uluruImage from "../../assets/australia/landmarks/uluru.webp";
+import reefImage from "../../assets/australia/landmarks/great-barrier-reef.webp";
+import apostlesImage from "../../assets/australia/landmarks/twelve-apostles.webp";
+import daintreeImage from "../../assets/australia/landmarks/daintree-rainforest.webp";
 import AustraliaStoryCarousel from "./AustraliaStoryCarousel";
 
 const landmarks = [

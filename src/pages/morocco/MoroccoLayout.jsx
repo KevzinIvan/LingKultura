@@ -3,10 +3,10 @@ import { useTranslation } from "react-i18next";
 import { Outlet } from "react-router-dom";
 import MoroccoPageScroll from "./MoroccoPageScroll";
 import MoroccoSummary from "./MoroccoSummary";
-import "../../styles/morocco/Morocco.css";
-import "../../styles/morocco/Morocco-navbar.css";
-import "../../styles/morocco/Morocco-responsive.css";
-import "../../styles/morocco/Morocco-dialects.css";
+import "../../styles/morocco/morocco.css";
+import "../../styles/morocco/morocco-navbar.css";
+import "../../styles/morocco/morocco-responsive.css";
+import "../../styles/morocco/morocco-dialects.css";
 
 function MoroccoLayout() {
   const { i18n } = useTranslation();

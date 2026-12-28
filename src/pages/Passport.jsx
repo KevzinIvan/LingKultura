@@ -6,7 +6,7 @@ import Footer from '../components/Footer'
 import StampBadge from '../components/StampBadge'
 import { useExplorer } from '../context/ExplorerContext'
 import { MISSION_CATEGORIES, missions } from '../data/missions'
-import '../styles/Passport.css'
+import '../styles/passport.css'
 
 function Passport() {
   const { t, i18n } = useTranslation()

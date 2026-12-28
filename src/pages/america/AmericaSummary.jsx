@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
-import newYorkWinterImage from "../../assets/America/hero-new-york-winter.webp";
+import newYorkWinterImage from "../../assets/america/hero-new-york-winter.webp";
 import AmericaNavbar from "./AmericaNavbar";
 import AmericaSnowfall from "./AmericaSnowfall";
 
