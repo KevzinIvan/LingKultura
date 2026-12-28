@@ -4,20 +4,21 @@ import { I18nextProvider } from "react-i18next";
 import { resources } from "../i18n";
 
 const countryLanguages = {
-  america: "id",
-  brazil: "pt",
-  china: "cn",
-  france: "fr",
-  indonesia: "id",
-  japan: "jp",
-  korea: "kr",
+  america: ["id"],
+  brazil: ["pt"],
+  china: ["cn"],
+  france: ["fr"],
+  indonesia: ["id"],
+  japan: ["jp"],
+  korea: ["kr"],
+  morocco: ["ar", "zgh"],
 };
 
 const countryInstances = new Map();
 
 function getCountryInstance(country) {
-  const countryLanguage = countryLanguages[country];
-  if (!countryLanguage) {
+  const countryLanguageCodes = countryLanguages[country];
+  if (!countryLanguageCodes) {
     throw new Error(`Unsupported country language configuration: ${country}`);
   }
 
@@ -33,16 +34,16 @@ function getCountryInstance(country) {
     savedLanguage = null;
   }
 
-  const language =
-    savedLanguage === "en" || savedLanguage === countryLanguage
-      ? savedLanguage
-      : "en";
+  const supportedLanguages = ["en", ...countryLanguageCodes];
+  const language = supportedLanguages.includes(savedLanguage)
+    ? savedLanguage
+    : "en";
   const instance = createInstance();
   instance.init({
     resources,
     lng: language,
     fallbackLng: "en",
-    supportedLngs: ["en", countryLanguage],
+    supportedLngs: supportedLanguages,
     load: "currentOnly",
     interpolation: {
       escapeValue: false,

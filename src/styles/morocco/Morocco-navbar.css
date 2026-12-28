@@ -1,0 +1,81 @@
+.morocco-navbar {
+  position: absolute;
+  z-index: 20;
+  inset: 0;
+  pointer-events: none;
+}
+
+.morocco-navbar .morocco-back-link,
+.morocco-navbar .morocco-language-switch,
+.morocco-navbar .morocco-tool-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #fff;
+  font-size: 14px;
+  text-decoration: none;
+  pointer-events: auto;
+}
+
+.morocco-navbar .morocco-back-link {
+  position: absolute;
+  top: 32px;
+  left: max(24px, 5%);
+}
+
+.morocco-navbar .morocco-quick-nav {
+  position: absolute;
+  top: 32px;
+  right: max(24px, 5%);
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  pointer-events: auto;
+}
+
+.morocco-navbar .morocco-language-switch {
+  gap: 8px;
+}
+
+.morocco-navbar .morocco-language-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.morocco-navbar svg {
+  flex-shrink: 0;
+  font-size: 16px;
+}
+
+.morocco-navbar .morocco-language-switch button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.morocco-navbar .morocco-language-switch button[aria-pressed="true"],
+.morocco-navbar .morocco-tool-link[aria-current="page"] {
+  color: var(--morocco-red-soft);
+  font-weight: 700;
+}
+
+.morocco-navbar .morocco-back-link:hover,
+.morocco-navbar .morocco-language-switch button:hover,
+.morocco-navbar .morocco-tool-link:hover {
+  color: var(--morocco-red-soft);
+}
+
+.morocco-navbar :focus-visible {
+  outline: 2px solid var(--morocco-cream);
+  outline-offset: 3px;
+}
+
+@media (max-width: 700px) {
+  .morocco-navbar {
+    display: none;
+  }
+}

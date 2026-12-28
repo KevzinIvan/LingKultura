@@ -1864,5 +1864,286 @@
         }
       }
     }
+  },
+  "morocco": {
+    "eyebrow": "A CROSSROADS OF CULTURES",
+    "title": "Morocco",
+    "intro": "From Atlantic medinas to the Atlas Mountains and Sahara dunes, discover the places, flavors, and voices of Morocco.",
+    "facts": {
+      "capital": {
+        "label": "Capital",
+        "value": "Rabat"
+      },
+      "language": {
+        "label": "Official languages",
+        "value": "Arabic and Amazigh"
+      },
+      "region": {
+        "label": "Region",
+        "value": "North Africa"
+      },
+      "majorCities": {
+        "label": "Major cities",
+        "value": "Casablanca, Marrakesh, Fez"
+      }
+    },
+    "navigation": {
+      "pageTools": "Morocco page navigation",
+      "home": "Home",
+      "dialects": "Dialects",
+      "landmarkGallery": "Morocco landmarks gallery",
+      "previousLandmark": "Previous landmark",
+      "nextLandmark": "Next landmark",
+      "cuisineGallery": "Moroccan cuisine gallery",
+      "previousCuisine": "Previous cuisine story",
+      "nextCuisine": "Next cuisine story",
+      "festivalGallery": "Morocco festivals gallery",
+      "festivalPagination": "Choose a Moroccan celebration",
+      "showFestival": "Show {{name}}",
+      "previousFestival": "Previous celebration",
+      "nextFestival": "Next celebration",
+      "switchToEnglish": "Switch to English",
+      "switchToArabic": "Switch to Arabic",
+      "switchToAmazigh": "Switch to Amazigh"
+    },
+    "sections": {
+      "landmarks": "معالم بارزة — LANDMARKS",
+      "cuisine": "المطبخ — CUISINE",
+      "festivals": "احتفالات — FESTIVALS"
+    },
+    "description": {
+      "eyebrow": "A CLOSER LOOK",
+      "title": "Many regions, shared traditions",
+      "copy": "Morocco brings together Atlantic and Mediterranean coastlines, the Atlas Mountains, historic imperial cities, and Saharan landscapes. Arabic and Amazigh are the country's official languages, while Moroccan Arabic (Darija), Amazigh varieties, and French are heard in different contexts. Regional food, craft, music, and architecture reflect centuries of exchange across North Africa and beyond.",
+      "flagAlt": "The red flag of Morocco with a green five-pointed star",
+      "dialectLink": "Explore Morocco's languages and regional voices"
+    },
+    "pillars": {
+      "eyebrow": "A LIVING CULTURE",
+      "title": "Pillars of Moroccan culture",
+      "note": "Explore the foodways, craft, languages, and celebrations woven into daily life across Morocco.",
+      "items": {
+        "cuisine": {
+          "category": "CUISINE",
+          "name": "A table of shared flavors",
+          "description": "Slow-cooked tagines, couscous, fresh herbs, and mint tea bring regional ingredients and hospitality together."
+        },
+        "artArchitecture": {
+          "category": "ART & ARCHITECTURE",
+          "name": "Craft shaped by place",
+          "description": "Zellige tilework, carved plaster, cedar wood, and earthen architecture express distinct regional traditions."
+        },
+        "fashionLanguage": {
+          "category": "LANGUAGE & IDENTITY",
+          "name": "Many voices, many roots",
+          "description": "Arabic and Amazigh are official languages; Darija and several Amazigh varieties carry rich local histories."
+        },
+        "festivals": {
+          "category": "MUSIC & CELEBRATIONS",
+          "name": "Traditions in motion",
+          "description": "From Tbourida horsemanship to Gnaoua music, festivals bring local histories and communities into public life."
+        }
+      }
+    },
+    "landmarks": {
+      "hassanIIMosque": {
+        "name": "Hassan II Mosque",
+        "subtitle": "MOSQUÉE HASSAN II · ATLANTIC LANDMARK",
+        "place": "Casablanca",
+        "alt": "Hassan II Mosque extending over the Atlantic shoreline in Casablanca",
+        "description": "Completed in 1993, this large mosque stands beside the Atlantic in Casablanca. Its minaret, intricate tilework, and coastal setting make it one of Morocco's best-known modern landmarks."
+      },
+      "koutoubiaMosque": {
+        "name": "Koutoubia Mosque",
+        "subtitle": "MOSQUÉE KOUTOUBIA · MARRAKESH'S MINARET",
+        "place": "Marrakesh",
+        "alt": "Koutoubia Mosque minaret rising above Marrakesh",
+        "description": "The 12th-century Koutoubia minaret is a defining feature of Marrakesh's skyline. Its proportions and decorative details influenced later buildings across the region."
+      },
+      "aitBenhaddou": {
+        "name": "Aït Benhaddou",
+        "subtitle": "KSAR · EARTHEN ARCHITECTURE",
+        "place": "Drâa-Tafilalet",
+        "alt": "Earthen village and fortified buildings of Aït Benhaddou",
+        "description": "This historic ksar is a group of earthen buildings along a former trans-Saharan trading route. Its clustered towers and walls are built from local earth and traditional techniques."
+      },
+      "chefchaouen": {
+        "name": "Chefchaouen",
+        "subtitle": "THE BLUE CITY · RIF MOUNTAINS",
+        "place": "Tangier-Tétouan-Al Hoceima",
+        "alt": "Blue-painted buildings along the hillside streets of Chefchaouen",
+        "description": "Set in the Rif Mountains, Chefchaouen is known for its blue-painted medina lanes and mountain views. The town's architecture and craft traditions reflect its northern Moroccan setting."
+      },
+      "merzouga": {
+        "name": "Erg Chebbi dunes",
+        "subtitle": "SAHARA · DUNES NEAR MERZOUGA",
+        "place": "Drâa-Tafilalet",
+        "alt": "Camels crossing the orange sand dunes near Merzouga",
+        "description": "Near the village of Merzouga, the Erg Chebbi dunes form one of Morocco's most recognized Saharan landscapes. Their shape and color shift with the wind and changing light."
+      }
+    },
+    "cuisine": {
+      "tagine": {
+        "name": "Tagine",
+        "type": "SLOW-COOKED · AROMATIC & SHARED",
+        "alt": "Moroccan tagine with prunes and peanuts",
+        "description": "The name refers both to the conical cooking vessel and to dishes slowly cooked in it. Recipes vary by region and season, pairing vegetables or meat with fragrant spices, olives, preserved lemon, or dried fruit.",
+        "recipe": "Layer vegetables or meat with onion, spices, and a little liquid in a tagine or covered pot. Cook gently until tender and serve with bread."
+      },
+      "couscous": {
+        "name": "Couscous",
+        "type": "STEAMED SEMOLINA · A FRIDAY FAVORITE",
+        "alt": "Couscous served with roasted vegetables",
+        "description": "Couscous is made from steamed durum-wheat semolina and often served with vegetables and broth. In many Moroccan households, it is a shared Friday meal, though recipes and customs differ.",
+        "recipe": "Steam couscous until fluffy and serve with a broth of seasonal vegetables, chickpeas, and herbs."
+      },
+      "mintTea": {
+        "name": "Mint tea & pastries",
+        "type": "HOSPITALITY · TEA WITH SWEETS",
+        "alt": "Moroccan tea and homemade pastries beside a teapot",
+        "description": "Green tea steeped with fresh mint and sugar is widely served to guests. Pastries and sweets may accompany it, with ingredients and serving customs varying from home to home.",
+        "recipe": "Steep green tea, fresh mint, and sugar to taste; pour from a height into small glasses and serve with pastries."
+      },
+      "spices": {
+        "name": "Spice souks",
+        "type": "MARKETS · THE AROMAS OF THE MEDINA",
+        "alt": "Woven bags and colorful dried spices in a Marrakesh market",
+        "description": "Markets offer cumin, paprika, ginger, saffron, and many regional blends. Spice choices differ between cooks, and there is no single recipe that represents every Moroccan kitchen.",
+        "recipe": "Toast whole cumin and coriander lightly, then grind with paprika and ginger for a flexible everyday seasoning."
+      },
+      "jemaaFood": {
+        "name": "Marrakesh food stalls",
+        "type": "STREET FOOD · JEMAA EL-FNAA",
+        "alt": "A table of Moroccan specialties photographed in Marrakesh",
+        "description": "As evening approaches, food stalls add another layer to the activity around Jemaa el-Fnaa. Menus can include grilled foods, soups, breads, and sweets; vendors and dishes change over time.",
+        "recipe": "Build a simple shared spread with warm flatbread, olives, salads, and a seasonal soup or grilled vegetables."
+      }
+    },
+    "festivals": {
+      "items": {
+        "tbourida": {
+          "name": "Tbourida",
+          "place": "Celebrated at festivals across Morocco",
+          "alt": "Moroccan Tbourida riders performing a coordinated horse charge",
+          "description": "Also known as fantasia, Tbourida is a Moroccan equestrian performance in which riders in traditional dress move as a group and fire their rifles in a synchronized salute. It is recognized on UNESCO's Intangible Cultural Heritage list."
+        },
+        "jemaaElFnaa": {
+          "name": "Jemaa el-Fnaa evenings",
+          "place": "Marrakesh · the medina's main square",
+          "alt": "Night market activity at Jemaa el-Fnaa in Marrakesh",
+          "description": "The square fills with food stalls, musicians, storytellers, and other performers, especially in the evening. Its oral and performing traditions are recognized by UNESCO as intangible cultural heritage."
+        },
+        "marrakechArts": {
+          "name": "Marrakech Popular Arts Festival",
+          "place": "Marrakesh",
+          "alt": "Representative view of a gathering in Jemaa el-Fnaa, Marrakesh",
+          "description": "This festival presents music, dance, and folk performance from Morocco's regions. The program brings traditional arts into public spaces around the historic city."
+        },
+        "gnaoua": {
+          "name": "Gnaoua World Music Festival",
+          "place": "Essaouira",
+          "alt": "Representative view of a traditional market in Essaouira, not a festival performance",
+          "description": "Held in Essaouira, this music festival centers Gnaoua musical heritage and brings it into conversation with artists from other traditions. Its concerts enliven the coastal city."
+        },
+        "fezSacredMusic": {
+          "name": "Fez Festival of World Sacred Music",
+          "place": "Fez",
+          "alt": "Representative street scene from Marrakesh; the festival takes place in Fez",
+          "description": "Founded in 1994, this annual festival in Fez brings musicians and spiritual traditions from around the world together through concerts and cultural programming."
+        }
+      }
+    },
+    "dialects": {
+      "eyebrow": "LANGUAGES & REGIONAL VOICES",
+      "title": "Many ways to speak Morocco",
+      "intro": "Arabic and Amazigh are Morocco's official languages. Darija and regional Amazigh varieties are part of a diverse linguistic landscape.",
+      "listLabel": "Languages and varieties of Morocco",
+      "listTitle": "Explore regional voices",
+      "regions": {
+        "darija": "Moroccan Arabic",
+        "central": "Central Morocco",
+        "north": "Rif region",
+        "south": "Southwest"
+      },
+      "classificationLabel": "Language variety",
+      "exampleTitle": "Everyday phrases",
+      "originalScriptLabel": "Phrase",
+      "pronunciationLabel": "Pronunciation note",
+      "translationLabel": "Translation",
+      "standardLabel": "Context",
+      "meaningLabel": "Meaning",
+      "usageLabel": "Usage",
+      "listen": "Play pronunciation: {{phrase}}",
+      "stop": "Stop playback: {{phrase}}",
+      "note": "Arabic and Amazigh are both official languages. French is also widely used in some educational, business, and administrative contexts.",
+      "audioNote": "Playback uses a voice available on your browser or device; pronunciation may vary.",
+      "audioError": "Speech playback is unavailable or could not start. Check the speech voices available on your device.",
+      "items": {
+        "darija": {
+          "name": "Darija",
+          "area": "Spoken throughout Morocco, with regional variation",
+          "classification": "Moroccan Arabic variety",
+          "description": "Darija is the everyday spoken Arabic variety used across Morocco. Vocabulary and pronunciation vary by region and are shaped by the country's multilingual history.",
+          "examples": [
+            { "id": "greeting", "phrase": "السلام عليكم", "reading": "As-salāmu ʿalaykum", "spoken": "السلام عليكم", "speechLanguage": "ar-MA", "translation": "Peace be upon you / Hello" },
+            { "id": "howAreYou", "phrase": "لاباس؟", "reading": "Labas?", "spoken": "لاباس", "speechLanguage": "ar-MA", "translation": "Are you well?" },
+            { "id": "thanks", "phrase": "شكراً", "reading": "Shukran", "spoken": "شكراً", "speechLanguage": "ar-MA", "translation": "Thank you." },
+            { "id": "goodbye", "phrase": "بسلامة", "reading": "Bslama", "spoken": "بسلامة", "speechLanguage": "ar-MA", "translation": "Goodbye." }
+          ],
+          "pronunciationGuide": "A common greeting; pronunciation varies among speakers.",
+          "standard": "A widely used greeting",
+          "meaning": "A respectful greeting.",
+          "usage": "Used in formal and informal situations."
+        },
+        "tamazight": {
+          "name": "Central Atlas Tamazight",
+          "area": "Central Atlas Mountains",
+          "classification": "Amazigh language variety",
+          "description": "Central Atlas Tamazight is one of Morocco's Amazigh languages. It is spoken in communities across the central Atlas region, with local varieties.",
+          "examples": [
+            { "id": "greeting", "phrase": "ⴰⵣⵓⵍ", "reading": "Azul", "spoken": "Azul", "speechLanguage": "tzm-MA", "translation": "Hello." },
+            { "id": "thanks", "phrase": "ⵜⴰⵏⵎⵎⵉⵔⵜ", "reading": "Tanmmirt", "spoken": "Tanmmirt", "speechLanguage": "tzm-MA", "translation": "Thank you." },
+            { "id": "howAreYou", "phrase": "ⵎⴰⵎⴽ ⵜⵍⵍⵉⴹ؟", "reading": "Mamek tellid?", "spoken": "Mamek tellid?", "speechLanguage": "tzm-MA", "translation": "How are you?" },
+            { "id": "goodbye", "phrase": "ⴰⵔ ⵜⵓⴼⴰⵜ", "reading": "Ar tufat", "spoken": "Ar tufat", "speechLanguage": "tzm-MA", "translation": "See you later." }
+          ],
+          "pronunciationGuide": "A commonly used Amazigh greeting; forms vary by language variety.",
+          "standard": "A greeting",
+          "meaning": "A friendly hello.",
+          "usage": "Used as a greeting in many Amazigh-language contexts."
+        },
+        "tarifit": {
+          "name": "Tarifit",
+          "area": "Rif region in northern Morocco",
+          "classification": "Northern Amazigh language",
+          "description": "Tarifit is spoken in the Rif region. The name covers related local varieties, and speakers may use different forms across towns and communities.",
+          "examples": [
+            { "id": "greeting", "phrase": "ⴰⵣⵓⵍ", "reading": "Azul", "spoken": "Azul", "speechLanguage": "rif-MA", "translation": "Hello." },
+            { "id": "thanks", "phrase": "ⵜⴰⵏⵎⵎⵉⵔⵜ", "reading": "Tanmmirt", "spoken": "Tanmmirt", "speechLanguage": "rif-MA", "translation": "Thank you." },
+            { "id": "howAreYou", "phrase": "ⵎⴰⵎⴽ ⵜⵍⵍⵉⴹ؟", "reading": "Mamek tellid?", "spoken": "Mamek tellid?", "speechLanguage": "rif-MA", "translation": "How are you?" },
+            { "id": "goodbye", "phrase": "ⴰⵔ ⵜⵓⴼⴰⵜ", "reading": "Ar tufat", "spoken": "Ar tufat", "speechLanguage": "rif-MA", "translation": "See you later." }
+          ],
+          "pronunciationGuide": "A broad greeting; pronunciation and everyday expressions vary locally.",
+          "standard": "A greeting",
+          "meaning": "A friendly hello.",
+          "usage": "Used as a greeting in many Amazigh-language contexts."
+        },
+        "tachelhit": {
+          "name": "Tachelhit",
+          "area": "Southwestern Morocco and the Souss region",
+          "classification": "Southern Amazigh language",
+          "description": "Tachelhit is an Amazigh language spoken across southwestern Morocco. It has a rich oral tradition and many regional forms.",
+          "examples": [
+            { "id": "greeting", "phrase": "ⴰⵣⵓⵍ", "reading": "Azul", "spoken": "Azul", "speechLanguage": "shi-MA", "translation": "Hello." },
+            { "id": "thanks", "phrase": "ⵜⴰⵏⵎⵎⵉⵔⵜ", "reading": "Tanmmirt", "spoken": "Tanmmirt", "speechLanguage": "shi-MA", "translation": "Thank you." },
+            { "id": "howAreYou", "phrase": "ⵎⴰⵏⴽ ⵜⴳⵉⵜ؟", "reading": "Mank tgit?", "spoken": "Mank tgit?", "speechLanguage": "shi-MA", "translation": "How are you?" },
+            { "id": "goodbye", "phrase": "ⴰⵔ ⵜⵓⴼⴰⵜ", "reading": "Ar tufat", "spoken": "Ar tufat", "speechLanguage": "shi-MA", "translation": "See you later." }
+          ],
+          "pronunciationGuide": "A broad greeting form; local usage and pronunciation differ.",
+          "standard": "A greeting",
+          "meaning": "A friendly hello.",
+          "usage": "Used as a greeting in many Amazigh-language contexts."
+        }
+      }
+    }
   }
 }

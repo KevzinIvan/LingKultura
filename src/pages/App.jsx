@@ -32,6 +32,9 @@ const FranceDialects = lazy(() => import('./france/FranceDialects'))
 const BrazilLayout = lazy(() => import('./brazil/BrazilLayout'))
 const Brazil = lazy(() => import('./brazil/Brazil'))
 const BrazilDialects = lazy(() => import('./brazil/BrazilDialects'))
+const MoroccoLayout = lazy(() => import('./morocco/MoroccoLayout'))
+const Morocco = lazy(() => import('./morocco/Morocco'))
+const MoroccoDialects = lazy(() => import('./morocco/MoroccoDialects'))
 
 function App() {
   return (
@@ -77,6 +80,18 @@ function App() {
             >
               <Route index element={<Brazil />} />
               <Route path="dialects" element={<BrazilDialects />} />
+            </Route>
+
+            <Route
+              path="/country/morocco"
+              element={
+                <CountryLanguageProvider country="morocco">
+                  <MoroccoLayout />
+                </CountryLanguageProvider>
+              }
+            >
+              <Route index element={<Morocco />} />
+              <Route path="dialects" element={<MoroccoDialects />} />
             </Route>
 
             <Route
