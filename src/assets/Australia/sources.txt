@@ -35,9 +35,10 @@ Cuisine
   Article: https://en.wikipedia.org/wiki/Barramundi
 
 Festivals and events
-- festivals/sydney-mardi-gras.jpg — Sydney Mardi Gras — Eva Rinaldi — CC BY-SA 2.0
-  Photo: https://commons.wikimedia.org/wiki/File:Sydney_Mardi_Gras_2012_(6951029459).jpg
-  Article: https://en.wikipedia.org/wiki/Sydney_Gay_and_Lesbian_Mardi_Gras
+- festivals/national-multicultural-festival.jpg — Stalls for the 2025 National Multicultural Festival on Civic Square — Nick-D — CC BY-SA 4.0
+  Photo: https://commons.wikimedia.org/wiki/File:Stalls_for_the_2025_National_Multicultural_Festival_on_Civic_Square.jpg
+  License: https://creativecommons.org/licenses/by-sa/4.0/
+  Article: https://en.wikipedia.org/wiki/National_Multicultural_Festival
 - festivals/vivid-sydney.jpg — Vivid Sydney — Marc Dalmulder — CC BY 2.0
   Photo: https://commons.wikimedia.org/wiki/File:Vivid_Sydney_2024_-_Bright_Lights_Big_City.jpg
   Article: https://en.wikipedia.org/wiki/Vivid_Sydney

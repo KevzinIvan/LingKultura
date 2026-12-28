@@ -1112,11 +1112,11 @@
       }
     },
     "festivals": {
-      "sydneyMardiGras": {
-        "name": "Sydney Gay and Lesbian Mardi Gras",
-        "place": "Sydney, New South Wales · Februari–Maret",
-        "alt": "Kerumunan merayakan Mardi Gras di Sydney",
-        "description": "Festival LGBTQIA+ tahunan ini berawal dari aksi protes pada 1978 dan kini mencakup parade, seni, serta acara komunitas. Perayaan ini mengangkat visibilitas dan kebersamaan sekaligus mengenang akar aktivismenya."
+      "nationalMulticulturalFestival": {
+        "name": "National Multicultural Festival",
+        "place": "Canberra, Teritori Ibu Kota Australia · Februari",
+        "alt": "Stan kuliner dan budaya di National Multicultural Festival di Canberra",
+        "description": "Festival tahunan di Canberra ini merayakan keberagaman budaya melalui kuliner, musik, tari, dan stan komunitas. Pertunjukan serta berbagai kegiatan mempertemukan komunitas di pusat kota."
       },
       "vividSydney": {
         "name": "Vivid Sydney",

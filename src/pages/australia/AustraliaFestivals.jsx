@@ -1,14 +1,14 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
-import mardiGrasImage from "../../assets/Australia/festivals/sydney-mardi-gras.jpg";
+import multiculturalFestivalImage from "../../assets/Australia/festivals/national-multicultural-festival.jpg";
 import vividImage from "../../assets/Australia/festivals/vivid-sydney.jpg";
 import newYearsImage from "../../assets/Australia/festivals/sydney-new-years-eve.jpg";
 import anzacDayImage from "../../assets/Australia/festivals/anzac-day.jpg";
 import melbourneCupImage from "../../assets/Australia/festivals/melbourne-cup.jpg";
 
 const festivals = [
-  { id: "sydneyMardiGras", image: mardiGrasImage },
+  { id: "nationalMulticulturalFestival", image: multiculturalFestivalImage },
   { id: "vividSydney", image: vividImage },
   { id: "newYearsEve", image: newYearsImage },
   { id: "anzacDay", image: anzacDayImage },

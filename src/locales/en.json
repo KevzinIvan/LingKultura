@@ -1712,11 +1712,11 @@
       }
     },
     "festivals": {
-      "sydneyMardiGras": {
-        "name": "Sydney Gay and Lesbian Mardi Gras",
-        "place": "Sydney, New South Wales · February–March",
-        "alt": "A celebratory crowd at Sydney's Mardi Gras",
-        "description": "This annual LGBTQIA+ festival grew from a 1978 protest march and brings together a parade, arts, and community events. It celebrates visibility and belonging while remembering its roots in activism."
+      "nationalMulticulturalFestival": {
+        "name": "National Multicultural Festival",
+        "place": "Canberra, Australian Capital Territory · February",
+        "alt": "Food and cultural stalls at the National Multicultural Festival in Canberra",
+        "description": "Held in Canberra each year, the festival celebrates the city's cultural diversity with food, music, dance, and community stalls. Performances and activities bring communities together in the city centre."
       },
       "vividSydney": {
         "name": "Vivid Sydney",
