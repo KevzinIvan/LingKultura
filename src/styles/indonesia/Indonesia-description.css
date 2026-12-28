@@ -36,6 +36,23 @@
   text-align: justify;
 }
 
+.indonesia-dialect-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  color: var(--indonesia-crimson);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-decoration: none;
+}
+
+.indonesia-dialect-link:hover,
+.indonesia-dialect-link:focus-visible {
+  color: var(--indonesia-crimson);
+}
+
 .indonesia-flag-figure {
   justify-self: center;
   width: min(100%, 190px);

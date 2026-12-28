@@ -49,6 +49,23 @@
   text-align: justify;
 }
 
+.japan-dialect-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  color: #ba2636;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-decoration: none;
+}
+
+.japan-dialect-link:hover,
+.japan-dialect-link:focus-visible {
+  color: #ba2636;
+}
+
 .japan-description-flag {
   position: relative;
   z-index: 1;

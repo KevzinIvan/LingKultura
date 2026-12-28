@@ -1,4 +1,6 @@
 import { useTranslation } from "react-i18next";
+import { FiArrowUpRight } from "react-icons/fi";
+import { NavLink } from "react-router-dom";
 
 function AmericaDescription() {
   const { t } = useTranslation();
@@ -18,6 +20,13 @@ function AmericaDescription() {
           </h2>
         </header>
         <p>{t("america.pageDescription")}</p>
+        <NavLink
+          className="america-dialect-link"
+          to="/country/america/dialects"
+        >
+          {t("common.exploreDialects", { country: t("america.title") })}
+          <FiArrowUpRight aria-hidden="true" />
+        </NavLink>
       </div>
       <figure className="america-flag-figure">
         <div

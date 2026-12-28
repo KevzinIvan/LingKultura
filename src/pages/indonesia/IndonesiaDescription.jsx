@@ -1,4 +1,6 @@
 import { useTranslation } from "react-i18next";
+import { FiArrowUpRight } from "react-icons/fi";
+import { NavLink } from "react-router-dom";
 import "../../styles/indonesia/Indonesia-description.css";
 
 function IndonesiaDescription() {
@@ -20,6 +22,13 @@ function IndonesiaDescription() {
           </h2>
         </header>
         <p>{t("indonesia.pageDescription")}</p>
+        <NavLink
+          className="indonesia-dialect-link"
+          to="/country/indonesia/dialects"
+        >
+          {t("common.exploreDialects", { country: t("indonesia.title") })}
+          <FiArrowUpRight aria-hidden="true" />
+        </NavLink>
       </div>
 
       <figure className="indonesia-flag-figure">

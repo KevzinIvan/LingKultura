@@ -1,4 +1,6 @@
 import { useTranslation } from "react-i18next";
+import { FiArrowUpRight } from "react-icons/fi";
+import { NavLink } from "react-router-dom";
 import japanFlag from "../../assets/Japan/Flag_of_Japan.svg.webp";
 import "../../styles/japan/JapanDescription.css";
 
@@ -18,6 +20,10 @@ function JapanDescription() {
           </h2>
         </header>
         <p>{t("japan.pageDescription")}</p>
+        <NavLink className="japan-dialect-link" to="/dialects">
+          {t("common.exploreDialects", { country: t("japan.title") })}
+          <FiArrowUpRight aria-hidden="true" />
+        </NavLink>
       </div>
       <figure className="japan-description-flag">
         <img src={japanFlag} alt={t("japan.flagAlt")} />

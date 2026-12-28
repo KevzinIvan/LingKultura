@@ -49,6 +49,23 @@
   text-align: justify;
 }
 
+.korea-dialect-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  color: var(--korea-accent);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-decoration: none;
+}
+
+.korea-dialect-link:hover,
+.korea-dialect-link:focus-visible {
+  color: var(--korea-accent);
+}
+
 .korea-description-flag {
   position: relative;
   z-index: 1;

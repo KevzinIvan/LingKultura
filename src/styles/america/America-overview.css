@@ -36,6 +36,23 @@
   text-align: justify;
 }
 
+.america-dialect-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  color: var(--america-red);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-decoration: none;
+}
+
+.america-dialect-link:hover,
+.america-dialect-link:focus-visible {
+  color: var(--america-red);
+}
+
 .america-flag-figure {
   justify-self: center;
   width: min(100%, 190px);

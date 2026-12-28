@@ -1,4 +1,6 @@
 import { useTranslation } from "react-i18next";
+import { FiArrowUpRight } from "react-icons/fi";
+import { NavLink } from "react-router-dom";
 import chinaFlag from "../../assets/china/china-flag.svg";
 import "../../styles/china/ChinaDescription.css";
 
@@ -18,6 +20,10 @@ function ChinaDescription() {
           </h2>
         </header>
         <p>{t("china.pageDescription")}</p>
+        <NavLink className="china-dialect-link" to="/country/china/dialects">
+          {t("common.exploreDialects", { country: t("china.title") })}
+          <FiArrowUpRight aria-hidden="true" />
+        </NavLink>
       </div>
       <figure className="china-description-flag">
         <img src={chinaFlag} alt={t("china.flagAlt")} />
