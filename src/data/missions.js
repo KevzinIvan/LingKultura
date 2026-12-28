@@ -6,7 +6,7 @@ export const CATEGORY_META = {
 }
 
 export const missions = [
-  // ================= LANGUAGE (8) =================
+  // ================= LANGUAGE (9) =================
   {
     id: 'lang-japan-dialects',
     category: 'language',
@@ -218,6 +218,62 @@ export const missions = [
         'Buka Panduan Ragam Bahasa Inggris Amerika melalui tautan di bawah.',
         'Dengarkan contoh dari minimal dua wilayah.',
         'Bandingkan ungkapan daerah dengan padanannya dalam bahasa Inggris standar.',
+        'Kerjakan kuis di bawah untuk mendapatkan lencana ini.',
+      ],
+    },
+  },
+  {
+    id: 'lang-australia-expressions',
+    category: 'language',
+    difficulty: 'easy',
+    minutes: 12,
+    points: 120,
+    featured: false,
+    stamp: {
+      code: 'LANG-AU',
+      region: 'AUSTRALIA',
+      color: '#c4f36a',
+      icon: 'message',
+      name: { en: 'Australian English', id: 'Bahasa Inggris Australia' },
+    },
+    resource: {
+      path: '/country/australia/dialects',
+      label: {
+        en: 'Australian English Regional Voices',
+        id: 'Panduan Ragam Tutur Bahasa Inggris Australia',
+      },
+    },
+    title: {
+      en: 'Language & Expressions: Australian English',
+      id: 'Bahasa & Ungkapan: Bahasa Inggris Australia',
+    },
+    summary: {
+      en: 'Listen to Australian English expressions and explore how informal words and regional voices vary between speakers and communities.',
+      id: 'Dengarkan ungkapan bahasa Inggris Australia dan kenali variasi kata informal serta ragam tutur di antara penutur dan komunitas.',
+    },
+    objectives: {
+      en: [
+        'Understand the meaning of common informal Australian English expressions.',
+        'Compare an informal phrase with its standard-English equivalent.',
+        'Recognize that language use varies between speakers and communities.',
+      ],
+      id: [
+        'Memahami arti ungkapan informal bahasa Inggris Australia yang umum.',
+        'Membandingkan ungkapan informal dengan padanannya dalam bahasa Inggris standar.',
+        'Mengenali bahwa penggunaan bahasa berbeda di antara penutur dan komunitas.',
+      ],
+    },
+    steps: {
+      en: [
+        'Open the Australian English Regional Voices guide below.',
+        'Listen to at least two of the recorded expressions.',
+        'Read their meanings and compare them with standard English.',
+        'Complete the quiz below to earn this badge.',
+      ],
+      id: [
+        'Buka Panduan Ragam Tutur Bahasa Inggris Australia melalui tautan di bawah.',
+        'Dengarkan minimal dua ungkapan yang tersedia.',
+        'Baca artinya dan bandingkan dengan bahasa Inggris standar.',
         'Kerjakan kuis di bawah untuk mendapatkan lencana ini.',
       ],
     },
@@ -448,7 +504,7 @@ export const missions = [
     },
   },
 
-  // ================= CULTURE (8) =================
+  // ================= CULTURE (9) =================
   {
     id: 'cult-japan-seasons',
     category: 'culture',
@@ -660,6 +716,62 @@ export const missions = [
         'Buka Panduan Budaya Amerika Serikat melalui tautan di bawah.',
         'Jelajahi minimal dua festival dan catat tempat perayaannya.',
         'Baca bagaimana tiap perayaan mempertemukan masyarakat dengan caranya sendiri.',
+        'Kerjakan kuis di bawah untuk mendapatkan lencana ini.',
+      ],
+    },
+  },
+  {
+    id: 'cult-australia-heritage',
+    category: 'culture',
+    difficulty: 'medium',
+    minutes: 18,
+    points: 140,
+    featured: false,
+    stamp: {
+      code: 'CULT-AU',
+      region: 'AUSTRALIA',
+      color: '#ff9d66',
+      icon: 'compass',
+      name: { en: 'Australian Heritage', id: 'Warisan Budaya Australia' },
+    },
+    resource: {
+      path: '/country/australia',
+      label: {
+        en: 'Australia Culture Guide',
+        id: 'Panduan Budaya Australia',
+      },
+    },
+    title: {
+      en: 'Culture & Heritage: Discover Australia',
+      id: 'Budaya & Warisan: Mengenal Australia',
+    },
+    summary: {
+      en: 'Explore Australia’s landmarks, living cultural connections, food traditions, and community celebrations.',
+      id: 'Jelajahi landmark, keterikatan budaya yang terus hidup, tradisi kuliner, dan perayaan komunitas Australia.',
+    },
+    objectives: {
+      en: [
+        'Connect Australian landmarks with their places and cultural contexts.',
+        'Explore food traditions and their varied community connections.',
+        'Recognize how festivals and commemorations bring communities together.',
+      ],
+      id: [
+        'Menghubungkan landmark Australia dengan lokasi dan konteks budayanya.',
+        'Mengenal tradisi kuliner dan keterkaitannya dengan berbagai komunitas.',
+        'Mengenali peran festival dan peringatan dalam mempertemukan komunitas.',
+      ],
+    },
+    steps: {
+      en: [
+        'Open the Australia Culture Guide below.',
+        'Explore a landmark, a food tradition, and a festival or commemoration.',
+        'Note the place and community context for each example.',
+        'Complete the quiz below to earn this badge.',
+      ],
+      id: [
+        'Buka Panduan Budaya Australia melalui tautan di bawah.',
+        'Jelajahi sebuah landmark, tradisi kuliner, serta festival atau peringatan.',
+        'Catat lokasi dan konteks komunitas dari tiap contoh.',
         'Kerjakan kuis di bawah untuk mendapatkan lencana ini.',
       ],
     },

@@ -1755,7 +1755,7 @@
       "meaningLabel": "Meaning",
       "usageLabel": "Usage",
       "note": "Aboriginal and Torres Strait Islander peoples speak many distinct languages, including diverse Aboriginal English varieties. No single expression represents all communities.",
-      "audioError": "Speech playback is unavailable in this browser or device.",
+      "audioError": "The audio recording could not be played. Please try again.",
       "items": {
         "everyday": {
           "name": "Everyday Australian English",

@@ -3,6 +3,12 @@ import { useTranslation } from "react-i18next";
 import { FiMapPin, FiMessageCircle, FiVolume2 } from "react-icons/fi";
 
 const varieties = ["everyday", "broad", "aboriginal", "slang"];
+const varietyAudioFiles = {
+  everyday: "Everyday.mp3",
+  broad: "Informal.mp3",
+  aboriginal: "Aboriginal.mp3",
+  slang: "colloquial.mp3",
+};
 
 function AustraliaDialects() {
   const [selectedVariety, setSelectedVariety] = useState("everyday");
@@ -11,40 +17,57 @@ function AustraliaDialects() {
   const { t } = useTranslation();
   const selected = `australia.dialects.items.${selectedVariety}`;
 
+  const stopAudio = () => {
+    if (audioRef.current) {
+      audioRef.current.pause();
+      audioRef.current.currentTime = 0;
+      audioRef.current = null;
+    }
+  };
+
   useEffect(
     () => () => {
-      if (typeof window !== "undefined" && "speechSynthesis" in window) {
-        window.speechSynthesis.cancel();
+      if (audioRef.current) {
+        audioRef.current.pause();
+        audioRef.current.currentTime = 0;
+        audioRef.current = null;
       }
     },
     [],
   );
 
   const playPhrase = () => {
-    if (
-      typeof window === "undefined" ||
-      !("speechSynthesis" in window) ||
-      typeof SpeechSynthesisUtterance === "undefined"
-    ) {
-      setAudioError(true);
-      return;
-    }
-
-    window.speechSynthesis.cancel();
-    const utterance = new SpeechSynthesisUtterance(t(`${selected}.phrase`));
-    utterance.lang = "en-AU";
-    utterance.onerror = () => setAudioError(true);
-    utterance.onend = () => {
-      if (audioRef.current === utterance) audioRef.current = null;
-    };
-    audioRef.current = utterance;
+    stopAudio();
     setAudioError(false);
-    try {
-      window.speechSynthesis.speak(utterance);
-    } catch {
-      audioRef.current = null;
-      setAudioError(true);
-    }
+
+    const audio = new Audio(
+      `${import.meta.env.BASE_URL}audio/australia-dialects/${encodeURIComponent(
+        varietyAudioFiles[selectedVariety],
+      )}`,
+    );
+    audioRef.current = audio;
+    audio.addEventListener("ended", () => {
+      if (audioRef.current === audio) audioRef.current = null;
+    });
+    audio.addEventListener("error", () => {
+      if (audioRef.current === audio) {
+        audioRef.current = null;
+        setAudioError(true);
+      }
+    });
+
+    audio.play().catch(() => {
+      if (audioRef.current === audio) {
+        audioRef.current = null;
+        setAudioError(true);
+      }
+    });
+  };
+
+  const selectVariety = (variety) => {
+    stopAudio();
+    setAudioError(false);
+    setSelectedVariety(variety);
   };
 
   return (
@@ -75,12 +98,7 @@ function AustraliaDialects() {
                 key={variety}
                 type="button"
                 aria-pressed={selectedVariety === variety}
-                onClick={() => {
-                  window.speechSynthesis?.cancel();
-                  audioRef.current = null;
-                  setAudioError(false);
-                  setSelectedVariety(variety);
-                }}
+                onClick={() => selectVariety(variety)}
               >
                 <span>{t(`australia.dialects.items.${variety}.name`)}</span>
                 <span>{t(`australia.dialects.items.${variety}.area`)}</span>
@@ -133,7 +151,10 @@ function AustraliaDialects() {
               </div>
             </div>
 
-            <p className="australia-dialect-note">
+            <p
+              className="australia-dialect-note"
+              role={audioError ? "alert" : undefined}
+            >
               {audioError
                 ? t("australia.dialects.audioError")
                 : t("australia.dialects.note")}

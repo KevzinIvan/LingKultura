@@ -132,4 +132,42 @@ export const dailyPhrases = [
     region: 'Brazil',
     accent: '#59d398',
   },
+  {
+    id: 'phrase-ma-1',
+    language: 'Moroccan Arabic (Darija)',
+    languageId: 'Bahasa Arab Maroko (Darija)',
+    code: 'MA',
+    audio: 'audio/marocco-dialects/Darija/Darija.mp3',
+    phrase: 'السلام عليكم',
+    pronunciation: 'As-salāmu ʿalaykum',
+    meaning: {
+      en: 'Peace be upon you / Hello.',
+      id: 'Salam sejahtera / Halo.',
+    },
+    usage: {
+      en: 'A widely used greeting in Morocco; pronunciation and everyday usage can vary by speaker and context.',
+      id: 'Sapaan yang banyak digunakan di Maroko; pelafalan dan penggunaan sehari-hari dapat berbeda menurut penutur dan konteks.',
+    },
+    region: 'Morocco',
+    accent: '#c1272d',
+  },
+  {
+    id: 'phrase-au-1',
+    language: 'Australian English',
+    languageId: 'Bahasa Inggris Australia',
+    code: 'AU',
+    audio: 'audio/australia-dialects/Everyday.mp3',
+    phrase: 'No worries.',
+    pronunciation: 'Noh WUR-eez.',
+    meaning: {
+      en: 'That is all right; it is not a problem.',
+      id: 'Tidak apa-apa; itu bukan masalah.',
+    },
+    usage: {
+      en: 'An informal response to thanks or an apology; usage varies between speakers.',
+      id: 'Jawaban informal atas ucapan terima kasih atau permintaan maaf; penggunaannya berbeda di antara penutur.',
+    },
+    region: 'Australia',
+    accent: '#1c627d',
+  },
 ]

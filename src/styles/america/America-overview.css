@@ -41,7 +41,7 @@
   align-items: center;
   gap: 8px;
   margin-top: 20px;
-  color: var(--america-red);
+  color: var(--america-accent);
   font-size: 14px;
   font-weight: 700;
   line-height: 1.5;
@@ -50,7 +50,7 @@
 
 .america-dialect-link:hover,
 .america-dialect-link:focus-visible {
-  color: var(--america-red);
+  color: var(--america-accent);
 }
 
 .america-flag-figure {

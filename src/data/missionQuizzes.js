@@ -674,6 +674,73 @@ export const missionQuizzes = {
     },
   ],
 
+  'lang-australia-expressions': [
+    {
+      id: 'q1',
+      prompt: {
+        en: 'In the Australian English guide, what does “No worries” commonly mean?',
+        id: 'Dalam panduan bahasa Inggris Australia, apa arti umum “No worries”?',
+      },
+      options: {
+        en: ['That is all right; it is not a problem.', 'I am feeling worried.', 'Please wait until tomorrow.', 'I do not understand.'],
+        id: ['Tidak apa-apa; itu bukan masalah.', 'Saya merasa khawatir.', 'Tolong tunggu sampai besok.', 'Saya tidak mengerti.'],
+      },
+      answer: 0,
+      explanation: {
+        en: '“No worries” is a relaxed expression often used in response to thanks or an apology.',
+        id: '“No worries” adalah ungkapan santai yang sering digunakan untuk menanggapi ucapan terima kasih atau permintaan maaf.',
+      },
+    },
+    {
+      id: 'q2',
+      prompt: {
+        en: 'What time of day does “arvo” refer to?',
+        id: 'Waktu kapan yang dimaksud dengan “arvo”?',
+      },
+      options: {
+        en: ['The afternoon', 'Early morning', 'Midnight', 'The weekend'],
+        id: ['Siang atau sore', 'Pagi-pagi', 'Tengah malam', 'Akhir pekan'],
+      },
+      answer: 0,
+      explanation: {
+        en: '“Arvo” is an informal shortening of “afternoon.”',
+        id: '“Arvo” adalah bentuk singkat informal dari “afternoon” (siang atau sore).',
+      },
+    },
+    {
+      id: 'q3',
+      prompt: {
+        en: 'What does the guide say about the word “yarn” and Aboriginal English?',
+        id: 'Apa yang dijelaskan panduan tentang kata “yarn” dan Bahasa Inggris Aborigin?',
+      },
+      options: {
+        en: ['Its meaning and use can vary by community.', 'It has exactly the same use in every community.', 'It is only used in formal writing.', 'It is the name of a regional food.'],
+        id: ['Arti dan penggunaannya dapat berbeda di setiap komunitas.', 'Penggunaannya sama persis di semua komunitas.', 'Kata ini hanya digunakan dalam tulisan formal.', 'Kata ini adalah nama makanan daerah.'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'The guide notes that “yarn” is used in many Australian contexts, while meanings and usage vary by community.',
+        id: 'Panduan menjelaskan bahwa “yarn” digunakan dalam berbagai konteks di Australia, sementara arti dan penggunaannya berbeda di setiap komunitas.',
+      },
+    },
+    {
+      id: 'q4',
+      prompt: {
+        en: 'What does “brekkie” mean?',
+        id: 'Apa arti “brekkie”?',
+      },
+      options: {
+        en: ['Breakfast', 'A bus ticket', 'A short walk', 'A late-night meal'],
+        id: ['Sarapan', 'Tiket bus', 'Jalan kaki sebentar', 'Makan larut malam'],
+      },
+      answer: 0,
+      explanation: {
+        en: '“Brekkie” is an informal shortening of “breakfast.”',
+        id: '“Brekkie” adalah bentuk singkat informal dari “breakfast” (sarapan).',
+      },
+    },
+  ],
+
   'lang-indonesia-regional-languages': [
     {
       id: 'q1',
@@ -804,6 +871,73 @@ export const missionQuizzes = {
       explanation: {
         en: 'Coachella combines live music with visual art and large installations across its festival grounds.',
         id: 'Coachella memadukan musik langsung dengan seni visual dan instalasi besar di area festival.',
+      },
+    },
+  ],
+
+  'cult-australia-heritage': [
+    {
+      id: 'q1',
+      prompt: {
+        en: 'Which landmark is described as a deeply significant living cultural landscape for Anangu Traditional Owners?',
+        id: 'Landmark mana yang dijelaskan sebagai lanskap budaya hidup yang sangat penting bagi Pemilik Tradisional Anangu?',
+      },
+      options: {
+        en: ['Uluṟu', 'Sydney Opera House', 'The Twelve Apostles', 'Daintree Rainforest'],
+        id: ['Uluṟu', 'Sydney Opera House', 'Twelve Apostles', 'Hutan Hujan Daintree'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'The guide describes Uluṟu as a living cultural landscape of deep significance to Anangu Traditional Owners.',
+        id: 'Panduan menjelaskan Uluṟu sebagai lanskap budaya hidup yang sangat penting bagi Pemilik Tradisional Anangu.',
+      },
+    },
+    {
+      id: 'q2',
+      prompt: {
+        en: 'Where does the Sydney Opera House stand?',
+        id: 'Di mana Sydney Opera House berada?',
+      },
+      options: {
+        en: ['On Sydney Harbour, on Gadigal Country', 'Beside the Great Barrier Reef in Queensland', 'In the Red Centre near Uluṟu', 'Along the Shipwreck Coast in Victoria'],
+        id: ['Di Pelabuhan Sydney, di tanah Gadigal', 'Di tepi Great Barrier Reef, Queensland', 'Di Red Centre dekat Uluṟu', 'Di sepanjang Shipwreck Coast, Victoria'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'The performing arts centre sits on Sydney Harbour on Gadigal Country and opened in 1973.',
+        id: 'Pusat seni pertunjukan ini berada di Pelabuhan Sydney, di tanah Gadigal, dan dibuka pada 1973.',
+      },
+    },
+    {
+      id: 'q3',
+      prompt: {
+        en: 'What does Vivid Sydney feature?',
+        id: 'Apa yang ditampilkan dalam Vivid Sydney?',
+      },
+      options: {
+        en: ['Light, music, ideas, and food', 'Horse races and livestock shows', 'Oat-biscuit baking competitions only', 'Desert trekking and reef diving'],
+        id: ['Cahaya, musik, gagasan, dan kuliner', 'Pacuan kuda dan pameran ternak', 'Hanya lomba membuat biskuit oat', 'Trekking gurun dan menyelam di terumbu'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'Vivid Sydney is a winter festival of light, music, ideas, and food, with public artworks and projections around the city.',
+        id: 'Vivid Sydney adalah festival musim dingin yang menghadirkan cahaya, musik, gagasan, dan kuliner, termasuk karya seni publik dan proyeksi di kota.',
+      },
+    },
+    {
+      id: 'q4',
+      prompt: {
+        en: 'What is ANZAC Day observed to commemorate?',
+        id: 'Apa yang diperingati pada ANZAC Day?',
+      },
+      options: {
+        en: ['Australian and New Zealand service personnel and those who served or died in conflicts and peacekeeping operations', 'The opening of the Sydney Opera House', 'The founding of Canberra', 'The first Melbourne Cup race'],
+        id: ['Personel militer Australia dan Selandia Baru serta mereka yang bertugas atau gugur dalam konflik dan misi penjaga perdamaian', 'Pembukaan Sydney Opera House', 'Pendirian Canberra', 'Pacuan Melbourne Cup pertama'],
+      },
+      answer: 0,
+      explanation: {
+        en: 'ANZAC Day commemorates Australian and New Zealand service personnel and honours people who served and died in wars, conflicts, and peacekeeping operations.',
+        id: 'ANZAC Day mengenang personel militer Australia dan Selandia Baru serta menghormati mereka yang bertugas dan gugur dalam perang, konflik, dan misi penjaga perdamaian.',
       },
     },
   ],

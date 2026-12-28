@@ -1155,7 +1155,7 @@
       "meaningLabel": "Arti",
       "usageLabel": "Penggunaan",
       "note": "Masyarakat Aborigin dan Penduduk Kepulauan Selat Torres menggunakan banyak bahasa yang berbeda, termasuk ragam Bahasa Inggris Aborigin. Tidak ada satu ungkapan yang mewakili semua komunitas.",
-      "audioError": "Pemutaran suara tidak tersedia di browser atau perangkat ini.",
+      "audioError": "Rekaman audio tidak dapat diputar. Silakan coba lagi.",
       "items": {
         "everyday": {
           "name": "Bahasa Inggris Australia sehari-hari",
