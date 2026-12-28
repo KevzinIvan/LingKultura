@@ -45,15 +45,6 @@ function AmericaNavbar() {
             >
               EN
             </button>
-            <span aria-hidden="true">/</span>
-            <button
-              type="button"
-              aria-label={t("common.switchToIndonesian")}
-              aria-pressed={i18n.resolvedLanguage === "id"}
-              onClick={() => i18n.changeLanguage("id")}
-            >
-              ID
-            </button>
           </div>
         </nav>
       </div>
