@@ -80,3 +80,21 @@
 .indonesia-flag span:last-child {
   background: #fff;
 }
+
+@media (max-width: 700px) {
+  .indonesia-description {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    padding: 24px;
+    font-size: 16px;
+  }
+
+  .indonesia-description-copy > p {
+    text-align: left;
+  }
+
+  .indonesia-flag-figure {
+    width: min(100%, 240px);
+    transform: none;
+  }
+}
