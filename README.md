@@ -123,7 +123,3 @@ React, Vite, React Router, i18next, dan `react-globe.gl`.
 1. Buat branch untuk perubahan.
 2. Jalankan `npm run lint` dan `npm run build`.
 3. Buat pull request dengan ringkasan perubahan.
-
-## Lisensi
-
-Repository ini belum menyertakan file lisensi.
