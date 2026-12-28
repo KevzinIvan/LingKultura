@@ -5,6 +5,7 @@ import { resources } from "../i18n";
 
 const countryLanguages = {
   america: ["id"],
+  australia: ["id"],
   brazil: ["pt"],
   china: ["cn"],
   france: ["fr"],

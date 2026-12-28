@@ -102,9 +102,7 @@
 .france-intro h1 {
   margin: 14px 0 18px;
   color: #fff;
-  font-family: Georgia, "Times New Roman", serif;
   font-size: clamp(72px, 10vw, 128px);
-  font-weight: 500;
   letter-spacing: -5px;
   line-height: 0.95;
 }
@@ -210,9 +208,7 @@
 .france-description-copy h2 {
   margin: 14px 0 20px;
   color: var(--france-ink);
-  font-family: Georgia, "Times New Roman", serif;
   font-size: 48px;
-  font-weight: 500;
   letter-spacing: -1px;
   line-height: 1.1;
 }
@@ -282,10 +278,7 @@
 
 .france-flag-figure figcaption {
   color: var(--france-muted);
-  font-family: Georgia, "Times New Roman", serif;
   font-size: 12px;
-  font-style: italic;
-  letter-spacing: 0.04em;
 }
 
 .france-pillars {
@@ -308,9 +301,7 @@
 .france-pillars-heading h2 {
   margin: 14px 0;
   color: var(--france-ink);
-  font-family: Georgia, "Times New Roman", serif;
   font-size: clamp(32px, 4vw, 52px);
-  font-weight: 500;
   letter-spacing: -1px;
   line-height: 1.1;
 }

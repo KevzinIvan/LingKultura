@@ -975,5 +975,229 @@
             }
           }
         }
+      },
+  "australia": {
+    "eyebrow": "NEGERI DENGAN BENTANG ALAM YANG BERAGAM",
+    "title": "Australia",
+    "intro": "Dari gurun merah yang terbentuk selama zaman purba hingga laut berterumbu, jelajahi tempat, cita rasa, dan kisah Australia.",
+    "facts": {
+      "capital": { "label": "Ibu kota", "value": "Canberra" },
+      "language": { "label": "Bahasa", "value": "Bahasa Inggris digunakan secara luas" },
+      "region": { "label": "Wilayah", "value": "Oseania" },
+      "states": { "label": "Negara bagian & teritori", "value": "6 negara bagian, 2 teritori daratan" }
+    },
+    "navigation": {
+      "pageTools": "Navigasi halaman Australia",
+      "home": "Beranda",
+      "dialects": "Ragam Bahasa",
+      "landmarkGallery": "Galeri landmark Australia",
+      "previousLandmark": "Landmark sebelumnya",
+      "nextLandmark": "Landmark berikutnya",
+      "cuisineGallery": "Galeri kuliner Australia",
+      "previousCuisine": "Hidangan sebelumnya",
+      "nextCuisine": "Hidangan berikutnya",
+      "festivalGallery": "Festival dan acara Australia",
+      "festivalPagination": "Pilih acara Australia",
+      "showFestival": "Tampilkan {{name}}",
+      "previousFestival": "Acara sebelumnya",
+      "nextFestival": "Acara berikutnya"
+    },
+    "description": {
+      "eyebrow": "MENGENAL AUSTRALIA LEBIH DEKAT",
+      "title": "Jejak budaya kuno, tradisi yang terus hidup",
+      "copy": "Australia adalah rumah bagi budaya hidup tertua yang terus berlanjut di dunia, dengan beragam masyarakat, bahasa, dan sistem pengetahuan Aborigin serta Penduduk Kepulauan Selat Torres. Bentang alamnya mencakup gurun, hutan hujan, padang rumput, dan garis pantai yang panjang, sementara masyarakatnya membawa latar budaya dan tradisi yang beragam. Bahasa Inggris digunakan secara luas bersama ratusan bahasa Aborigin dan Penduduk Kepulauan Selat Torres serta bahasa komunitas migran.",
+      "flagAlt": "Bendera Australia dengan Union Jack, Bintang Persemakmuran putih, dan Salib Selatan",
+      "flagCaption": "Bendera nasional Australia",
+      "dialectLink": "Jelajahi bahasa Inggris Australia dan ragam tutur daerah"
+    },
+    "regions": {
+      "eyebrow": "MENJELAJAHI BENUA",
+      "title": "Satu benua, banyak tempat yang khas",
+      "note": "Wilayah Australia membentang dari kota pesisir yang dinamis hingga tanah yang luas dan penting secara budaya serta ekosistem tropis.",
+      "items": {
+        "sydney": {
+          "period": "NEW SOUTH WALES",
+          "name": "Sydney & pelabuhannya",
+          "description": "Kota pelabuhan dengan landmark yang berdiri di tanah tradisional masyarakat Gadigal dari Bangsa Eora."
+        },
+        "redCentre": {
+          "period": "TERITORI UTARA",
+          "name": "Red Centre",
+          "description": "Wilayah gurun yang terhubung erat dengan masyarakat Anangu, dengan Uluṟu dan Kata Tjuṯa di jantungnya."
+        },
+        "tropicalNorth": {
+          "period": "QUEENSLAND",
+          "name": "Wilayah tropis utara",
+          "description": "Hutan hujan dan ekosistem terumbu berpadu dengan budaya serta pengetahuan masyarakat First Nations yang terus hidup."
+        },
+        "southernCoast": {
+          "period": "VICTORIA",
+          "name": "Pesisir selatan",
+          "description": "Tebing dramatis dan formasi batu laut membentang di sepanjang kawasan Great Ocean Road."
+        }
+      }
+    },
+    "sections": {
+      "landmarks": "LANDMARK",
+      "cuisine": "KULINER",
+      "festivals": "FESTIVAL & ACARA"
+    },
+    "landmarks": {
+      "sydneyOperaHouse": {
+        "name": "Sydney Opera House",
+        "place": "Sydney, New South Wales",
+        "alt": "Sydney Opera House di tepi Pelabuhan Sydney",
+        "description": "Pusat seni pertunjukan ini dibuka pada 1973 dan dikenal dengan bentuk atapnya yang menyerupai layar di Pelabuhan Sydney. Bangunan ini berdiri di tanah Gadigal dan tercatat sebagai Situs Warisan Dunia UNESCO."
+      },
+      "uluru": {
+        "name": "Uluṟu",
+        "place": "Taman Nasional Uluṟu-Kata Tjuṯa, Teritori Utara",
+        "alt": "Uluṟu menjulang di atas lanskap gurun merah di sekitarnya",
+        "description": "Formasi batu pasir ini merupakan lanskap budaya hidup yang sangat penting bagi Pemilik Tradisional Anangu. Taman Nasional Uluṟu-Kata Tjuṯa dikelola bersama oleh Anangu dan Parks Australia; pengunjung diminta menghormati panduan budaya dan tidak mendaki Uluṟu."
+      },
+      "greatBarrierReef": {
+        "name": "Great Barrier Reef",
+        "place": "Queensland",
+        "alt": "Pemandangan udara Great Barrier Reef dan perairan birunya",
+        "description": "Ekosistem terumbu karang terbesar di dunia ini membentang di sepanjang pesisir Queensland. Kawasan ini juga menjadi tempat keterikatan turun-temurun bagi banyak kelompok Pemilik Tradisional Aborigin dan Penduduk Kepulauan Selat Torres."
+      },
+      "twelveApostles": {
+        "name": "Twelve Apostles",
+        "place": "Taman Nasional Port Campbell, Victoria",
+        "alt": "Pilar batu kapur menjulang dari Samudra Selatan di pesisir Victoria",
+        "description": "Pilar-pilar batu kapur ini terbentuk oleh hantaman Samudra Selatan di Shipwreck Coast. Lanskap pesisir ini merupakan bagian dari tanah tradisional masyarakat Eastern Maar."
+      },
+      "daintree": {
+        "name": "Hutan Hujan Daintree",
+        "place": "Queensland",
+        "alt": "Hutan hujan hijau lebat di kawasan Daintree",
+        "description": "Sebagai bagian dari Kawasan Warisan Dunia Wet Tropics of Queensland, Daintree dikenal akan keanekaragaman hayati hutan hujannya yang purba. Kawasan ini adalah tanah leluhur masyarakat Eastern Kuku Yalanji."
+      }
+    },
+    "cuisine": {
+      "meatPie": {
+        "name": "Pai daging Australia",
+        "type": "Favorit di toko roti",
+        "alt": "Pai daging ala Australia berkulit keemasan",
+        "description": "Pai kecil berisi daging cincang dan saus kental ini populer di toko roti maupun arena olahraga. Toko roti dan pembuat rumahan memiliki variasi masing-masing.",
+        "detail": "Kulit pai renyah · isian daging gurih · saus"
+      },
+      "barramundi": {
+        "name": "Barramundi",
+        "type": "Ikan populer dari perairan utara",
+        "alt": "Ikan barramundi yang berasal dari kawasan Indo-Pasifik",
+        "description": "Barramundi populer dalam masakan Australia dan menjadi sumber pangan penting bagi banyak masyarakat First Nations. Ikan ini diolah dengan berbagai cara, termasuk dipanggang atau dibakar.",
+        "detail": "Barramundi · lemon · herba · sayuran musiman"
+      },
+      "lamington": {
+        "name": "Lamington",
+        "type": "Kue yang digemari",
+        "alt": "Kue lamington tradisional berlapis cokelat dan kelapa",
+        "description": "Kue bolu ini dilapisi cokelat dan kelapa parut, kadang diisi krim atau selai. Lamington sering hadir dalam acara komunitas dan penggalangan dana sekolah.",
+        "detail": "Kue bolu · lapisan cokelat · kelapa"
+      },
+      "pavlova": {
+        "name": "Pavlova",
+        "type": "Hidangan penutup meringue dan buah",
+        "alt": "Pavlova dengan krim dan buah segar",
+        "description": "Kulit meringue yang renyah dengan bagian tengah lembut, krim, dan buah musiman menjadikan pavlova hidangan perayaan populer di Australia. Asal-usulnya dikaitkan dan masih diperdebatkan antara Australia dan Selandia Baru.",
+        "detail": "Meringue · krim · buah musiman"
+      },
+      "anzacBiscuits": {
+        "name": "Biskuit ANZAC",
+        "type": "Oat, golden syrup & kenangan",
+        "alt": "Biskuit ANZAC oat berwarna keemasan",
+        "description": "Biskuit oat ini lekat dengan ANZAC Day dan kebiasaan membuat kue rumahan. Nama dan sejarahnya terkait dengan kenangan Australian and New Zealand Army Corps; resepnya berbeda-beda di setiap keluarga.",
+        "detail": "Oat gulung · tepung · golden syrup · kelapa"
+      }
+    },
+    "festivals": {
+      "sydneyMardiGras": {
+        "name": "Sydney Gay and Lesbian Mardi Gras",
+        "place": "Sydney, New South Wales · Februari–Maret",
+        "alt": "Kerumunan merayakan Mardi Gras di Sydney",
+        "description": "Festival LGBTQIA+ tahunan ini berawal dari aksi protes pada 1978 dan kini mencakup parade, seni, serta acara komunitas. Perayaan ini mengangkat visibilitas dan kebersamaan sekaligus mengenang akar aktivismenya."
+      },
+      "vividSydney": {
+        "name": "Vivid Sydney",
+        "place": "Sydney, New South Wales · musim dingin",
+        "alt": "Sydney Opera House diterangi selama Vivid Sydney",
+        "description": "Vivid Sydney adalah festival musim dingin yang menghadirkan cahaya, musik, gagasan, dan kuliner. Karya seni publik dan proyeksi cahaya mengubah berbagai sudut kota, termasuk tepi pelabuhan."
+      },
+      "newYearsEve": {
+        "name": "Malam Tahun Baru Sydney",
+        "place": "Pelabuhan Sydney, New South Wales · 31 Desember",
+        "alt": "Kembang api malam tahun baru di atas Pelabuhan Sydney",
+        "description": "Sydney menyambut tahun baru dengan acara di tepi pelabuhan dan pertunjukan kembang api. Perayaan ini berlangsung di tanah dan perairan masyarakat Gadigal; berbagai komunitas di seluruh Australia juga mengadakan perayaan."
+      },
+      "anzacDay": {
+        "name": "ANZAC Day",
+        "place": "Diperingati di Australia dan Selandia Baru · 25 April",
+        "alt": "Upacara fajar dan peringatan ANZAC Day",
+        "description": "ANZAC Day mengenang personel militer Australia dan Selandia Baru serta menghormati mereka yang bertugas dan gugur dalam perang, konflik, dan misi penjaga perdamaian. Upacara fajar, pawai, dan acara komunitas digelar dengan tradisi keluarga yang beragam."
+      },
+      "melbourneCup": {
+        "name": "Melbourne Cup",
+        "place": "Melbourne, Victoria · Selasa pertama bulan November",
+        "alt": "Kuda pacu berlomba di Melbourne Cup",
+        "description": "Pertama kali digelar pada 1861, Melbourne Cup adalah balapan kuda thoroughbred besar dan bagian dari Melbourne Spring Racing Carnival. Hari perlombaan menjadi hari libur di metropolitan Melbourne; pandangan terhadap pacuan dan kesejahteraan hewan beragam."
+      }
+    },
+    "dialects": {
+      "eyebrow": "BAHASA & RAGAM TUTUR DAERAH",
+      "title": "Bahasa Inggris di Australia",
+      "intro": "Bahasa Inggris Australia memiliki beragam aksen dan ungkapan. Contoh berikut bersifat informal dan tidak mewakili semua penutur atau komunitas.",
+      "listLabel": "Ungkapan bahasa Inggris Australia",
+      "listTitle": "Jelajahi tutur sehari-hari",
+      "exampleTitle": "Ungkapan yang mungkin terdengar",
+      "listen": "Dengarkan ungkapan bahasa Inggris Australia",
+      "standardLabel": "Dengan kata lain",
+      "meaningLabel": "Arti",
+      "usageLabel": "Penggunaan",
+      "note": "Masyarakat Aborigin dan Penduduk Kepulauan Selat Torres menggunakan banyak bahasa yang berbeda, termasuk ragam Bahasa Inggris Aborigin. Tidak ada satu ungkapan yang mewakili semua komunitas.",
+      "audioError": "Pemutaran suara tidak tersedia di browser atau perangkat ini.",
+      "items": {
+        "everyday": {
+          "name": "Bahasa Inggris Australia sehari-hari",
+          "area": "Digunakan di seluruh Australia dengan variasi setempat",
+          "description": "Bahasa Inggris Australia mencakup beragam aksen dan cara tutur setempat. Ungkapan informal sering digunakan, tetapi pilihan kata berbeda menurut penutur dan situasi.",
+          "phrase": "No worries.",
+          "reading": "No worries.",
+          "standard": "That's all right.",
+          "meaning": "Cara santai untuk mengatakan bahwa semuanya tidak masalah.",
+          "usage": "Digunakan secara informal sebagai jawaban atas ucapan terima kasih atau permintaan maaf."
+        },
+        "broad": {
+          "name": "Bahasa Inggris Australia informal",
+          "area": "Umum dalam percakapan santai",
+          "description": "Beberapa kata dalam bahasa Inggris Australia yang dikenal luas merupakan bentuk singkat dari kata yang lebih panjang. Penggunaannya informal dan tidak dipakai oleh semua penutur.",
+          "phrase": "See you this arvo.",
+          "reading": "See you this afternoon.",
+          "standard": "See you this afternoon.",
+          "meaning": "Sampai bertemu nanti siang atau sore.",
+          "usage": "\"Arvo\" adalah bentuk singkat dan santai dari \"afternoon\"."
+        },
+        "aboriginal": {
+          "name": "Ragam Bahasa Inggris Aborigin",
+          "area": "Beragam komunitas di Australia",
+          "description": "Bahasa Inggris Aborigin mencakup ragam bahasa yang digunakan masyarakat Aborigin. Ragam-ragam ini memiliki sejarah dan ciri tersendiri, bukan satu cara tutur yang seragam.",
+          "phrase": "I'm going to have a yarn.",
+          "reading": "I'm going to have a conversation.",
+          "standard": "I'm going to have a conversation.",
+          "meaning": "Mengobrol atau bertukar cerita.",
+          "usage": "\"Yarn\" digunakan dalam berbagai konteks di Australia, termasuk Bahasa Inggris Aborigin; makna dan penggunaannya berbeda di setiap komunitas."
+        },
+        "slang": {
+          "name": "Bahasa Inggris percakapan Australia",
+          "area": "Tutur informal di seluruh negeri",
+          "description": "Bahasa Inggris percakapan Australia menggunakan kata-kata yang dipendekkan serta ungkapan akrab. Pilihan kata berbeda menurut daerah dan generasi.",
+          "phrase": "Let's grab some brekkie.",
+          "reading": "Let's get some breakfast.",
+          "standard": "Let's get some breakfast.",
+          "meaning": "Ajakan untuk sarapan.",
+          "usage": "\"Brekkie\" adalah bentuk singkat dan santai dari \"breakfast\"."
+        }
       }
     }
+  }
+}

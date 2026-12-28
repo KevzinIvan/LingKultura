@@ -36,11 +36,15 @@ function CountryMobileNavbar({
       label: englishLanguageLabel,
       ariaLabel: englishLanguageAriaLabel,
     },
-    {
-      code: countryLanguageCode,
-      label: countryLanguageLabel,
-      ariaLabel: countryLanguageAriaLabel,
-    },
+    ...(countryLanguageCode
+      ? [
+          {
+            code: countryLanguageCode,
+            label: countryLanguageLabel,
+            ariaLabel: countryLanguageAriaLabel,
+          },
+        ]
+      : []),
     ...additionalLanguageOptions,
   ];
 

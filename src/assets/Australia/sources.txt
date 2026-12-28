@@ -1,0 +1,55 @@
+Australia image credits
+
+Landmarks
+- landmarks/sydney-opera-house.jpg — Sydney Opera House — Matthew Field — CC BY-SA 3.0
+  Photo: https://commons.wikimedia.org/wiki/File:Sydney_opera_house_side_view.jpg
+  Article: https://en.wikipedia.org/wiki/Sydney_Opera_House
+- landmarks/uluru.jpg — Uluru — Ek2030372672 — CC BY-SA 4.0
+  Photo: https://commons.wikimedia.org/wiki/File:ULURU.jpg
+  Article: https://en.wikipedia.org/wiki/Uluru
+- landmarks/great-barrier-reef.jpg — Great Barrier Reef — NASA/Kjell Lindgren — Public domain
+  Photo: https://commons.wikimedia.org/wiki/File:ISS-45_StoryOfWater,_Great_Barrier_Reef,_Australia.jpg
+  Article: https://en.wikipedia.org/wiki/Great_Barrier_Reef
+- landmarks/twelve-apostles.jpg — The Twelve Apostles — Michael J Fromholtz — CC BY-SA 4.0
+  Photo: https://commons.wikimedia.org/wiki/File:The_Twelve_Apostles_2011.jpg
+  Article: https://en.wikipedia.org/wiki/Twelve_Apostles_(Victoria)
+- landmarks/daintree-rainforest.jpg — Daintree Rainforest — Robert Linsdell — CC BY 2.0
+  Photo: https://commons.wikimedia.org/wiki/File:Daintree_Rainforest,_Queensland_(483855)_(9440811465).jpg
+  Article: https://en.wikipedia.org/wiki/Daintree_Rainforest
+
+Cuisine
+- cuisine/meat-pie.jpg — Meat pie — Jonathunder — CC BY-SA 3.0
+  Photo: https://commons.wikimedia.org/wiki/File:MeatPie.JPG
+  Article: https://en.wikipedia.org/wiki/Meat_pie
+- cuisine/pavlova.jpg — Pavlova — Hazel Fowler — Public domain
+  Photo: https://commons.wikimedia.org/wiki/File:Pavlova_dessert.JPG
+  Article: https://en.wikipedia.org/wiki/Pavlova_(food)
+- cuisine/lamington.jpg — Lamingtons — Zeitgeistlondon — CC BY-SA 3.0
+  Photo: https://commons.wikimedia.org/wiki/File:Mocha_Flake_amingtons.jpg
+  Article: https://en.wikipedia.org/wiki/Lamington
+- cuisine/anzac-biscuits.jpg — ANZAC biscuits — pfctdayelise — CC BY-SA 2.5
+  Photo: https://commons.wikimedia.org/wiki/File:ANZAC_biscuits_(14_April_2006).jpg
+  Article: https://en.wikipedia.org/wiki/Anzac_biscuit
+- cuisine/barramundi.jpg — Barramundi — Mitch Ames — CC BY-SA 4.0
+  Photo: https://commons.wikimedia.org/wiki/File:Lates_calcarifer,_2014-09-19a.jpg
+  Article: https://en.wikipedia.org/wiki/Barramundi
+
+Festivals and events
+- festivals/sydney-mardi-gras.jpg — Sydney Mardi Gras — Eva Rinaldi — CC BY-SA 2.0
+  Photo: https://commons.wikimedia.org/wiki/File:Sydney_Mardi_Gras_2012_(6951029459).jpg
+  Article: https://en.wikipedia.org/wiki/Sydney_Gay_and_Lesbian_Mardi_Gras
+- festivals/vivid-sydney.jpg — Vivid Sydney — Marc Dalmulder — CC BY 2.0
+  Photo: https://commons.wikimedia.org/wiki/File:Vivid_Sydney_2024_-_Bright_Lights_Big_City.jpg
+  Article: https://en.wikipedia.org/wiki/Vivid_Sydney
+- festivals/sydney-new-years-eve.jpg — Sydney New Year's Eve — Rob Chandler — CC BY 2.0
+  Photo: https://commons.wikimedia.org/wiki/File:OperaSydney-Fuegos2006-342289398.jpg
+  Article: https://en.wikipedia.org/wiki/Sydney_New_Year's_Eve
+- festivals/anzac-day.jpg — ANZAC Day dawn service — Gnangarra — CC BY 2.5 AU
+  Photo: https://commons.wikimedia.org/wiki/File:Dawn_service_gnangarra_03.jpg
+  Article: https://en.wikipedia.org/wiki/Anzac_Day
+- festivals/melbourne-cup.jpg — Melbourne Cup — Chris Phutully — CC BY 2.0
+  Photo: https://commons.wikimedia.org/wiki/File:2013_Melbourne_Cup_(10705853945).jpg
+  Article: https://en.wikipedia.org/wiki/Melbourne_Cup
+
+The hero image src/assets/Australia.webp was already present in the project and is
+used unchanged as the Australia page background.

@@ -1576,6 +1576,230 @@
       }
     }
   },
+  "australia": {
+    "eyebrow": "A COUNTRY OF MANY LANDSCAPES",
+    "title": "Australia",
+    "intro": "From ancient red deserts to reef-fringed seas, discover the places, flavors, and stories of Australia.",
+    "facts": {
+      "capital": { "label": "Capital", "value": "Canberra" },
+      "language": { "label": "Language", "value": "English is widely spoken" },
+      "region": { "label": "Region", "value": "Oceania" },
+      "states": { "label": "States & territories", "value": "6 states, 2 mainland territories" }
+    },
+    "navigation": {
+      "pageTools": "Australia page navigation",
+      "home": "Home",
+      "dialects": "Dialects",
+      "landmarkGallery": "Australian landmarks gallery",
+      "previousLandmark": "Previous landmark",
+      "nextLandmark": "Next landmark",
+      "cuisineGallery": "Australian cuisine gallery",
+      "previousCuisine": "Previous dish",
+      "nextCuisine": "Next dish",
+      "festivalGallery": "Australian festivals and events",
+      "festivalPagination": "Choose an Australian event",
+      "showFestival": "Show {{name}}",
+      "previousFestival": "Previous event",
+      "nextFestival": "Next event"
+    },
+    "description": {
+      "eyebrow": "A CLOSER LOOK",
+      "title": "Ancient connections, living cultures",
+      "copy": "Australia is home to the world's oldest continuing living cultures, with many Aboriginal and Torres Strait Islander peoples, languages, and knowledge systems. Its diverse places span desert, rainforest, grasslands, and long coastlines, while communities bring many cultural backgrounds and traditions. English is widely spoken, alongside hundreds of Aboriginal and Torres Strait Islander languages and languages from migrant communities.",
+      "flagAlt": "The Australian flag, with the Union Jack and white Commonwealth Star and Southern Cross",
+      "flagCaption": "The Australian national flag",
+      "dialectLink": "Explore Australian English and regional voices"
+    },
+    "regions": {
+      "eyebrow": "ACROSS THE CONTINENT",
+      "title": "One continent, many distinctive places",
+      "note": "Australia's regions range from vibrant coastal cities to vast, culturally significant lands and tropical ecosystems.",
+      "items": {
+        "sydney": {
+          "period": "NEW SOUTH WALES",
+          "name": "Sydney & its harbour",
+          "description": "A harbour city whose landmarks sit on the traditional lands of the Gadigal people of the Eora Nation."
+        },
+        "redCentre": {
+          "period": "NORTHERN TERRITORY",
+          "name": "The Red Centre",
+          "description": "Desert country shaped by deep Anangu connections, with Uluṟu and Kata Tjuṯa at its heart."
+        },
+        "tropicalNorth": {
+          "period": "QUEENSLAND",
+          "name": "The tropical north",
+          "description": "Rainforests and reef ecosystems meet the living cultures and knowledge of many First Nations communities."
+        },
+        "southernCoast": {
+          "period": "VICTORIA",
+          "name": "The southern coast",
+          "description": "Dramatic cliffs and sea stacks trace a celebrated stretch of the Great Ocean Road."
+        }
+      }
+    },
+    "sections": {
+      "landmarks": "LANDMARKS",
+      "cuisine": "CUISINE",
+      "festivals": "FESTIVALS & EVENTS"
+    },
+    "landmarks": {
+      "sydneyOperaHouse": {
+        "name": "Sydney Opera House",
+        "place": "Sydney, New South Wales",
+        "alt": "The Sydney Opera House beside Sydney Harbour",
+        "description": "Opened in 1973, this performing arts centre is known for its sail-like roof forms on Sydney Harbour. It stands on Gadigal Country and is a UNESCO World Heritage site."
+      },
+      "uluru": {
+        "name": "Uluṟu",
+        "place": "Uluṟu-Kata Tjuṯa National Park, Northern Territory",
+        "alt": "Uluṟu rising above the surrounding red desert",
+        "description": "This sandstone formation is a deeply significant living cultural landscape for the Anangu Traditional Owners. Uluṟu-Kata Tjuṯa National Park is jointly managed by Anangu and Parks Australia; visitors are asked to respect cultural guidance and not climb Uluṟu."
+      },
+      "greatBarrierReef": {
+        "name": "Great Barrier Reef",
+        "place": "Queensland",
+        "alt": "Aerial view of the Great Barrier Reef and its blue waters",
+        "description": "The world's largest coral reef ecosystem stretches along Queensland's coast. It is a place of continuing connection for many Aboriginal and Torres Strait Islander Traditional Owner groups, as well as a globally significant natural area."
+      },
+      "twelveApostles": {
+        "name": "The Twelve Apostles",
+        "place": "Port Campbell National Park, Victoria",
+        "alt": "Limestone sea stacks rising from the Southern Ocean along Victoria's coast",
+        "description": "These limestone stacks were shaped by the Southern Ocean along the Shipwreck Coast. The coastal landscape is part of the traditional lands of the Eastern Maar people."
+      },
+      "daintree": {
+        "name": "Daintree Rainforest",
+        "place": "Queensland",
+        "alt": "Dense green rainforest in the Daintree region",
+        "description": "Part of the Wet Tropics of Queensland World Heritage Area, the Daintree is celebrated for its ancient rainforest biodiversity. The area is the ancestral home of the Eastern Kuku Yalanji people."
+      }
+    },
+    "cuisine": {
+      "meatPie": {
+        "name": "Australian meat pie",
+        "type": "A bakery staple",
+        "alt": "A golden Australian-style meat pie",
+        "description": "A small pastry filled with minced meat and gravy is a familiar bakery and sporting-ground favourite. Bakeries and home cooks put their own spin on the classic.",
+        "detail": "Flaky pastry · savoury meat filling · gravy"
+      },
+      "barramundi": {
+        "name": "Barramundi",
+        "type": "A prized fish of northern waters",
+        "alt": "Barramundi, a fish native to the Indo-Pacific region",
+        "description": "Barramundi is a popular fish in Australian cooking and an important food for many First Nations communities. It is prepared in a variety of ways, from grilling to baking.",
+        "detail": "Barramundi · lemon · herbs · seasonal vegetables"
+      },
+      "lamington": {
+        "name": "Lamington",
+        "type": "A much-loved cake",
+        "alt": "A traditional lamington cake coated with chocolate and coconut",
+        "description": "This sponge cake is coated in chocolate icing and desiccated coconut, sometimes with a layer of cream or jam. It is a familiar treat at community gatherings and school fundraisers.",
+        "detail": "Sponge cake · chocolate icing · coconut"
+      },
+      "pavlova": {
+        "name": "Pavlova",
+        "type": "Meringue dessert with fresh fruit",
+        "alt": "Pavlova topped with cream and fresh fruit",
+        "description": "A crisp meringue shell with a soft centre, cream, and seasonal fruit makes pavlova a popular celebration dessert in Australia. Its origin is shared and debated between Australia and New Zealand.",
+        "detail": "Meringue · cream · seasonal fruit"
+      },
+      "anzacBiscuits": {
+        "name": "ANZAC biscuits",
+        "type": "Oats, golden syrup & remembrance",
+        "alt": "Golden oat ANZAC biscuits",
+        "description": "These oat biscuits are closely associated with ANZAC Day and home baking. Their name and history are linked to remembrance of the Australian and New Zealand Army Corps; recipes vary between households.",
+        "detail": "Rolled oats · flour · golden syrup · coconut"
+      }
+    },
+    "festivals": {
+      "sydneyMardiGras": {
+        "name": "Sydney Gay and Lesbian Mardi Gras",
+        "place": "Sydney, New South Wales · February–March",
+        "alt": "A celebratory crowd at Sydney's Mardi Gras",
+        "description": "This annual LGBTQIA+ festival grew from a 1978 protest march and brings together a parade, arts, and community events. It celebrates visibility and belonging while remembering its roots in activism."
+      },
+      "vividSydney": {
+        "name": "Vivid Sydney",
+        "place": "Sydney, New South Wales · winter",
+        "alt": "The Sydney Opera House illuminated during Vivid Sydney",
+        "description": "Vivid Sydney is a winter festival of light, music, ideas, and food. Public artworks and projections transform parts of the city, including the harbour foreshore."
+      },
+      "newYearsEve": {
+        "name": "Sydney New Year's Eve",
+        "place": "Sydney Harbour, New South Wales · December 31",
+        "alt": "New Year's Eve fireworks above Sydney Harbour",
+        "description": "Sydney welcomes the new year with a harbour-side program and fireworks. The event is staged on the lands and waters of the Gadigal people, and celebrations also take place in communities across Australia."
+      },
+      "anzacDay": {
+        "name": "ANZAC Day",
+        "place": "Commemorated across Australia and New Zealand · April 25",
+        "alt": "An ANZAC Day dawn service and commemoration",
+        "description": "ANZAC Day commemorates Australian and New Zealand service personnel and honours people who served and died in wars, conflicts, and peacekeeping operations. Dawn services, marches, and community ceremonies are held, with varied personal and family traditions."
+      },
+      "melbourneCup": {
+        "name": "Melbourne Cup",
+        "place": "Melbourne, Victoria · first Tuesday in November",
+        "alt": "Racehorses competing in the Melbourne Cup",
+        "description": "First run in 1861, the Melbourne Cup is a major thoroughbred horse race and part of the wider Melbourne Spring Racing Carnival. It is a public holiday in metropolitan Melbourne; views about racing and animal welfare differ."
+      }
+    },
+    "dialects": {
+      "eyebrow": "LANGUAGE & REGIONAL VOICES",
+      "title": "English across Australia",
+      "intro": "Australian English has many accents and expressions. These examples are informal and do not represent every speaker or community.",
+      "listLabel": "Australian English expressions",
+      "listTitle": "Explore everyday speech",
+      "exampleTitle": "An expression you might hear",
+      "listen": "Listen to this Australian English expression",
+      "standardLabel": "In other words",
+      "meaningLabel": "Meaning",
+      "usageLabel": "Usage",
+      "note": "Aboriginal and Torres Strait Islander peoples speak many distinct languages, including diverse Aboriginal English varieties. No single expression represents all communities.",
+      "audioError": "Speech playback is unavailable in this browser or device.",
+      "items": {
+        "everyday": {
+          "name": "Everyday Australian English",
+          "area": "Used across Australia, with local variation",
+          "description": "Australian English includes many accents and local ways of speaking. Informal expressions are common, but their use varies by speaker and situation.",
+          "phrase": "No worries.",
+          "reading": "No worries.",
+          "standard": "That's all right.",
+          "meaning": "A relaxed way to say something is fine.",
+          "usage": "Used informally as a response to thanks or an apology."
+        },
+        "broad": {
+          "name": "Informal Australian English",
+          "area": "Common in casual conversation",
+          "description": "Some familiar Australian English words shorten longer forms. These are informal choices, not a feature used by every Australian speaker.",
+          "phrase": "See you this arvo.",
+          "reading": "See you this afternoon.",
+          "standard": "See you this afternoon.",
+          "meaning": "See you later in the day.",
+          "usage": "\"Arvo\" is a casual shortening of \"afternoon\"."
+        },
+        "aboriginal": {
+          "name": "Aboriginal English varieties",
+          "area": "Many communities across Australia",
+          "description": "Aboriginal English describes diverse varieties used by Aboriginal people. They have their own histories and features; they are not one uniform way of speaking.",
+          "phrase": "I'm going to have a yarn.",
+          "reading": "I'm going to have a conversation.",
+          "standard": "I'm going to have a conversation.",
+          "meaning": "To have a chat or tell a story.",
+          "usage": "\"Yarn\" is used in many Australian contexts, including Aboriginal English; meanings and use vary by community."
+        },
+        "slang": {
+          "name": "Australian colloquial English",
+          "area": "Informal speech nationwide",
+          "description": "Colloquial Australian English includes shortened words and familiar expressions. Regional and generational preferences differ.",
+          "phrase": "Let's grab some brekkie.",
+          "reading": "Let's get some breakfast.",
+          "standard": "Let's get some breakfast.",
+          "meaning": "An invitation to have breakfast.",
+          "usage": "\"Brekkie\" is a casual shortening of \"breakfast\"."
+        }
+      }
+    }
+  },
   "brazil": {
     "eyebrow": "A COUNTRY OF MANY RHYTHMS",
     "title": "Brazil",
