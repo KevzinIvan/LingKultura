@@ -1,9 +1,9 @@
 import { useTranslation } from "react-i18next";
 import { FiCompass, FiMapPin, FiSun, FiWind } from "react-icons/fi";
 import sydneyImage from "../../assets/Australia.webp";
-import uluruImage from "../../assets/Australia/landmarks/uluru.jpg";
-import reefImage from "../../assets/Australia/landmarks/great-barrier-reef.jpg";
-import apostlesImage from "../../assets/Australia/landmarks/twelve-apostles.jpg";
+import uluruImage from "../../assets/Australia/landmarks/uluru.webp";
+import reefImage from "../../assets/Australia/landmarks/great-barrier-reef.webp";
+import apostlesImage from "../../assets/Australia/landmarks/twelve-apostles.webp";
 
 const regions = [
   { id: "sydney", Icon: FiMapPin, image: sydneyImage },

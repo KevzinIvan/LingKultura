@@ -1080,35 +1080,35 @@
         "type": "Favorit di toko roti",
         "alt": "Pai daging ala Australia berkulit keemasan",
         "description": "Pai kecil berisi daging cincang dan saus kental ini populer di toko roti maupun arena olahraga. Toko roti dan pembuat rumahan memiliki variasi masing-masing.",
-        "detail": "Kulit pai renyah · isian daging gurih · saus"
+        "detail": "Masak daging cincang dengan bawang dan saus, bungkus isian yang sudah dingin dengan pastri, lalu panggang hingga renyah dan keemasan."
       },
       "barramundi": {
         "name": "Barramundi",
-        "type": "Ikan populer dari perairan utara",
-        "alt": "Ikan barramundi yang berasal dari kawasan Indo-Pasifik",
-        "description": "Barramundi populer dalam masakan Australia dan menjadi sumber pangan penting bagi banyak masyarakat First Nations. Ikan ini diolah dengan berbagai cara, termasuk dipanggang atau dibakar.",
-        "detail": "Barramundi · lemon · herba · sayuran musiman"
+        "type": "Barramundi panggang dengan sayuran",
+        "alt": "Fillet barramundi panggang disajikan dengan bit, tomat, dan sayuran hijau",
+        "description": "Barramundi populer dalam masakan Australia dan menjadi sumber pangan penting bagi banyak masyarakat First Nations. Fillet panggang ini disajikan dengan sayuran; cara memasak dan pelengkapnya beragam.",
+        "detail": "Bumbui barramundi lalu panggang hingga matang; sajikan dengan bit panggang, tomat, dan sayuran hijau."
       },
       "lamington": {
         "name": "Lamington",
         "type": "Kue yang digemari",
         "alt": "Kue lamington tradisional berlapis cokelat dan kelapa",
         "description": "Kue bolu ini dilapisi cokelat dan kelapa parut, kadang diisi krim atau selai. Lamington sering hadir dalam acara komunitas dan penggalangan dana sekolah.",
-        "detail": "Kue bolu · lapisan cokelat · kelapa"
+        "detail": "Potong kue bolu menjadi kotak, celupkan tiap potong ke dalam lapisan cokelat, lalu baluri kelapa parut dan diamkan hingga mengeras."
       },
       "pavlova": {
         "name": "Pavlova",
         "type": "Hidangan penutup meringue dan buah",
         "alt": "Pavlova dengan krim dan buah segar",
         "description": "Kulit meringue yang renyah dengan bagian tengah lembut, krim, dan buah musiman menjadikan pavlova hidangan perayaan populer di Australia. Asal-usulnya dikaitkan dan masih diperdebatkan antara Australia dan Selandia Baru.",
-        "detail": "Meringue · krim · buah musiman"
+        "detail": "Oleskan krim kocok di atas dasar meringue yang sudah dingin, lalu tambahkan buah segar musiman sebelum disajikan."
       },
       "anzacBiscuits": {
         "name": "Biskuit ANZAC",
         "type": "Oat, golden syrup & kenangan",
         "alt": "Biskuit ANZAC oat berwarna keemasan",
         "description": "Biskuit oat ini lekat dengan ANZAC Day dan kebiasaan membuat kue rumahan. Nama dan sejarahnya terkait dengan kenangan Australian and New Zealand Army Corps; resepnya berbeda-beda di setiap keluarga.",
-        "detail": "Oat gulung · tepung · golden syrup · kelapa"
+        "detail": "Campur oat, tepung, kelapa, dan golden syrup, bentuk menjadi biskuit, lalu panggang hingga keemasan dan renyah di bagian pinggir."
       }
     },
     "festivals": {

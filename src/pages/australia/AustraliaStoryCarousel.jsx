@@ -10,6 +10,7 @@ import {
 function AustraliaStoryCarousel({
   id,
   label,
+  detailLabel,
   galleryLabel,
   prevLabel,
   nextLabel,
@@ -70,7 +71,7 @@ function AustraliaStoryCarousel({
               <FiBookOpen aria-hidden="true" />
               <div>
                 <p className="australia-story-recipe-label">
-                  {t("common.atAGlance")}
+                  {detailLabel || t("common.atAGlance")}
                 </p>
                 <p className="australia-story-recipe-text">{item.detail}</p>
               </div>

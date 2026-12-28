@@ -1,10 +1,10 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
-import meatPieImage from "../../assets/Australia/cuisine/meat-pie.jpg";
-import pavlovaImage from "../../assets/Australia/cuisine/pavlova.jpg";
-import lamingtonImage from "../../assets/Australia/cuisine/lamington.jpg";
-import anzacImage from "../../assets/Australia/cuisine/anzac-biscuits.jpg";
-import barramundiImage from "../../assets/Australia/cuisine/barramundi.jpg";
+import meatPieImage from "../../assets/Australia/cuisine/meat-pie.webp";
+import pavlovaImage from "../../assets/Australia/cuisine/pavlova.webp";
+import lamingtonImage from "../../assets/Australia/cuisine/lamington.webp";
+import anzacImage from "../../assets/Australia/cuisine/anzac-biscuits.webp";
+import barramundiImage from "../../assets/Australia/cuisine/barramundi.webp";
 import AustraliaStoryCarousel from "./AustraliaStoryCarousel";
 
 const dishes = [
@@ -32,6 +32,7 @@ function AustraliaCuisine() {
     <AustraliaStoryCarousel
       id="australia-cuisine"
       label={t("australia.sections.cuisine")}
+      detailLabel={t("common.shortRecipe")}
       galleryLabel={t("australia.navigation.cuisineGallery")}
       prevLabel={t("australia.navigation.previousCuisine")}
       nextLabel={t("australia.navigation.nextCuisine")}

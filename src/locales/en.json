@@ -1680,35 +1680,35 @@
         "type": "A bakery staple",
         "alt": "A golden Australian-style meat pie",
         "description": "A small pastry filled with minced meat and gravy is a familiar bakery and sporting-ground favourite. Bakeries and home cooks put their own spin on the classic.",
-        "detail": "Flaky pastry · savoury meat filling · gravy"
+        "detail": "Cook minced meat with onion and gravy, wrap the cooled filling in pastry, then bake until crisp and golden."
       },
       "barramundi": {
         "name": "Barramundi",
-        "type": "A prized fish of northern waters",
-        "alt": "Barramundi, a fish native to the Indo-Pacific region",
-        "description": "Barramundi is a popular fish in Australian cooking and an important food for many First Nations communities. It is prepared in a variety of ways, from grilling to baking.",
-        "detail": "Barramundi · lemon · herbs · seasonal vegetables"
+        "type": "Roasted barramundi with vegetables",
+        "alt": "Roasted barramundi fillet served with beetroot, tomato, and greens",
+        "description": "Barramundi is a popular fish in Australian cooking and an important food for many First Nations communities. This roasted fillet is served with vegetables; preparations and accompaniments vary.",
+        "detail": "Season the barramundi and roast until just cooked through; serve with roasted beetroot, tomato, and leafy greens."
       },
       "lamington": {
         "name": "Lamington",
         "type": "A much-loved cake",
         "alt": "A traditional lamington cake coated with chocolate and coconut",
         "description": "This sponge cake is coated in chocolate icing and desiccated coconut, sometimes with a layer of cream or jam. It is a familiar treat at community gatherings and school fundraisers.",
-        "detail": "Sponge cake · chocolate icing · coconut"
+        "detail": "Cut sponge cake into squares, coat each piece in chocolate icing, then roll in desiccated coconut and leave to set."
       },
       "pavlova": {
         "name": "Pavlova",
         "type": "Meringue dessert with fresh fruit",
         "alt": "Pavlova topped with cream and fresh fruit",
         "description": "A crisp meringue shell with a soft centre, cream, and seasonal fruit makes pavlova a popular celebration dessert in Australia. Its origin is shared and debated between Australia and New Zealand.",
-        "detail": "Meringue · cream · seasonal fruit"
+        "detail": "Spoon whipped cream over a cooled meringue base, then finish with fresh seasonal fruit just before serving."
       },
       "anzacBiscuits": {
         "name": "ANZAC biscuits",
         "type": "Oats, golden syrup & remembrance",
         "alt": "Golden oat ANZAC biscuits",
         "description": "These oat biscuits are closely associated with ANZAC Day and home baking. Their name and history are linked to remembrance of the Australian and New Zealand Army Corps; recipes vary between households.",
-        "detail": "Rolled oats · flour · golden syrup · coconut"
+        "detail": "Mix oats, flour, coconut, and golden syrup, shape into biscuits, then bake until golden and crisp at the edges."
       }
     },
     "festivals": {
