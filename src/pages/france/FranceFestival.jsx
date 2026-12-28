@@ -1,6 +1,7 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
+import useAutoAdvanceCarousel from "../../hooks/useAutoAdvanceCarousel";
 import bastilleImage from "../../assets/France/festivals/bastille-day.webp";
 import beaujolaisImage from "../../assets/France/festivals/beaujolais-nouveau.webp";
 import cannesImage from "../../assets/France/festivals/cannes-film-festival.webp";
@@ -30,8 +31,16 @@ function getSlidePosition(index, activeIndex) {
 
 function FranceFestival() {
   const [activeFestival, setActiveFestival] = useState(0);
+  const carouselRef = useRef(null);
   const { t } = useTranslation();
   const currentFestival = festivals[activeFestival];
+
+  useAutoAdvanceCarousel({
+    carouselRef,
+    itemCount: festivals.length,
+    activeIndex: activeFestival,
+    setActiveIndex: setActiveFestival,
+  });
 
   const showFestival = (direction) => {
     setActiveFestival(
@@ -52,6 +61,7 @@ function FranceFestival() {
       <div className="france-festival-media">
         <div
           className="france-festival-track"
+          ref={carouselRef}
           role="region"
           aria-label={t("france.navigation.festivalGallery")}
         >

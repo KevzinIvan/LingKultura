@@ -1,6 +1,7 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
+import useAutoAdvanceCarousel from "../../hooks/useAutoAdvanceCarousel";
 import lotusLanternImage from "../../assets/korea/festivals/lotus-lantern.webp";
 import gyeongjuLanternImage from "../../assets/korea/festivals/gyeongju-lantern.webp";
 import cherryBlossomImage from "../../assets/korea/festivals/cherry-blossom.webp";
@@ -31,8 +32,16 @@ function getSlidePosition(index, activeIndex) {
 
 function KoreaFestival() {
   const [activeFestival, setActiveFestival] = useState(0);
+  const carouselRef = useRef(null);
   const { t } = useTranslation();
   const currentFestival = festivals[activeFestival];
+
+  useAutoAdvanceCarousel({
+    carouselRef,
+    itemCount: festivals.length,
+    activeIndex: activeFestival,
+    setActiveIndex: setActiveFestival,
+  });
 
   const showFestival = (direction) => {
     setActiveFestival(
@@ -53,6 +62,7 @@ function KoreaFestival() {
       <div className="korea-festival-media">
         <div
           className="korea-festival-track"
+          ref={carouselRef}
           role="region"
           aria-label={t("common.festivalGallery")}
         >

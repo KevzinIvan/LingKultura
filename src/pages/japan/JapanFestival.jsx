@@ -1,6 +1,7 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
+import useAutoAdvanceCarousel from "../../hooks/useAutoAdvanceCarousel";
 import aomoriImage from "../../assets/Japan/Festival/AomoriNebutaMatsuri.webp";
 import gionImage from "../../assets/Japan/Festival/GionMatsuri.webp";
 import sanjaImage from "../../assets/Japan/Festival/SanjaMatsuri.webp";
@@ -31,7 +32,15 @@ function getSlidePosition(index, activeIndex) {
 
 function JapanFestival() {
   const [activeFestival, setActiveFestival] = useState(0);
+  const carouselRef = useRef(null);
   const { t } = useTranslation();
+
+  useAutoAdvanceCarousel({
+    carouselRef,
+    itemCount: festivals.length,
+    activeIndex: activeFestival,
+    setActiveIndex: setActiveFestival,
+  });
 
   const showFestival = (direction) => {
     setActiveFestival(
@@ -50,6 +59,7 @@ function JapanFestival() {
       <div className="japan-festival-media">
         <div
           className="japan-festival-track"
+          ref={carouselRef}
           role="region"
           aria-label={t("common.festivalGallery")}
         >

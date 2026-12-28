@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
-import { createPond } from "koipond-sim";
 import greatWallImage from "../../assets/china/great-wall.webp";
 import ChinaNavbar from "./ChinaNavbar";
 
@@ -26,15 +25,43 @@ function ChinaSummary() {
     if (!summaryElement || !isSummaryVisible) return;
     if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
 
-    const pond = createPond({
-      scene: "pond",
-      time: "day",
-      quality: 3,
-      container: summaryElement,
-      zIndex: 1,
-    });
+    let cancelled = false;
+    let pond;
+    let idleCallbackId;
+    let fallbackTimeoutId;
+
+    const loadPond = () => {
+      import("koipond-sim")
+        .then(({ createPond }) => {
+          if (cancelled) return;
+
+          pond = createPond({
+            scene: "pond",
+            time: "day",
+            quality: 3,
+            container: summaryElement,
+            zIndex: 1,
+          });
+        })
+        .catch((error) => {
+          console.error("Failed to load the China pond animation.", error);
+        });
+    };
+
+    if ("requestIdleCallback" in window) {
+      idleCallbackId = window.requestIdleCallback(loadPond, { timeout: 1500 });
+    } else {
+      fallbackTimeoutId = window.setTimeout(loadPond, 600);
+    }
 
     return () => {
+      cancelled = true;
+      if (idleCallbackId !== undefined) {
+        window.cancelIdleCallback(idleCallbackId);
+      }
+      if (fallbackTimeoutId !== undefined) {
+        window.clearTimeout(fallbackTimeoutId);
+      }
       pond?.destroy();
     };
   }, [summaryElement, isSummaryVisible]);

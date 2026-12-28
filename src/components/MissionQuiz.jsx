@@ -1,6 +1,10 @@
+import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { FiCheck, FiRotateCcw, FiX } from 'react-icons/fi'
-import { PASSING_SCORE, getQuizByMissionId } from '../data/missionQuizzes'
+import {
+  PASSING_SCORE,
+  getRandomQuizQuestions,
+} from '../data/missionQuizzes'
 import { useExplorer } from '../context/ExplorerContext'
 
 const LETTERS = ['A', 'B', 'C', 'D']
@@ -12,14 +16,22 @@ function MissionQuiz({ missionId, lang }) {
     quizResults,
     completedMissions,
     setQuizAnswer,
+    beginMissionQuizAttempt,
     submitMissionQuiz,
     resetMissionQuiz,
   } = useExplorer()
 
-  const questions = getQuizByMissionId(missionId)
+  const [questions, setQuestions] = useState(() =>
+    getRandomQuizQuestions(missionId),
+  )
+  const [hasSubmittedAttempt, setHasSubmittedAttempt] = useState(false)
   const draft = quizDrafts[missionId] || {}
-  const result = quizResults[missionId] || null
+  const result = hasSubmittedAttempt ? quizResults[missionId] || null : null
   const isCompleted = Boolean(completedMissions[missionId])
+
+  useEffect(() => {
+    beginMissionQuizAttempt(missionId)
+  }, [beginMissionQuizAttempt, missionId])
 
   if (questions.length === 0) return null
 
@@ -29,7 +41,17 @@ function MissionQuiz({ missionId, lang }) {
   const handleSubmit = (event) => {
     event.preventDefault()
     if (!allAnswered) return
-    submitMissionQuiz(missionId)
+    submitMissionQuiz(
+      missionId,
+      questions.map((question) => question.id),
+    )
+    setHasSubmittedAttempt(true)
+  }
+
+  const startNewAttempt = () => {
+    resetMissionQuiz(missionId)
+    setHasSubmittedAttempt(false)
+    setQuestions(getRandomQuizQuestions(missionId))
   }
 
   return (
@@ -78,7 +100,7 @@ function MissionQuiz({ missionId, lang }) {
           <button
             type="button"
             className="btn-secondary btn-sm"
-            onClick={() => resetMissionQuiz(missionId)}
+            onClick={startNewAttempt}
           >
             <FiRotateCcw aria-hidden="true" />
             {result.passed ? t('explorer.quiz.practiceAgain') : t('explorer.quiz.retryButton')}

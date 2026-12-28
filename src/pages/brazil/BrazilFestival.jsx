@@ -1,6 +1,7 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
+import useAutoAdvanceCarousel from "../../hooks/useAutoAdvanceCarousel";
 import carnavalImage from "../../assets/Brazil/festivals/carnaval-recife.webp";
 import festaJuninaImage from "../../assets/Brazil/festivals/festa-junina.webp";
 import reveillonImage from "../../assets/Brazil/festivals/reveillon-rio.webp";
@@ -30,8 +31,16 @@ function getSlidePosition(index, activeIndex) {
 
 function BrazilFestival() {
   const [activeFestival, setActiveFestival] = useState(0);
+  const carouselRef = useRef(null);
   const { t } = useTranslation();
   const currentFestival = festivals[activeFestival];
+
+  useAutoAdvanceCarousel({
+    carouselRef,
+    itemCount: festivals.length,
+    activeIndex: activeFestival,
+    setActiveIndex: setActiveFestival,
+  });
 
   const showFestival = (direction) => {
     setActiveFestival(
@@ -52,6 +61,7 @@ function BrazilFestival() {
       <div className="brazil-festival-media">
         <div
           className="brazil-festival-track"
+          ref={carouselRef}
           role="region"
           aria-label={t("brazil.navigation.festivalGallery")}
         >

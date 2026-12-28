@@ -1,6 +1,7 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
+import useAutoAdvanceCarousel from "../../hooks/useAutoAdvanceCarousel";
 import mardiGrasImage from "../../assets/America/festivals/mardi-gras.webp";
 import fourthOfJulyImage from "../../assets/America/festivals/fourth-of-july.webp";
 import thanksgivingImage from "../../assets/America/festivals/thanksgiving-parade.webp";
@@ -29,8 +30,16 @@ function getSlidePosition(index, activeIndex) {
 
 function AmericaFestivals() {
   const [activeFestival, setActiveFestival] = useState(0);
+  const carouselRef = useRef(null);
   const { t } = useTranslation();
   const currentFestival = festivals[activeFestival];
+
+  useAutoAdvanceCarousel({
+    carouselRef,
+    itemCount: festivals.length,
+    activeIndex: activeFestival,
+    setActiveIndex: setActiveFestival,
+  });
 
   const showFestival = (direction) => {
     setActiveFestival(
@@ -51,6 +60,7 @@ function AmericaFestivals() {
       <div className="america-festival-media">
         <div
           className="america-festival-track"
+          ref={carouselRef}
           role="region"
           aria-label={t("america.navigation.festivalGallery")}
         >

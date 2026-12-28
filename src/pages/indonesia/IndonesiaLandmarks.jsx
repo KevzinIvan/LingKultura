@@ -1,5 +1,7 @@
 import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
+import useAutoAdvanceCarousel from "../../hooks/useAutoAdvanceCarousel";
+import useCarouselScrollSync from "../../hooks/useCarouselScrollSync";
 import { FiChevronLeft, FiChevronRight, FiMapPin } from "react-icons/fi";
 import borobudurImage from "../../assets/Indonesia/Landmarks/landmark-borobudur.webp";
 import prambananImage from "../../assets/Indonesia/Landmarks/landmark-prambanan.webp";
@@ -23,13 +25,15 @@ function IndonesiaLandmarks() {
   const trackRef = useRef(null);
   const { t } = useTranslation();
 
-  const handleScroll = (event) => {
-    const { clientWidth, scrollLeft } = event.currentTarget;
-    const nextIndex = Math.round(scrollLeft / clientWidth);
-    setActiveLandmark((current) =>
-      current === nextIndex ? current : nextIndex,
-    );
-  };
+  useCarouselScrollSync(trackRef, setActiveLandmark);
+
+  useAutoAdvanceCarousel({
+    carouselRef: trackRef,
+    itemCount: landmarks.length,
+    activeIndex: activeLandmark,
+    setActiveIndex: setActiveLandmark,
+    advanceTrack: true,
+  });
 
   const showLandmark = (direction) => {
     const track = trackRef.current;
@@ -75,7 +79,6 @@ function IndonesiaLandmarks() {
         <div
           className="indonesia-gallery-track"
           ref={trackRef}
-          onScroll={handleScroll}
           tabIndex={0}
           role="region"
           aria-label={t("indonesia.navigation.landmarkGallery")}

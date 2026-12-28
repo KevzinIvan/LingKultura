@@ -1,6 +1,7 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
+import useAutoAdvanceCarousel from "../../hooks/useAutoAdvanceCarousel";
 import baliProcessionImage from "../../assets/Indonesia/Festival/tradition-bali-procession.webp";
 import hudoqImage from "../../assets/Indonesia/Festival/tradition-hudoq.webp";
 import barongImage from "../../assets/Indonesia/Festival/tradition-barong.webp";
@@ -30,7 +31,15 @@ function getSlidePosition(index, activeIndex) {
 
 function IndonesiaFestivals() {
   const [activeTradition, setActiveTradition] = useState(0);
+  const carouselRef = useRef(null);
   const { t } = useTranslation();
+
+  useAutoAdvanceCarousel({
+    carouselRef,
+    itemCount: traditions.length,
+    activeIndex: activeTradition,
+    setActiveIndex: setActiveTradition,
+  });
 
   const showTradition = (direction) => {
     setActiveTradition(
@@ -56,6 +65,7 @@ function IndonesiaFestivals() {
       <div className="indonesia-festival-media">
         <div
           className="indonesia-festival-track"
+          ref={carouselRef}
           role="region"
           aria-label={t("indonesia.navigation.festivalGallery")}
         >

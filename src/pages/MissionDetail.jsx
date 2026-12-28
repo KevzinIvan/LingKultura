@@ -153,7 +153,7 @@ function MissionDetail() {
               </section>
             )}
 
-            <MissionQuiz missionId={mission.id} lang={lang} />
+            <MissionQuiz key={mission.id} missionId={mission.id} lang={lang} />
           </div>
 
           <aside className="mission-detail-sidebar">

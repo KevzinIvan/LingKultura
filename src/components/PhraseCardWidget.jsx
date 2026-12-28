@@ -6,7 +6,9 @@ import { dailyPhrases } from '../data/phrases'
 function PhraseCardWidget() {
   const { t, i18n } = useTranslation()
   const lang = (i18n.resolvedLanguage || i18n.language || 'id').startsWith('id') ? 'id' : 'en'
-  const [index, setIndex] = useState(0)
+  const [index, setIndex] = useState(
+    () => Math.floor(Math.random() * dailyPhrases.length),
+  )
   const [flipped, setFlipped] = useState(false)
   const [isPlaying, setIsPlaying] = useState(false)
   const [audioError, setAudioError] = useState(false)

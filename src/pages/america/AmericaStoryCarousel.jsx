@@ -6,6 +6,8 @@ import {
   FiChevronRight,
   FiMapPin,
 } from "react-icons/fi";
+import useAutoAdvanceCarousel from "../../hooks/useAutoAdvanceCarousel";
+import useCarouselScrollSync from "../../hooks/useCarouselScrollSync";
 
 function AmericaStoryCarousel({
   id,
@@ -22,11 +24,15 @@ function AmericaStoryCarousel({
   const { t } = useTranslation();
   const item = items[activeIndex];
 
-  const handleScroll = (event) => {
-    const { clientWidth, scrollLeft } = event.currentTarget;
-    const nextIndex = Math.round(scrollLeft / clientWidth);
-    setActiveIndex((current) => (current === nextIndex ? current : nextIndex));
-  };
+  useCarouselScrollSync(trackRef, setActiveIndex);
+
+  useAutoAdvanceCarousel({
+    carouselRef: trackRef,
+    itemCount: items.length,
+    activeIndex,
+    setActiveIndex,
+    advanceTrack: true,
+  });
 
   const showItem = (direction) => {
     const track = trackRef.current;
@@ -82,7 +88,6 @@ function AmericaStoryCarousel({
           <div
             className="america-gallery-track"
             ref={trackRef}
-            onScroll={handleScroll}
             tabIndex={0}
             role="region"
             aria-label={galleryLabel}

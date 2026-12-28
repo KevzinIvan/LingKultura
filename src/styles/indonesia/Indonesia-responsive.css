@@ -15,7 +15,7 @@
     min-height: 100svh;
   }
 
-  .indonesia-summary-inner {
+  .indonesia-summary .indonesia-summary-inner {
     width: min(100% - 32px, 1120px);
     padding: 112px 0 24px;
   }
@@ -24,40 +24,40 @@
     display: none;
   }
 
-  .indonesia-intro {
+  .indonesia-summary .indonesia-intro {
     padding-bottom: 32px;
   }
 
-  .indonesia-intro h1 {
-    font-size: clamp(64px, 20vw, 92px);
+  .indonesia-summary .indonesia-intro h1 {
+    font-size: clamp(52px, 18vw, 92px);
   }
 
-  .indonesia-lead {
+  .indonesia-summary .indonesia-lead {
     font-size: 17px;
   }
 
-  .indonesia-facts {
+  .indonesia-summary .indonesia-facts {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .indonesia-facts > div {
+  .indonesia-summary .indonesia-facts > div {
     min-height: 92px;
     padding: 16px 10px;
   }
 
-  .indonesia-facts > div:nth-child(2) {
+  .indonesia-summary .indonesia-facts > div:nth-child(2) {
     border-right: 0;
   }
 
-  .indonesia-facts > div:nth-child(-n + 2) {
+  .indonesia-summary .indonesia-facts > div:nth-child(-n + 2) {
     border-bottom: 1px solid rgba(255, 255, 255, 0.12);
   }
 
-  .indonesia-facts dt {
+  .indonesia-summary .indonesia-facts dt {
     font-size: 13px;
   }
 
-  .indonesia-facts dd {
+  .indonesia-summary .indonesia-facts dd {
     font-size: 15px;
   }
 

@@ -1,6 +1,7 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
+import useAutoAdvanceCarousel from "../../hooks/useAutoAdvanceCarousel";
 import multiculturalFestivalImage from "../../assets/Australia/festivals/national-multicultural-festival.webp";
 import vividImage from "../../assets/Australia/festivals/vivid-sydney.webp";
 import newYearsImage from "../../assets/Australia/festivals/sydney-new-years-eve.webp";
@@ -29,8 +30,16 @@ function getSlidePosition(index, activeIndex) {
 
 function AustraliaFestivals() {
   const [activeFestival, setActiveFestival] = useState(0);
+  const carouselRef = useRef(null);
   const { t } = useTranslation();
   const currentFestival = festivals[activeFestival];
+
+  useAutoAdvanceCarousel({
+    carouselRef,
+    itemCount: festivals.length,
+    activeIndex: activeFestival,
+    setActiveIndex: setActiveFestival,
+  });
 
   const showFestival = (direction) => {
     setActiveFestival(
@@ -53,6 +62,7 @@ function AustraliaFestivals() {
       <div className="australia-festival-media">
         <div
           className="australia-festival-track"
+          ref={carouselRef}
           role="region"
           aria-label={t("australia.navigation.festivalGallery")}
         >

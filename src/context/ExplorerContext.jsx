@@ -1,6 +1,17 @@
-import { createContext, useContext, useEffect, useMemo, useState } from "react";
+import {
+  createContext,
+  useCallback,
+  useContext,
+  useEffect,
+  useMemo,
+  useState,
+} from "react";
 import { MISSION_CATEGORIES, missions } from "../data/missions";
-import { PASSING_SCORE, getQuizByMissionId } from "../data/missionQuizzes";
+import {
+  PASSING_SCORE,
+  getQuizByMissionId,
+  getRandomQuizQuestions,
+} from "../data/missionQuizzes";
 
 const STORAGE_KEY = "linglultura_explorer_state_v1";
 
@@ -97,6 +108,23 @@ export function ExplorerProvider({ children }) {
     });
   };
 
+  const beginMissionQuizAttempt = useCallback((missionId) => {
+    setState((prev) => {
+      if (!prev.quizDrafts[missionId] && !prev.quizResults[missionId]) {
+        return prev;
+      }
+      const nextDrafts = { ...prev.quizDrafts };
+      const nextResults = { ...prev.quizResults };
+      delete nextDrafts[missionId];
+      delete nextResults[missionId];
+      return {
+        ...prev,
+        quizDrafts: nextDrafts,
+        quizResults: nextResults,
+      };
+    });
+  }, []);
+
   const resetMissionQuiz = (missionId) => {
     setState((prev) => {
       const nextDrafts = { ...prev.quizDrafts };
@@ -111,9 +139,12 @@ export function ExplorerProvider({ children }) {
     });
   };
 
-  const submitMissionQuiz = (missionId) => {
+  const submitMissionQuiz = (missionId, questionIds) => {
     const mission = missions.find((m) => m.id === missionId);
-    const questions = getQuizByMissionId(missionId);
+    const quizPool = getQuizByMissionId(missionId);
+    const questions = questionIds
+      ? quizPool.filter((question) => questionIds.includes(question.id))
+      : getRandomQuizQuestions(missionId);
     if (!mission || questions.length === 0) return;
 
     setState((prev) => {
@@ -135,6 +166,7 @@ export function ExplorerProvider({ children }) {
 
       const nextResult = {
         answers: { ...answers },
+        questionIds: questions.map((question) => question.id),
         correctCount,
         totalQuestions,
         score,
@@ -215,6 +247,7 @@ export function ExplorerProvider({ children }) {
     updateProfile,
     startMission,
     setQuizAnswer,
+    beginMissionQuizAttempt,
     submitMissionQuiz,
     resetMissionQuiz,
   };

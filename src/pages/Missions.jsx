@@ -12,7 +12,10 @@ import Footer from '../components/Footer'
 import PhraseCardWidget from '../components/PhraseCardWidget'
 import { useExplorer } from '../context/ExplorerContext'
 import { CATEGORY_META, MISSION_CATEGORIES, missions } from '../data/missions'
-import { getQuizByMissionId } from '../data/missionQuizzes'
+import {
+  QUIZ_QUESTIONS_PER_ATTEMPT,
+  getQuizByMissionId,
+} from '../data/missionQuizzes'
 import '../styles/Missions.css'
 
 function Missions() {
@@ -220,7 +223,11 @@ function Missions() {
                 const status = getMissionStatus(mission.id)
                 const isDone = status === 'completed'
                 const stepsDone = Object.keys(quizDrafts[mission.id] || {}).length
-                const totalSteps = getQuizByMissionId(mission.id).length
+                const totalSteps = Math.min(
+                  getQuizByMissionId(mission.id).length,
+                  QUIZ_QUESTIONS_PER_ATTEMPT,
+                )
+                const completedSteps = Math.min(stepsDone, totalSteps)
 
                 return (
                   <article
@@ -248,7 +255,7 @@ function Missions() {
                           <>
                             <span className="mission-meta-dot" aria-hidden="true">·</span>
                             <span className="progress-inline">
-                              {stepsDone}/{totalSteps}
+                              {completedSteps}/{totalSteps}
                             </span>
                           </>
                         )}

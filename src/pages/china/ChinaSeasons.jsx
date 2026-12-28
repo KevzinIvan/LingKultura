@@ -27,11 +27,15 @@ function ChinaSeasons() {
 
       <div className="china-season-grid">
         {highlights.map(({ id, Icon, image }) => (
-          <article
-            className="china-season-card"
-            key={id}
-            style={{ "--season-background": `url("${image}")` }}
-          >
+          <article className="china-season-card" key={id}>
+            <img
+              className="china-season-background"
+              src={image}
+              alt=""
+              aria-hidden="true"
+              loading="lazy"
+              decoding="async"
+            />
             <Icon className="china-season-icon" aria-hidden="true" />
             <p className="china-season-period">
               {t(`china.seasons.items.${id}.period`)}

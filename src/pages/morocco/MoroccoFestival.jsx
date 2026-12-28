@@ -1,6 +1,7 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { FiChevronLeft, FiChevronRight } from "react-icons/fi";
+import useAutoAdvanceCarousel from "../../hooks/useAutoAdvanceCarousel";
 import tbouridaImage from "../../assets/Morocco/festivals/tbourida.webp";
 import jemaaNightMarketImage from "../../assets/Morocco/festivals/jemaa-night-market.webp";
 import marrakechSquareImage from "../../assets/Morocco/festivals/marrakech-square.webp";
@@ -30,8 +31,16 @@ function getSlidePosition(index, activeIndex) {
 
 function MoroccoFestival() {
   const [activeFestival, setActiveFestival] = useState(0);
+  const carouselRef = useRef(null);
   const { t } = useTranslation();
   const currentFestival = festivals[activeFestival];
+
+  useAutoAdvanceCarousel({
+    carouselRef,
+    itemCount: festivals.length,
+    activeIndex: activeFestival,
+    setActiveIndex: setActiveFestival,
+  });
 
   const showFestival = (direction) => {
     setActiveFestival(
@@ -52,6 +61,7 @@ function MoroccoFestival() {
       <div className="morocco-festival-media">
         <div
           className="morocco-festival-track"
+          ref={carouselRef}
           role="region"
           aria-label={t("morocco.navigation.festivalGallery")}
         >

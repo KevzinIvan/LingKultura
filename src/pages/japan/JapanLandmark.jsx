@@ -1,5 +1,7 @@
 import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
+import useAutoAdvanceCarousel from "../../hooks/useAutoAdvanceCarousel";
+import useCarouselScrollSync from "../../hooks/useCarouselScrollSync";
 import {
   FiChevronLeft,
   FiChevronRight,
@@ -27,13 +29,15 @@ function JapanLandmark() {
   const trackRef = useRef(null);
   const { t } = useTranslation();
 
-  const handleScroll = (event) => {
-    const { clientWidth, scrollLeft } = event.currentTarget;
-    const nextIndex = Math.round(scrollLeft / clientWidth);
-    setActiveLandmark((current) =>
-      current === nextIndex ? current : nextIndex,
-    );
-  };
+  useCarouselScrollSync(trackRef, setActiveLandmark);
+
+  useAutoAdvanceCarousel({
+    carouselRef: trackRef,
+    itemCount: landmarks.length,
+    activeIndex: activeLandmark,
+    setActiveIndex: setActiveLandmark,
+    advanceTrack: true,
+  });
 
   const showLandmark = (direction) => {
     const track = trackRef.current;
@@ -78,7 +82,6 @@ function JapanLandmark() {
         <div
           className="japan-gallery-track"
           ref={trackRef}
-          onScroll={handleScroll}
           tabIndex={0}
           role="region"
           aria-label={t("common.landmarkGallery")}

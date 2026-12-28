@@ -1,5 +1,7 @@
 import { useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
+import useAutoAdvanceCarousel from "../../hooks/useAutoAdvanceCarousel";
+import useCarouselScrollSync from "../../hooks/useCarouselScrollSync";
 import {
   FiBookOpen,
   FiChevronLeft,
@@ -27,13 +29,15 @@ function JapanCuisine() {
   const trackRef = useRef(null);
   const { t } = useTranslation();
 
-  const handleScroll = (event) => {
-    const { clientWidth, scrollLeft } = event.currentTarget;
-    const nextIndex = Math.round(scrollLeft / clientWidth);
-    setActiveCuisine((current) =>
-      current === nextIndex ? current : nextIndex,
-    );
-  };
+  useCarouselScrollSync(trackRef, setActiveCuisine);
+
+  useAutoAdvanceCarousel({
+    carouselRef: trackRef,
+    itemCount: cuisine.length,
+    activeIndex: activeCuisine,
+    setActiveIndex: setActiveCuisine,
+    advanceTrack: true,
+  });
 
   const showCuisine = (direction) => {
     const track = trackRef.current;
@@ -55,7 +59,6 @@ function JapanCuisine() {
         <div
           className="japan-gallery-track"
           ref={trackRef}
-          onScroll={handleScroll}
           tabIndex={0}
           role="region"
           aria-label={t("common.cuisineGallery")}
