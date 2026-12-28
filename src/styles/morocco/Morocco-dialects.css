@@ -1,0 +1,353 @@
+.morocco-dialects {
+  color: var(--morocco-ink);
+}
+
+.morocco-dialects-heading {
+  max-width: 760px;
+  margin: 0 auto 44px;
+  text-align: center;
+}
+
+.morocco-dialects-heading > .morocco-section-label {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.morocco-dialects-heading h2 {
+  margin: 14px 0;
+  font-size: clamp(36px, 5vw, 64px);
+  letter-spacing: -2px;
+}
+
+.morocco-dialects-heading > p:last-child {
+  font-size: 20px;
+  line-height: 1.65;
+}
+
+.morocco-dialects-layout {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.85fr) minmax(0, 1.15fr);
+  align-items: start;
+  gap: clamp(24px, 4vw, 56px);
+}
+
+.morocco-dialect-list,
+.morocco-dialect-detail {
+  min-width: 0;
+  padding: clamp(20px, 3vw, 32px);
+  border: 1px solid rgba(23, 25, 29, 0.12);
+  border-radius: 12px;
+}
+
+.morocco-dialect-list > h3 {
+  margin: 0 0 24px;
+  color: var(--morocco-red);
+  font-size: 24px;
+}
+
+.morocco-dialect-group + .morocco-dialect-group {
+  margin-top: 20px;
+}
+
+.morocco-dialect-group h4 {
+  margin: 0 0 8px;
+  color: var(--morocco-muted);
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.morocco-dialect-option {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 10px;
+  border: 0;
+  border-bottom: 1px solid rgba(23, 25, 29, 0.1);
+  background: transparent;
+  color: var(--morocco-ink);
+  text-align: start;
+  cursor: pointer;
+}
+
+.morocco-dialect-option > span:first-child {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.morocco-dialect-option > span:last-child {
+  color: var(--morocco-muted);
+  font-size: 13px;
+}
+
+.morocco-dialect-option[aria-pressed="true"] {
+  border-radius: 6px;
+  background: #f3f3f1;
+  color: var(--morocco-red);
+}
+
+.morocco-dialect-option:focus-visible,
+.morocco-dialect-audio:focus-visible {
+  outline: 2px solid var(--morocco-red);
+}
+
+.morocco-dialect-option:focus-visible {
+  outline-offset: 2px;
+}
+
+.morocco-dialect-audio:focus-visible {
+  outline-offset: 3px;
+}
+
+.morocco-dialect-area {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 12px;
+  color: var(--morocco-red);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.morocco-dialect-detail > h3 {
+  margin: 0;
+  color: var(--morocco-red);
+  font-size: clamp(32px, 4vw, 48px);
+  letter-spacing: -1px;
+}
+
+.morocco-dialect-family {
+  margin: 8px 0 0;
+  color: var(--morocco-red);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.morocco-dialect-description {
+  margin: 14px 0 24px;
+  color: var(--morocco-muted);
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.morocco-dialect-example {
+  padding: 20px;
+  border-radius: 10px;
+  background: #f3f3f1;
+}
+
+.morocco-dialect-example > h4 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 18px;
+  color: var(--morocco-red);
+  font-size: 15px;
+}
+
+.morocco-dialect-phrases {
+  display: grid;
+  gap: 16px;
+}
+
+.morocco-dialect-phrase-card + .morocco-dialect-phrase-card {
+  padding-top: 16px;
+  border-top: 1px solid rgba(23, 25, 29, 0.12);
+}
+
+.morocco-dialect-script > span {
+  color: var(--morocco-muted);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.morocco-dialect-phrase {
+  margin: 0;
+  color: var(--morocco-red);
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.morocco-dialect-reading {
+  margin: 6px 0 0;
+  color: var(--morocco-muted);
+  font-size: 15px;
+  font-style: italic;
+}
+
+.morocco-dialect-pronunciation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 6px 0 20px;
+}
+
+.morocco-dialect-phrase-card .morocco-dialect-pronunciation {
+  margin: 6px 0 0;
+}
+
+.morocco-dialect-phrase-card .morocco-dialect-translation {
+  margin-top: 10px;
+  padding-top: 10px;
+}
+
+.morocco-dialect-pronunciation-guide,
+.morocco-dialect-usage {
+  margin-top: 16px;
+}
+
+.morocco-dialect-pronunciation-guide > span,
+.morocco-dialect-usage > span {
+  color: var(--morocco-muted);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.morocco-dialect-pronunciation-guide > p,
+.morocco-dialect-usage > p {
+  margin: 5px 0 0;
+  color: var(--morocco-ink);
+  font-size: 14px;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
+.morocco-dialect-audio {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid rgba(23, 25, 29, 0.16);
+  border-radius: 50%;
+  background: #e6e6e3;
+  color: var(--morocco-red);
+  cursor: pointer;
+}
+
+.morocco-dialect-audio svg {
+  width: 17px;
+  height: 17px;
+}
+
+.morocco-dialect-audio:disabled {
+  border-color: rgba(23, 25, 29, 0.14);
+  color: #92999d;
+  cursor: not-allowed;
+}
+
+.morocco-dialect-audio:not(:disabled):hover {
+  border-color: var(--morocco-red);
+  background: var(--morocco-red);
+  color: #fff;
+}
+
+.morocco-dialect-translation,
+.morocco-dialect-standard {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(23, 25, 29, 0.12);
+}
+
+.morocco-dialect-translation > span,
+.morocco-dialect-standard > span {
+  color: var(--morocco-muted);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.morocco-dialect-translation > p {
+  margin: 6px 0 0;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.morocco-dialect-standard > p {
+  margin: 6px 0 0;
+  color: var(--morocco-ink);
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.morocco-dialect-meaning {
+  margin: 14px 0 0;
+  color: var(--morocco-muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.morocco-dialect-note {
+  margin: 18px 0 0;
+  color: var(--morocco-muted);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.morocco-dialect-audio-note {
+  margin: 12px 0 0;
+  color: var(--morocco-muted);
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+@media (max-width: 800px) {
+  .morocco-dialects-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .morocco-dialect-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .morocco-dialect-list > h3 {
+    grid-column: 1 / -1;
+    margin-bottom: 0;
+  }
+
+  .morocco-dialect-group + .morocco-dialect-group {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 700px) {
+  .morocco-dialects-heading {
+    margin-bottom: 28px;
+  }
+
+  .morocco-dialects-heading > p:last-child {
+    font-size: 17px;
+  }
+
+  .morocco-dialect-list {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .morocco-dialect-list > h3 {
+    grid-column: auto;
+  }
+
+  .morocco-dialect-option {
+    align-items: flex-start;
+  }
+
+  .morocco-dialect-option > span:last-child {
+    text-align: end;
+  }
+
+  .morocco-dialect-detail {
+    padding: 20px;
+  }
+
+  .morocco-dialect-example {
+    padding: 16px;
+  }
+}

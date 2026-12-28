@@ -7,6 +7,8 @@ import id from "./locales/id.json";
 import jp from "./locales/jp.json";
 import cn from "./locales/cn.json";
 import kr from "./locales/kr.json";
+import moroccoAr from "./locales/ar.json";
+import moroccoZgh from "./locales/zgh.json";
 import explorerEn from "./locales/explorer.en.json";
 import explorerId from "./locales/explorer.id.json";
 
@@ -40,6 +42,8 @@ export const resources = {
   jp: { translation: { ...jp, explorer: explorerEn } },
   cn: { translation: { ...cn, explorer: explorerEn } },
   kr: { translation: { ...kr, explorer: explorerEn } },
+  ar: { translation: { ...moroccoAr, explorer: explorerEn } },
+  zgh: { translation: { ...moroccoZgh, explorer: explorerEn } },
 };
 
 if (!i18n.isInitialized) {
@@ -76,6 +80,8 @@ if (import.meta.hot) {
       "./locales/jp.json",
       "./locales/cn.json",
       "./locales/kr.json",
+      "./locales/ar.json",
+      "./locales/zgh.json",
       "./locales/explorer.en.json",
       "./locales/explorer.id.json",
     ],
@@ -87,6 +93,8 @@ if (import.meta.hot) {
       nextJp,
       nextCn,
       nextKr,
+      nextMoroccoAr,
+      nextMoroccoZgh,
       nextExpEn,
       nextExpId,
     ]) => {
@@ -145,6 +153,22 @@ if (import.meta.hot) {
           "kr",
           "translation",
           { ...nextKr.default, explorer: expEn },
+          true,
+          true,
+        );
+      if (nextMoroccoAr)
+        i18n.addResourceBundle(
+          "ar",
+          "translation",
+          { ...nextMoroccoAr.default, explorer: expEn },
+          true,
+          true,
+        );
+      if (nextMoroccoZgh)
+        i18n.addResourceBundle(
+          "zgh",
+          "translation",
+          { ...nextMoroccoZgh.default, explorer: expEn },
           true,
           true,
         );

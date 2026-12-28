@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { Fragment, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { NavLink } from "react-router-dom";
 import {
@@ -24,11 +24,25 @@ function CountryMobileNavbar({
   countryLanguageCode,
   countryLanguageLabel,
   countryLanguageAriaLabel,
+  additionalLanguageOptions = [],
   pageToolsLabel,
 }) {
   const { t, i18n } = useTranslation();
   const [menuOpen, setMenuOpen] = useState(false);
   const currentLanguage = i18n.resolvedLanguage || i18n.language;
+  const languageOptions = [
+    {
+      code: "en",
+      label: englishLanguageLabel,
+      ariaLabel: englishLanguageAriaLabel,
+    },
+    {
+      code: countryLanguageCode,
+      label: countryLanguageLabel,
+      ariaLabel: countryLanguageAriaLabel,
+    },
+    ...additionalLanguageOptions,
+  ];
 
   const changeLanguage = (language) => {
     i18n.changeLanguage(language);
@@ -54,27 +68,22 @@ function CountryMobileNavbar({
             aria-label={languageLabel}
           >
             <MdOutlineTranslate aria-hidden="true" />
-            <button
-              type="button"
-              aria-label={englishLanguageAriaLabel}
-              aria-pressed={currentLanguage === "en"}
-              className={currentLanguage === "en" ? "is-active" : ""}
-              onClick={() => changeLanguage("en")}
-            >
-              {englishLanguageLabel}
-            </button>
-            <span aria-hidden="true">/</span>
-            <button
-              type="button"
-              aria-label={countryLanguageAriaLabel}
-              aria-pressed={currentLanguage === countryLanguageCode}
-              className={
-                currentLanguage === countryLanguageCode ? "is-active" : ""
-              }
-              onClick={() => changeLanguage(countryLanguageCode)}
-            >
-              {countryLanguageLabel}
-            </button>
+            {languageOptions.map((language, index) => (
+              <Fragment key={language.code}>
+                {index > 0 ? <span aria-hidden="true">/</span> : null}
+                <button
+                  type="button"
+                  aria-label={language.ariaLabel}
+                  aria-pressed={currentLanguage === language.code}
+                  className={
+                    currentLanguage === language.code ? "is-active" : ""
+                  }
+                  onClick={() => changeLanguage(language.code)}
+                >
+                  {language.label}
+                </button>
+              </Fragment>
+            ))}
           </div>
 
           <button
