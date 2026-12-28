@@ -24,7 +24,7 @@ function ChinaPageScroll({ children }) {
   return (
     <Scrollbar
       className="china-page"
-      style={{ width: "100%", height: "100vh" }}
+      style={{ width: "100%", height: "100dvh" }}
       noScrollX
       permanentTrackY
       scrollerProps={{ className: "china-page-scroller" }}

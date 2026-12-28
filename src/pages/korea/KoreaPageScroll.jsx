@@ -24,7 +24,7 @@ function KoreaPageScroll({ children }) {
   return (
     <Scrollbar
       className="korea-page"
-      style={{ width: "100%", height: "100vh" }}
+      style={{ width: "100%", height: "100dvh" }}
       noScrollX
       permanentTrackY
       scrollerProps={{ className: "korea-page-scroller" }}

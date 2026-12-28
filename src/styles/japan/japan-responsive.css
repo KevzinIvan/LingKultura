@@ -42,11 +42,18 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .japan-landmarks,
-  .japan-cuisine {
-    grid-template-columns: 1fr;
+  .japan-content .japan-landmarks,
+  .japan-content .japan-cuisine {
+    grid-template-columns: minmax(0, 1fr);
     gap: 32px;
     padding-top: 56px;
+  }
+
+  .japan-content .japan-landmark-description,
+  .japan-content .japan-cuisine-description {
+    font-size: 18px;
+    line-height: 1.7;
+    text-align: left;
   }
 
   .japan-festivals {
@@ -74,8 +81,8 @@
     font-size: clamp(36px, 12vw, 52px);
   }
 
-  .japan-landmark-gallery,
-  .japan-cuisine-gallery {
+  .japan-content .japan-landmark-gallery,
+  .japan-content .japan-cuisine-gallery {
     width: 100%;
     height: 520px;
   }
