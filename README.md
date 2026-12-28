@@ -1,23 +1,64 @@
 # LingKultura (CultureMap)
 
-LingKultura adalah penjelajah bahasa dan budaya. Jelajahi halaman negara, pelajari dialek daerah, dan selesaikan misi untuk mengumpulkan progres di Culture Passport.
+LingKultura adalah aplikasi penjelajah bahasa dan budaya. Jelajahi negara melalui globe interaktif, kenali budaya dan dialek daerah, lalu ikuti misi belajar untuk mengumpulkan poin dan stempel di Culture Passport.
 
 ## Fitur
 
-- Globe interaktif dan penjelajah negara.
-- Halaman budaya Jepang, Tiongkok, Korea, Indonesia, Prancis, Maroko, Brasil, Amerika Serikat, dan Australia.
-- Informasi landmark, kuliner, festival, kawasan, dan carousel yang berganti otomatis.
-- Halaman dialek berisi frasa, panduan pelafalan, dan audio jika tersedia.
-- Misi dengan soal kuis acak, progres, dan kartu frasa harian.
-- Profil Explorer dan Culture Passport dengan progres yang disimpan di browser.
-- Tampilan responsif dan terjemahan bahasa Inggris/Indonesia.
+### Jelajahi dunia
+
+- Globe interaktif untuk memilih benua dan negara.
+- Pratinjau negara menampilkan ringkasan serta informasi bahasa, sistem tulisan, dan kawasan.
+- Buka halaman khusus untuk mempelajari negara yang dipilih.
+
+Negara yang ditandai pada globe saat ini:
+
+| Benua | Negara |
+| --- | --- |
+| Asia | Indonesia, Japan, Korea, China |
+| Eropa | France |
+| Afrika | Morocco |
+| Amerika Utara | America (Amerika Serikat) |
+| Amerika Selatan | Brazil |
+| Oseania | Australia |
+
+### Halaman negara dan budaya
+
+Jelajahi sembilan negara: Jepang, Tiongkok, Korea, Indonesia, Prancis, Maroko, Brasil, Amerika Serikat, dan Australia. Konten tiap negara bervariasi dan dapat mencakup pengenalan negara, kawasan, landmark, kuliner, musim, dan festival. Galeri gambar berganti otomatis dan tetap menyediakan kontrol untuk menjelajah secara manual.
+
+### Dialek dan ungkapan
+
+- Halaman dialek memperkenalkan variasi bahasa dan ungkapan daerah.
+- Kartu ungkapan dapat menampilkan panduan pelafalan, arti, dan konteks penggunaan.
+- Audio tersedia untuk ungkapan tertentu.
+- Ketersediaan bahasa berbeda per negara. Halaman Amerika Serikat dan Australia memang hanya menggunakan bahasa Inggris.
+
+### Misi belajar
+
+- Cari dan saring misi berdasarkan kategori, tingkat kesulitan, atau status pengerjaan.
+- Setiap misi menyediakan tujuan, instruksi, dan kuis.
+- Kuis menampilkan empat soal acak dari kumpulan soal misi; nilai minimal 70% diperlukan untuk lulus.
+- Kartu frasa harian di halaman Misi memilih ungkapan secara acak. Kartu dapat dibalik untuk melihat arti dan pemakaian, serta memutar audio jika tersedia.
+- Misi yang diselesaikan memberikan poin dan membuka stempel.
+
+### Culture Passport dan profil Explorer
+
+- Lihat total poin, persentase progres, statistik per kategori, serta koleksi stempel.
+- Edit nama, sekolah (opsional), kota/negara, dan topik favorit melalui profil Explorer.
+- Avatar pada Passport menampilkan huruf awal nama; tidak ada avatar di formulir edit profil.
+- Profil dan progres disimpan di penyimpanan lokal browser, sehingga tidak otomatis tersinkron ke browser atau perangkat lain.
+
+### Bahasa dan tampilan
+
+- Antarmuka utama tersedia dalam bahasa Indonesia dan Inggris.
+- Pilihan bahasa tambahan pada halaman negara mengikuti bahasa yang tersedia untuk negara tersebut.
+- Tata letak responsif untuk desktop dan perangkat seluler.
 
 ## Persyaratan
 
 - Node.js 20.19+ (jalur 20.x) atau 22.12+
 - npm
 
-## Instalasi dan Menjalankan Project
+## Instalasi dan menjalankan
 
 ```bash
 git clone https://github.com/KevzinIvan/CultureMap.git
@@ -28,7 +69,7 @@ npm run dev
 
 Buka URL lokal yang ditampilkan Vite, biasanya `http://localhost:5173`.
 
-## Script
+## Perintah npm
 
 | Perintah | Fungsi |
 | --- | --- |
@@ -37,23 +78,23 @@ Buka URL lokal yang ditampilkan Vite, biasanya `http://localhost:5173`.
 | `npm run preview` | Meninjau build produksi secara lokal |
 | `npm run lint` | Menjalankan ESLint |
 
-## Rute
+## Rute aplikasi
 
 | Rute | Halaman |
 | --- | --- |
-| `/` | Beranda |
+| `/` | Beranda dan misi pilihan |
 | `/explore` | Globe interaktif dan penjelajah negara |
 | `/country/:country` | Halaman budaya negara |
-| `/country/:country/dialects` | Halaman dialek negara (Jepang menggunakan `/dialects`) |
+| `/country/:country/dialects` | Halaman dialek negara |
 | `/dialects` | Halaman dialek Jepang |
-| `/missions` | Katalog misi dan frasa harian |
+| `/missions` | Katalog misi dan kartu frasa harian |
 | `/missions/:id` | Detail misi dan kuis |
 | `/passport` | Culture Passport dan profil Explorer |
 | `/about` | Tentang LingKultura |
 
-Rute negara tersedia untuk `japan`, `china`, `korea`, `indonesia`, `france`, `morocco`, `brazil`, `america`, dan `australia`.
+Nilai `:country` yang tersedia: `japan`, `china`, `korea`, `indonesia`, `france`, `morocco`, `brazil`, `america`, dan `australia`. Halaman dialek Jepang menggunakan `/dialects`.
 
-## Struktur Project
+## Struktur proyek
 
 ```text
 CultureMap/
@@ -61,22 +102,26 @@ CultureMap/
 ├── src/
 │   ├── assets/             # Gambar yang dikelompokkan per negara
 │   ├── components/         # Komponen antarmuka bersama
-│   ├── context/            # State Explorer dan profil
-│   ├── data/               # Konten negara, misi, dan kuis
+│   ├── context/            # State Explorer, profil, dan progres
+│   ├── data/               # Konten negara, misi, kuis, dan frasa
 │   ├── hooks/              # React hooks bersama
-│   ├── locales/            # Terjemahan bahasa Inggris dan Indonesia
-│   ├── pages/              # Halaman rute dan konten negara
-│   ├── styles/             # File CSS dengan nama kebab-case
+│   ├── locales/            # Terjemahan
+│   ├── pages/              # Halaman aplikasi dan konten negara
+│   ├── styles/             # File CSS
 │   └── main.jsx            # Entry point aplikasi
 ├── index.html
 ├── package.json
 └── vite.config.js
 ```
 
+## Teknologi
+
+React, Vite, React Router, i18next, dan `react-globe.gl`.
+
 ## Kontribusi
 
-1. Buat branch fitur.
-2. Uji perubahan dengan `npm run lint` dan `npm run build`.
+1. Buat branch untuk perubahan.
+2. Jalankan `npm run lint` dan `npm run build`.
 3. Buat pull request dengan ringkasan perubahan.
 
 ## Lisensi
