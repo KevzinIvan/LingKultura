@@ -10,7 +10,7 @@ import {
 } from 'react-icons/fi'
 import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
-import rafiImage from '../assets/Team/Rafi.jpeg'
+import rafiImage from '../assets/Team/Rafi.jpg'
 import kevinImage from '../assets/Team/Kevin.jpeg'
 import aufaImage from '../assets/Team/Aufa.jpeg'
 import '../styles/app.css'
