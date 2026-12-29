@@ -10,6 +10,9 @@ import {
 } from 'react-icons/fi'
 import Navbar from '../components/Navbar'
 import Footer from '../components/Footer'
+import rafiImage from '../assets/Team/Rafi.jpeg'
+import kevinImage from '../assets/Team/Kevin.jpeg'
+import aufaImage from '../assets/Team/Aufa.jpeg'
 import '../styles/app.css'
 import '../styles/about.css'
 
@@ -18,16 +21,22 @@ const teamCreators = [
     name: 'Muhammad Rafi Faizain',
     role: 'explorer.about.team.captain.role',
     description: 'explorer.about.team.captain.description',
+    image: rafiImage,
+    imagePosition: 'center 60%',
   },
   {
     name: 'Kevin Ivander Belva Carlen',
     role: 'explorer.about.team.frontend.role',
     description: 'explorer.about.team.frontend.description',
+    image: kevinImage,
+    imagePosition: 'center top',
   },
   {
     name: 'Aufa Atqol Atqiya',
     role: 'explorer.about.team.visualAssets.role',
     description: 'explorer.about.team.visualAssets.description',
+    image: aufaImage,
+    imagePosition: 'center 50%',
   },
 ]
 
@@ -121,7 +130,16 @@ function About() {
           <div className="about-team-grid">
             {teamCreators.map((member) => (
               <article className="about-team-card" key={member.name}>
-                <div className="about-team-avatar" aria-hidden="true" />
+                {member.image ? (
+                  <img
+                    className="about-team-avatar"
+                    src={member.image}
+                    alt={member.name}
+                    style={{ objectPosition: member.imagePosition }}
+                  />
+                ) : (
+                  <div className="about-team-avatar" aria-hidden="true" />
+                )}
                 <h3>{member.name}</h3>
                 <p className="about-team-role">{t(member.role)}</p>
                 <p className="about-team-description">{t(member.description)}</p>

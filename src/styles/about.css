@@ -139,6 +139,8 @@
   margin: 0 auto 16px;
   border-radius: 4px;
   background: #000;
+  object-fit: cover;
+  object-position: center top;
 }
 .about-team-card h3 {
   min-height: clamp(0px, 2.44vw, 44px);
