@@ -2,6 +2,10 @@
 
 LingKultura adalah aplikasi penjelajah bahasa dan budaya. Jelajahi negara melalui globe interaktif, kenali budaya dan dialek daerah, lalu ikuti misi belajar untuk mengumpulkan poin dan stempel di Culture Passport.
 
+## Live Demo
+
+**[https://idnfest.xixixixixi.biz.id/](https://idnfest.xixixixixi.biz.id/)**
+
 ## Fitur
 
 ### Jelajahi dunia
